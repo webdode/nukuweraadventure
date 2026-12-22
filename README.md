@@ -4,14 +4,18 @@ Website resmi bertema **Cave Tubing Bali** untuk **Nukuwera Adventure** (`@nukuw
 
 - **Domain utama (Canonical SEO):** `https://www.nukuweraadventure.com/`
 - **Semua foto & logo** diunduh langsung dari Instagram `@nukuweradventure` dan dikonversi ke format **WebP** optimal.
-- **Harga disamakan dengan RTB River Tubing Bali** (`rivertubingbali.id`):
+- **Harga sesuai banner resmi Nukuwera:**
 
-| Paket | Dewasa | Anak |
+| Aktivitas | Halaman | Harga / orang |
 |---|---|---|
-| Bayar Online (Best Value) | IDR 250.000 | IDR 250.000 |
-| Booking Online, Bayar di Lokasi | IDR 350.000 | IDR 350.000 |
-| Walk-in (Tanpa Booking) | IDR 675.000 | IDR 525.000 |
-| Dokumentasi Foto & Video | Single 150K / orang | Tandem 250K / 2 orang |
+| Cave Tubing (15 Goa) — Booking Online | `/` | IDR 250.000 |
+| Cave Tubing (15 Goa) — Bayar di Tempat (publish) | `/` | IDR 600.000 |
+| Jungle View Swing | `/swing/` | IDR 290.000 |
+| Village Cycling | `/cycling/` | IDR 650.000 |
+| Village Trekking | `/trekking/` | IDR 400.000 |
+
+- Inklusi Cave Tubing: perlengkapan river tubing, sabun & loker, guide assistant, makan siang di Pandawa Ubud Cafe. Trip setiap hari 10.00 – 17.00 WITA.
+- Halaman Swing/Cycling/Trekking dibuat oleh `tools/build_activity_pages.py` (edit teks/harga di sana lalu jalankan `python3 tools/build_activity_pages.py`).
 
 - **Kontak resmi** (terverifikasi dari Linktree `@nukuweradventure`):
   - WhatsApp: `+62 818-0445-5858`

@@ -12,28 +12,58 @@
     <image:image>
       <image:loc>https://www.nukuweraadventure.com/assets/img/cave-tubing-bali-hero.webp</image:loc>
       <image:title>Cave Tubing Bali — Nukuwera Ubud Jungle Canyon Adventure</image:title>
-      <image:geo_location>Tegallalang, Ubud, Bali, Indonesia</image:geo_location>
     </image:image>
     <image:image>
       <image:loc>https://www.nukuweraadventure.com/assets/img/ubud-cave-tubing-canyon.webp</image:loc>
-      <image:title>Ubud Cave Tubing Through Historic Japanese Colonial Caves</image:title>
-      <image:geo_location>Sapat, Tegallalang, Bali, Indonesia</image:geo_location>
+      <image:title>Ubud Cave Tubing Through 15 Historic Japanese Caves</image:title>
     </image:image>
     <image:image>
       <image:loc>https://www.nukuweraadventure.com/assets/img/adult-cave-tubing-bali.webp</image:loc>
-      <image:title>Adult Cave Tubing Bali Package at Nukuwera Tegallalang</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://www.nukuweraadventure.com/assets/img/kid-cave-tubing-ubud.webp</image:loc>
-      <image:title>Family and Kid-Friendly Cave Tubing Ubud Bali</image:title>
+      <image:title>Cave Tubing Bali Package at Nukuwera Tegallalang</image:title>
     </image:image>
     <image:image>
       <image:loc>https://www.nukuweraadventure.com/assets/img/gallery-01-japanese-cave-tubing.webp</image:loc>
       <image:title>Lazy Cave River Tubing Through Vine-Draped Caves in Bali</image:title>
     </image:image>
+  </url>
+  <url>
+    <loc>https://www.nukuweraadventure.com/swing/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.nukuweraadventure.com/swing/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.nukuweraadventure.com/swing/?lang=id" />
     <image:image>
-      <image:loc>https://www.nukuweraadventure.com/assets/img/gallery-08-pandawa-ubud-cafe.webp</image:loc>
-      <image:title>Pandawa Ubud Cafe Lunch Spot for Cave Tubing Bali Guests</image:title>
+      <image:loc>https://www.nukuweraadventure.com/assets/img/swing-jungle-valley-bali.webp</image:loc>
+      <image:title>Jungle View Swing over the Tegallalang Valley — Nukuwera Bali</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.nukuweraadventure.com/assets/img/swing-red-dress-ubud.webp</image:loc>
+      <image:title>Bali Swing Ubud with Flying Dress at Nukuwera</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.nukuweraadventure.com/cycling/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.nukuweraadventure.com/cycling/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.nukuweraadventure.com/cycling/?lang=id" />
+    <image:image>
+      <image:loc>https://www.nukuweraadventure.com/assets/img/cycling-tegallalang-village.webp</image:loc>
+      <image:title>Tegallalang Village Cycling Tour with Nukuwera Guides</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.nukuweraadventure.com/trekking/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.nukuweraadventure.com/trekking/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.nukuweraadventure.com/trekking/?lang=id" />
+    <image:image>
+      <image:loc>https://www.nukuweraadventure.com/assets/img/trekking-rice-terrace-walk.webp</image:loc>
+      <image:title>Tegallalang Village Trekking Through Rice Terraces</image:title>
     </image:image>
   </url>
 </urlset>

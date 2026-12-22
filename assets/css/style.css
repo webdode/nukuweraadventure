@@ -320,6 +320,88 @@ section { padding: 110px 0; }
 .why-online h4 { font-size: 1.2rem; margin-bottom: 4px; }
 .why-online p { margin: 0; color: rgba(255,255,255,.8); font-size: .95rem; }
 
+/* Single wide tubing price card */
+.price-card--wide { max-width: 1040px; margin: 0 auto; flex-direction: row; }
+.price-card--wide .cover { flex: 0 0 44%; aspect-ratio: auto; min-height: 100%; }
+.price-card--wide .price-body { padding: 32px; }
+.p-opt .amt del { margin-bottom: 2px; }
+
+/* Activities (cards linking to sub pages) */
+.activities { background: var(--white); }
+.act-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; }
+.act-card {
+  display: flex; flex-direction: column; background: var(--sand-50); border-radius: var(--radius-lg);
+  overflow: hidden; box-shadow: var(--shadow); transition: transform .3s, box-shadow .3s;
+}
+.act-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-lg); }
+.act-img { position: relative; aspect-ratio: 4/5; overflow: hidden; background: var(--sand-100); }
+.act-img img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s; }
+.act-card:hover .act-img img { transform: scale(1.06); }
+.act-price {
+  position: absolute; left: 16px; bottom: 16px; background: var(--sun-500); color: var(--white);
+  font-family: var(--font-head); font-weight: 800; font-size: 1.15rem; padding: 8px 14px; border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,.25);
+}
+.act-price small { font-size: .75rem; font-weight: 600; margin-left: 4px; opacity: .9; }
+.act-body { padding: 22px 22px 24px; display: flex; flex-direction: column; flex: 1; }
+.act-body h3 { font-size: 1.3rem; color: var(--jungle-800); margin-bottom: 6px; }
+.act-body p { color: var(--muted); font-size: .94rem; margin: 0 0 16px; flex: 1; }
+.act-link { font-weight: 700; color: var(--sun-600); font-family: var(--font-head); }
+
+/* Active nav link */
+.nav-links a.active { color: var(--white); }
+.nav-links a.active::after { width: 100%; }
+
+/* ---------- Sub pages (Swing / Cycling / Trekking) ---------- */
+.page-hero {
+  position: relative; color: var(--white); overflow: hidden;
+  background: radial-gradient(ellipse at 80% 20%, rgba(43,192,201,.22), transparent 55%), var(--jungle-900);
+  padding: clamp(108px, 14vh, 150px) 0 clamp(56px, 8vh, 90px);
+}
+.page-hero-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: clamp(28px, 5vw, 64px); align-items: center; }
+.crumbs { display: flex; flex-wrap: wrap; gap: 8px; font-size: .85rem; color: rgba(255,255,255,.7); margin-bottom: 16px; }
+.crumbs a:hover { color: var(--sun-500); }
+.page-hero h1 { font-size: clamp(2.1rem, 4.6vw, 3.8rem); font-weight: 800; line-height: 1.06; }
+.page-hero h1 em { font-style: normal; color: var(--river-200); }
+.page-hero .lead { font-size: clamp(.98rem, 1.3vw, 1.14rem); color: rgba(255,255,255,.88); max-width: 560px; margin: 0 0 24px; }
+.page-price {
+  display: inline-flex; align-items: baseline; gap: 8px; background: rgba(255,255,255,.08);
+  border: 1px solid rgba(255,255,255,.16); border-radius: 16px; padding: 12px 18px; margin-bottom: 24px;
+}
+.page-price span { font-size: .82rem; text-transform: uppercase; letter-spacing: .1em; color: rgba(255,255,255,.7); }
+.page-price strong { font-family: var(--font-head); font-size: clamp(1.6rem, 2.6vw, 2.1rem); color: var(--sun-500); }
+.page-price small { color: rgba(255,255,255,.75); }
+.page-hero-media { position: relative; max-width: 460px; justify-self: end; width: 100%; }
+.page-hero-media .main {
+  width: 100%; aspect-ratio: 4/5; object-fit: cover; border-radius: var(--radius-lg); box-shadow: var(--shadow-lg);
+}
+.page-hero-media .inset {
+  position: absolute; left: -34px; bottom: -28px; width: 44%; aspect-ratio: 1; object-fit: cover;
+  border-radius: var(--radius); border: 5px solid var(--jungle-900); box-shadow: var(--shadow-lg);
+}
+
+.detail-grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: 44px; align-items: start; }
+.detail-text h2 { font-size: clamp(1.8rem, 3.4vw, 2.5rem); color: var(--jungle-800); }
+.detail-text h2 span { color: var(--sun-500); }
+.detail-text > p { color: var(--muted); font-size: 1.03rem; }
+.detail-text .features { margin-bottom: 0; }
+
+.book-card {
+  background: var(--white); border-radius: var(--radius-lg); box-shadow: var(--shadow-lg);
+  padding: 28px; position: sticky; top: 96px;
+}
+.book-card h3 { font-size: 1.35rem; margin-bottom: 4px; color: var(--jungle-800); }
+.book-card .rate { display: flex; align-items: baseline; gap: 8px; margin: 6px 0 4px; }
+.book-card .rate strong { font-family: var(--font-head); font-size: 2rem; color: var(--sun-600); }
+.book-card .rate small { color: var(--muted); }
+.book-card .rate-note { font-size: .85rem; color: var(--muted); margin: 0 0 18px; }
+.book-card .summary { margin: 12px 0 16px; }
+
+.mini-gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.mini-gallery .g-item { aspect-ratio: 4/5; }
+
+.other-acts { background: var(--sand-100); }
+
 /* Documentation */
 .docs-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center; }
 .docs-media { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
@@ -606,8 +688,14 @@ section { padding: 110px 0; }
   .hero-bg img { object-position: center 35%; }
   .hero-content { padding: 98px 0 24px; }
   .hero-stats { margin: 12px 0 -76px; }
-  .exp-grid, .docs-grid, .booking-grid, .loc-grid, .guide-grid { grid-template-columns: 1fr; }
+  .exp-grid, .docs-grid, .booking-grid, .loc-grid, .guide-grid, .detail-grid, .page-hero-grid { grid-template-columns: 1fr; }
   .combo-strip { grid-template-columns: repeat(2, 1fr); }
+  .price-card--wide { flex-direction: column; }
+  .price-card--wide .cover { aspect-ratio: 16/9; }
+  .act-grid { grid-template-columns: repeat(2, 1fr); }
+  .page-hero-media { justify-self: center; max-width: 400px; margin-top: 10px; }
+  .page-hero-media .inset { left: -14px; }
+  .book-card { position: static; }
   .exp-media { max-width: 520px; margin: 0 auto 30px; }
   .price-grid { grid-template-columns: 1fr; }
   .review-grid { grid-template-columns: 1fr; }
@@ -641,7 +729,14 @@ section { padding: 110px 0; }
   .stat strong { font-size: 1.65rem; }
   .experience { padding-top: 120px; }
 
-  .features, .doc-cards, .doc-incl, .combo-strip { grid-template-columns: 1fr; }
+  .features, .doc-cards, .doc-incl, .combo-strip, .act-grid { grid-template-columns: 1fr; }
+  .act-img { aspect-ratio: 4/3; }
+  .price-card--wide .price-body { padding: 22px 18px; }
+  .p-opt { flex-wrap: wrap; }
+  .mini-gallery { grid-template-columns: repeat(2, 1fr); }
+  .page-hero-media { max-width: 320px; }
+  .page-hero-media .inset { width: 40%; left: -8px; bottom: -18px; }
+  .book-card { padding: 22px 18px; }
   .guide-card, .compare-box { padding: 24px 20px; }
   .steps { grid-template-columns: 1fr; }
   .gallery-grid { grid-template-columns: repeat(2, 1fr); grid-auto-rows: 160px; }
