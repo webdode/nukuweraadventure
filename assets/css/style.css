@@ -143,28 +143,28 @@ h1, h2, h3, h4 {
 /* ---------- Hero ---------- */
 .hero {
   position: relative; z-index: 2;
-  min-height: clamp(580px, 92svh, 880px);
+  min-height: 100vh; min-height: 100svh;
   display: flex; flex-direction: column; justify-content: space-between;
   color: var(--white);
   padding: 0;
 }
 .hero > .container {
-  flex: 1; display: flex; align-items: center;
+  flex: 1; display: flex; align-items: flex-end;
 }
 .hero-bg { position: absolute; inset: 0; z-index: -2; overflow: hidden; }
 .hero-bg img {
-  width: 100%; height: 100%; object-fit: cover; object-position: 62% 38%;
+  width: 100%; height: 100%; object-fit: cover; object-position: 60% 35%;
   transform: scale(1.05); animation: heroZoom 18s ease-out forwards;
 }
 @keyframes heroZoom { to { transform: scale(1); } }
 .hero::before {
   content: ""; position: absolute; inset: 0; z-index: -1;
   background:
-    linear-gradient(180deg, rgba(6,42,34,.58) 0%, rgba(6,42,34,.22) 42%, rgba(6,42,34,.84) 100%),
-    linear-gradient(90deg, rgba(6,42,34,.72) 0%, rgba(6,42,34,.34) 48%, transparent 78%);
+    linear-gradient(180deg, rgba(6,42,34,.55) 0%, rgba(6,42,34,.20) 38%, rgba(6,42,34,.86) 100%),
+    linear-gradient(90deg, rgba(6,42,34,.70) 0%, rgba(6,42,34,.32) 48%, transparent 78%);
 }
 .hero-content {
-  padding: clamp(96px, 12vh, 136px) 0 clamp(56px, 8vh, 92px);
+  padding: clamp(160px, 24vh, 260px) 0 clamp(24px, 4vh, 44px);
   max-width: 700px;
 }
 .hero-rating {
@@ -198,7 +198,7 @@ h1, h2, h3, h4 {
 
 .hero-stats {
   position: relative; z-index: 5; width: 100%;
-  margin: clamp(32px, 5.5vh, 68px) 0 -64px;
+  margin: clamp(18px, 3vh, 36px) 0 -64px;
 }
 .stats-grid {
   display: grid; grid-template-columns: repeat(4, 1fr);
@@ -677,11 +677,11 @@ section { padding: 110px 0; }
 
 /* ---------- Responsive ---------- */
 @media (max-height: 760px) and (min-width: 901px) {
-  .hero { min-height: clamp(580px, 94svh, 740px); }
-  .hero-content { padding: 90px 0 48px; }
+  .hero { min-height: 100vh; min-height: 100svh; }
+  .hero-content { padding: 145px 0 24px; }
   .hero h1 { font-size: clamp(2rem, 4.1vw, 3.35rem); }
   .hero p.lead { margin-bottom: 16px; }
-  .hero-stats { margin: 28px 0 -56px; }
+  .hero-stats { margin: 18px 0 -56px; }
   .stat { padding: 18px 14px; }
   .experience { padding-top: 136px; }
 }
@@ -710,10 +710,10 @@ section { padding: 110px 0; }
 
 @media (max-width: 900px) {
 
-  .hero { min-height: clamp(600px, 92svh, 840px); }
+  .hero { min-height: 100vh; min-height: 100svh; }
   .hero-bg img { object-position: center 35%; }
-  .hero-content { padding: 100px 0 44px; }
-  .hero-stats { margin: 32px 0 -84px; }
+  .hero-content { padding: 150px 0 24px; }
+  .hero-stats { margin: 20px 0 -84px; }
   .exp-grid, .docs-grid, .booking-grid, .loc-grid, .guide-grid, .detail-grid, .page-hero-grid { grid-template-columns: 1fr; }
   .combo-strip { grid-template-columns: repeat(2, 1fr); }
   .price-card--wide { flex-direction: column; }
@@ -738,19 +738,19 @@ section { padding: 110px 0; }
   .brand-text strong { font-size: 1.02rem; }
   .brand-text span { display: none; }
 
-  .hero { min-height: clamp(580px, 94svh, 800px); padding: 0; }
+  .hero { min-height: 100vh; min-height: 100svh; padding: 0; }
   .hero-bg img { object-position: center 30%; }
   .hero::before {
     background:
-      linear-gradient(180deg, rgba(6,42,34,.64) 0%, rgba(6,42,34,.44) 45%, rgba(6,42,34,.88) 100%);
+      linear-gradient(180deg, rgba(6,42,34,.60) 0%, rgba(6,42,34,.36) 40%, rgba(6,42,34,.90) 100%);
   }
-  .hero-content { padding: 90px 0 36px; }
+  .hero-content { padding: 132px 0 20px; }
   .hero h1 { font-size: clamp(1.9rem, 8.2vw, 2.5rem); }
   .hero .tagline { font-size: 1rem; }
   .hero p.lead { font-size: .92rem; line-height: 1.55; }
   .hero-cta .btn { flex: 1 1 auto; padding: .82em 1.2em; font-size: .94rem; }
   .hero-badge { display: block; text-align: center; font-size: .84rem; }
-  .hero-stats { margin: 28px 0 -78px; }
+  .hero-stats { margin: 18px 0 -78px; }
   .stat { padding: 15px 10px; }
   .stat strong { font-size: 1.65rem; }
   .experience { padding-top: 140px; }
