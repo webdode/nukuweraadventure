@@ -1,0 +1,12 @@
+# File yang tidak ikut di-publish sebagai static asset Cloudflare Workers
+.git
+.gitignore
+.assetsignore
+.DS_Store
+node_modules
+.wrangler
+wrangler.jsonc
+README.md
+tools
+functions
+foto-asli

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://www.nukuweraadventure.com/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.nukuweraadventure.com/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.nukuweraadventure.com/?lang=id" />
+    <image:image>
+      <image:loc>https://www.nukuweraadventure.com/assets/img/cave-tubing-bali-hero.webp</image:loc>
+      <image:title>Cave Tubing Bali — Nukuwera Ubud Jungle Canyon Adventure</image:title>
+      <image:geo_location>Tegallalang, Ubud, Bali, Indonesia</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.nukuweraadventure.com/assets/img/ubud-cave-tubing-canyon.webp</image:loc>
+      <image:title>Ubud Cave Tubing Through Historic Japanese Colonial Caves</image:title>
+      <image:geo_location>Sapat, Tegallalang, Bali, Indonesia</image:geo_location>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.nukuweraadventure.com/assets/img/adult-cave-tubing-bali.webp</image:loc>
+      <image:title>Adult Cave Tubing Bali Package at Nukuwera Tegallalang</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.nukuweraadventure.com/assets/img/kid-cave-tubing-ubud.webp</image:loc>
+      <image:title>Family and Kid-Friendly Cave Tubing Ubud Bali</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.nukuweraadventure.com/assets/img/gallery-01-japanese-cave-tubing.webp</image:loc>
+      <image:title>Lazy Cave River Tubing Through Vine-Draped Caves in Bali</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.nukuweraadventure.com/assets/img/gallery-08-pandawa-ubud-cafe.webp</image:loc>
+      <image:title>Pandawa Ubud Cafe Lunch Spot for Cave Tubing Bali Guests</image:title>
+    </image:image>
+  </url>
+</urlset>

@@ -1,0 +1,16 @@
+{
+  "name": "Nukuwera Cave Tubing Bali",
+  "short_name": "Nukuwera Tubing",
+  "description": "Trending Cave Tubing Bali adventure in Sapat, Tegallalang near Ubud — 15 historic Japanese colonial caves, crystal-clear river, guides & lunch included.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#062a22",
+  "theme_color": "#062a22",
+  "icons": [
+    {
+      "src": "assets/img/logo.webp",
+      "sizes": "150x150",
+      "type": "image/webp"
+    }
+  ]
+}
