@@ -122,10 +122,10 @@ h1, h2, h3, h4 {
 
 /* ---------- Hero ---------- */
 .hero {
-  position: relative; min-height: 100vh; min-height: 100svh;
-  display: flex; align-items: center; color: var(--white); overflow: hidden;
+  position: relative; z-index: 2; min-height: 100vh; min-height: 100svh;
+  display: flex; align-items: center; color: var(--white);
 }
-.hero-bg { position: absolute; inset: 0; z-index: -2; }
+.hero-bg { position: absolute; inset: 0; z-index: -2; overflow: hidden; }
 .hero-bg img { width: 100%; height: 100%; object-fit: cover; transform: scale(1.05); animation: heroZoom 18s ease-out forwards; }
 @keyframes heroZoom { to { transform: scale(1); } }
 .hero::before {
@@ -134,7 +134,7 @@ h1, h2, h3, h4 {
     linear-gradient(180deg, rgba(6,42,34,.55) 0%, rgba(6,42,34,.25) 40%, rgba(6,42,34,.85) 100%),
     linear-gradient(90deg, rgba(6,42,34,.6) 0%, transparent 70%);
 }
-.hero-content { padding: 140px 0 120px; max-width: 760px; }
+.hero-content { padding: 140px 0 140px; max-width: 760px; }
 .hero-rating {
   display: inline-flex; align-items: center; gap: 10px; padding: 8px 16px; border-radius: 999px;
   background: rgba(255,255,255,.14); backdrop-filter: blur(6px); font-size: .9rem; margin-bottom: 22px;
@@ -152,7 +152,7 @@ h1, h2, h3, h4 {
 }
 
 .hero-stats {
-  position: absolute; bottom: 0; left: 0; right: 0;
+  position: absolute; bottom: 0; left: 0; right: 0; z-index: 5;
   transform: translateY(50%);
 }
 .stats-grid {
@@ -161,9 +161,9 @@ h1, h2, h3, h4 {
 }
 .stat { padding: 26px 18px; text-align: center; color: var(--ink); border-right: 1px solid var(--sand-100); }
 .stat:last-child { border-right: 0; }
-.stat strong { display: block; font-family: var(--font-head); font-size: 2.2rem; color: var(--jungle-700); line-height: 1; }
+.stat strong { display: block; font-family: var(--font-head); font-size: 2.2rem; color: var(--jungle-700); line-height: 1.1; margin-bottom: 6px; }
 .stat strong small { font-size: 1rem; color: var(--muted); margin-left: 2px; }
-.stat span { font-size: .88rem; color: var(--muted); }
+.stat span { display: block; font-size: .9rem; color: var(--muted); font-weight: 500; }
 
 /* ---------- Sections ---------- */
 section { padding: 110px 0; }
