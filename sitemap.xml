@@ -3,66 +3,66 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://www.nukuweraadventure.com/</loc>
+    <loc>https://www.nukuweradventure.com/</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.nukuweraadventure.com/" />
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.nukuweraadventure.com/?lang=id" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.nukuweradventure.com/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.nukuweradventure.com/?lang=id" />
     <image:image>
-      <image:loc>https://www.nukuweraadventure.com/assets/img/cave-tubing-bali-hero.webp</image:loc>
+      <image:loc>https://www.nukuweradventure.com/assets/img/cave-tubing-bali-hero.webp</image:loc>
       <image:title>Cave Tubing Bali — Nukuwera Ubud Jungle Canyon Adventure</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://www.nukuweraadventure.com/assets/img/ubud-cave-tubing-canyon.webp</image:loc>
+      <image:loc>https://www.nukuweradventure.com/assets/img/ubud-cave-tubing-canyon.webp</image:loc>
       <image:title>Ubud Cave Tubing Through 15 Historic Japanese Caves</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://www.nukuweraadventure.com/assets/img/adult-cave-tubing-bali.webp</image:loc>
+      <image:loc>https://www.nukuweradventure.com/assets/img/adult-cave-tubing-bali.webp</image:loc>
       <image:title>Cave Tubing Bali Package at Nukuwera Tegallalang</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://www.nukuweraadventure.com/assets/img/gallery-01-japanese-cave-tubing.webp</image:loc>
+      <image:loc>https://www.nukuweradventure.com/assets/img/gallery-01-japanese-cave-tubing.webp</image:loc>
       <image:title>Lazy Cave River Tubing Through Vine-Draped Caves in Bali</image:title>
     </image:image>
   </url>
   <url>
-    <loc>https://www.nukuweraadventure.com/swing/</loc>
+    <loc>https://www.nukuweradventure.com/swing/</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.nukuweraadventure.com/swing/" />
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.nukuweraadventure.com/swing/?lang=id" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.nukuweradventure.com/swing/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.nukuweradventure.com/swing/?lang=id" />
     <image:image>
-      <image:loc>https://www.nukuweraadventure.com/assets/img/swing-jungle-valley-bali.webp</image:loc>
+      <image:loc>https://www.nukuweradventure.com/assets/img/swing-jungle-valley-bali.webp</image:loc>
       <image:title>Jungle View Swing over the Tegallalang Valley — Nukuwera Bali</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://www.nukuweraadventure.com/assets/img/swing-red-dress-ubud.webp</image:loc>
+      <image:loc>https://www.nukuweradventure.com/assets/img/swing-red-dress-ubud.webp</image:loc>
       <image:title>Bali Swing Ubud with Flying Dress at Nukuwera</image:title>
     </image:image>
   </url>
   <url>
-    <loc>https://www.nukuweraadventure.com/cycling/</loc>
+    <loc>https://www.nukuweradventure.com/cycling/</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.nukuweraadventure.com/cycling/" />
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.nukuweraadventure.com/cycling/?lang=id" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.nukuweradventure.com/cycling/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.nukuweradventure.com/cycling/?lang=id" />
     <image:image>
-      <image:loc>https://www.nukuweraadventure.com/assets/img/cycling-tegallalang-village.webp</image:loc>
+      <image:loc>https://www.nukuweradventure.com/assets/img/cycling-tegallalang-village.webp</image:loc>
       <image:title>Tegallalang Village Cycling Tour with Nukuwera Guides</image:title>
     </image:image>
   </url>
   <url>
-    <loc>https://www.nukuweraadventure.com/trekking/</loc>
+    <loc>https://www.nukuweradventure.com/trekking/</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.nukuweraadventure.com/trekking/" />
-    <xhtml:link rel="alternate" hreflang="id" href="https://www.nukuweraadventure.com/trekking/?lang=id" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.nukuweradventure.com/trekking/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.nukuweradventure.com/trekking/?lang=id" />
     <image:image>
-      <image:loc>https://www.nukuweraadventure.com/assets/img/trekking-rice-terrace-walk.webp</image:loc>
+      <image:loc>https://www.nukuweradventure.com/assets/img/trekking-rice-terrace-walk.webp</image:loc>
       <image:title>Tegallalang Village Trekking Through Rice Terraces</image:title>
     </image:image>
   </url>

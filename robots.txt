@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.nukuweraadventure.com/sitemap.xml
+Sitemap: https://www.nukuweradventure.com/sitemap.xml
