@@ -194,13 +194,14 @@ def header(active):
         cls = ' class="active"' if nav == active else ""
         return f'        <li><a href="{href}"{cls} data-i18n="{key}">{label}</a></li>'
     links = "\n".join([
-        li("nav.tubing", "../#experience", "Cave Tubing", "tubing"),
+        li("nav.tubing", "../", "Cave Tubing", "tubing"),
         li("nav.swing", "../swing/", "Swing", "swing"),
         li("nav.cycling", "../cycling/", "Cycling", "cycling"),
         li("nav.trekking", "../trekking/", "Trekking", "trekking"),
-        li("nav.prices", "../#packages", "Prices", "prices"),
+        li("nav.prices", "#booking", "Prices", "prices"),
         li("nav.gallery", "#gallery", "Gallery", "gallery"),
         '        <li><a href="#faq">FAQ</a></li>',
+        '        <li class="nav-mobile-cta"><a href="#booking" class="btn btn-primary btn-block" data-i18n="nav.book">Book Now</a></li>',
     ])
     return f'''  <header class="site-header" id="header">
     <nav class="container nav" aria-label="Main navigation">
@@ -218,12 +219,13 @@ def header(active):
 
       <div class="nav-actions">
         <div class="lang-switch" role="group" aria-label="Language">
-          <button type="button" data-lang="en" class="active">EN</button>
-          <button type="button" data-lang="id">ID</button>
+          <button type="button" data-lang="en" class="active" aria-pressed="true">EN</button>
+          <button type="button" data-lang="id" aria-pressed="false">ID</button>
         </div>
         <a href="#booking" class="btn btn-primary" data-i18n="nav.book">Book Now</a>
-        <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+          <svg class="ico-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          <svg class="ico-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6l-12 12"/></svg>
         </button>
       </div>
     </nav>
@@ -471,8 +473,8 @@ def build(pg):
           </div>
         </div>
 
+        <div id="booking">
         <form class="book-card reveal" id="activityForm" data-activity="{pg["name"]}" data-activity-id="{pg["name_id"]}" data-price="{pg["price"]}" novalidate>
-          <span id="booking" style="position:relative;top:-110px;display:block"></span>
           <h3 data-i18n="bc.title">Book {pg["name"]}</h3>
           <div class="rate"><strong>IDR {pg["price_k"]}</strong><small data-i18n="per.person">/ person</small></div>
           <p class="rate-note" data-i18n="bc.note">Publish rate per person. We'll confirm your schedule on WhatsApp.</p>
@@ -512,6 +514,7 @@ def build(pg):
           <button type="submit" class="btn btn-wa btn-block">{WA_SVG}<span data-i18n="form.submit">Send Booking via WhatsApp</span></button>
           <p class="form-notes" style="text-align:center;padding:0;margin-top:10px" data-i18n="form.redirect">You'll be redirected to WhatsApp with your booking details pre-filled.</p>
         </form>
+        </div>
       </div>
     </section>
 

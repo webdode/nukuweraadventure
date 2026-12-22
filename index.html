@@ -266,23 +266,25 @@
       </a>
 
       <ul class="nav-links" id="navLinks">
-        <li><a href="#experience" class="active" data-i18n="nav.tubing">Cave Tubing</a></li>
+        <li><a href="#top" class="active" data-i18n="nav.tubing">Cave Tubing</a></li>
         <li><a href="swing/" data-i18n="nav.swing">Swing</a></li>
         <li><a href="cycling/" data-i18n="nav.cycling">Cycling</a></li>
         <li><a href="trekking/" data-i18n="nav.trekking">Trekking</a></li>
         <li><a href="#packages" data-i18n="nav.prices">Prices</a></li>
         <li><a href="#gallery" data-i18n="nav.gallery">Gallery</a></li>
         <li><a href="#faq">FAQ</a></li>
+        <li class="nav-mobile-cta"><a href="#booking" class="btn btn-primary btn-block" data-i18n="nav.book">Book Now</a></li>
       </ul>
 
       <div class="nav-actions">
         <div class="lang-switch" role="group" aria-label="Language">
-          <button type="button" data-lang="en" class="active">EN</button>
-          <button type="button" data-lang="id">ID</button>
+          <button type="button" data-lang="en" class="active" aria-pressed="true">EN</button>
+          <button type="button" data-lang="id" aria-pressed="false">ID</button>
         </div>
         <a href="#booking" class="btn btn-primary" data-i18n="nav.book">Book Now</a>
-        <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+          <svg class="ico-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          <svg class="ico-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6l-12 12"/></svg>
         </button>
       </div>
     </nav>

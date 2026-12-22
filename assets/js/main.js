@@ -18,6 +18,29 @@
   const fmt = (n) => "IDR " + n.toLocaleString("id-ID");
   const $ = (s, c = document) => c.querySelector(s);
   const $$ = (s, c = document) => Array.from(c.querySelectorAll(s));
+  const getStore = (k) => { try { return localStorage.getItem(k); } catch (_) { return null; } };
+  const setStore = (k, v) => { try { localStorage.setItem(k, v); } catch (_) {} };
+
+  /* ---------- Support opening local files via file:// (Safari/Chrome) ---------- */
+  const fixLocalHref = (href) => {
+    if (!href || /^(https?:|mailto:|tel:|#|javascript:)/i.test(href)) return href;
+    const [base, hash] = href.split("#");
+    const [pathPart, query] = base.split("?");
+    if (pathPart.endsWith("/") || pathPart === "." || pathPart === "..") {
+      const normalized = pathPart.endsWith("/") ? pathPart + "index.html" : pathPart + "/index.html";
+      return normalized + (query ? "?" + query : "") + (hash != null ? "#" + hash : "");
+    }
+    return href;
+  };
+  const fixAllLocalLinks = () => {
+    if (window.location.protocol !== "file:") return;
+    $$("a[href]").forEach((a) => {
+      const orig = a.getAttribute("href");
+      const fixed = fixLocalHref(orig);
+      if (fixed !== orig) a.setAttribute("href", fixed);
+    });
+  };
+  fixAllLocalLinks();
 
   /* ---------- Indonesian translations (shared + home page) ---------- */
   const ID = {
@@ -247,7 +270,7 @@
   let lang =
     urlLang === "id" || urlLang === "en"
       ? urlLang
-      : localStorage.getItem("lang") || ((navigator.language || "").toLowerCase().startsWith("id") ? "id" : "en");
+      : getStore("lang") || ((navigator.language || "").toLowerCase().startsWith("id") ? "id" : "en");
 
   const S = {
     en: {
@@ -289,8 +312,13 @@
       if (v != null) el.innerHTML = v;
     });
     $$(".p-opt.best").forEach((el) => (el.dataset.label = S[l].best));
-    $$(".lang-switch button").forEach((b) => b.classList.toggle("active", b.dataset.lang === l));
-    localStorage.setItem("lang", l);
+    $$(".lang-switch button").forEach((b) => {
+      const active = b.dataset.lang === l;
+      b.classList.toggle("active", active);
+      b.setAttribute("aria-pressed", String(active));
+    });
+    setStore("lang", l);
+    fixAllLocalLinks();
     updaters.forEach((fn) => fn());
   }
 
@@ -306,12 +334,26 @@
   const navLinks = $("#navLinks");
   const menuToggle = $("#menuToggle");
   if (navLinks && menuToggle) {
-    const closeMenu = () => { navLinks.classList.remove("open"); menuToggle.setAttribute("aria-expanded", "false"); };
-    menuToggle.addEventListener("click", () => {
-      const open = navLinks.classList.toggle("open");
+    const backdrop = document.createElement("div");
+    backdrop.className = "nav-backdrop";
+    document.body.appendChild(backdrop);
+
+    const setMenu = (open) => {
+      navLinks.classList.toggle("open", open);
+      backdrop.classList.toggle("open", open);
       menuToggle.setAttribute("aria-expanded", String(open));
+      menuToggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+      document.body.style.overflow = open ? "hidden" : "";
+    };
+    menuToggle.addEventListener("click", () => setMenu(!navLinks.classList.contains("open")));
+    backdrop.addEventListener("click", () => setMenu(false));
+    $$("a", navLinks).forEach((a) => a.addEventListener("click", () => setMenu(false)));
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && navLinks.classList.contains("open")) setMenu(false);
     });
-    $$("a", navLinks).forEach((a) => a.addEventListener("click", closeMenu));
+    window.addEventListener("resize", () => {
+      if (window.innerWidth > 980 && navLinks.classList.contains("open")) setMenu(false);
+    });
   }
 
   /* ---------- WhatsApp links ---------- */
