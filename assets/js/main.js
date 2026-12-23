@@ -7,6 +7,7 @@
   /* ---------- CONFIG (edit here) ---------- */
   const CONFIG = {
     whatsapp: "6285156611770", // nomor WhatsApp reservasi (sama dengan RTB Tubing)
+    email: "dodenonton@gmail.com",
     prices: {
       online: { adult: 250000, kid: 250000 },   // Book online
       location: { adult: 600000, kid: 600000 }, // Bayar di tempat (publish rate)
@@ -191,7 +192,7 @@
 
     "bk.eyebrow": "Pesan Sekarang",
     "bk.title": "Siap coba <span>Cave Tubing Bali?</span>",
-    "bk.sub": "Isi formulir dan kirim langsung ke tim kami via WhatsApp. Kami akan konfirmasi jadwal dan menjawab pertanyaanmu dengan cepat.",
+    "bk.sub": "Isi formulir dan kirim langsung ke tim kami via WhatsApp atau Email. Kami akan konfirmasi jadwal dan menjawab pertanyaanmu dengan cepat.",
     "bk.call": "Telepon kami",
     "bk.emailWhyTitle": "Mengapa Kami Menggunakan dodenonton@gmail.com",
     "bk.emailWhyText": "Kami sengaja menggunakan alamat Gmail pribadi (dodenonton@gmail.com) daripada email bisnis Nukuwera karena kami berlangganan Google AI Pro—yang memerlukan akun Google pribadi dan bukan akun bisnis—serta karena kami mengelola beberapa situs wisata Bali. Menggunakan satu kotak masuk terpusat membantu kami mengelola dan membalas semua email tamu yang masuk jauh lebih cepat dan andal.",
@@ -214,7 +215,8 @@
     "form.n1": "Mohon datang minimal 15 menit sebelum jam mulai yang dipilih.",
     "form.n2": "Untuk booking online, mohon selesaikan pembayaran sebelum tiba di lokasi.",
     "form.submit": "Kirim Booking via WhatsApp",
-    "form.redirect": "Kamu akan diarahkan ke WhatsApp dengan detail booking yang sudah terisi.",
+    "form.submitEmail": "Kirim Booking via Email",
+    "form.redirect": "Pilih WhatsApp atau Email — detail booking kamu akan terisi otomatis.",
     "form.prefTime": "Waktu yang diinginkan",
     "time.morning": "Pagi",
     "time.midday": "Siang",
@@ -401,6 +403,9 @@
     return t.toISOString().slice(0, 10);
   };
   const openWA = (msg) => window.open(`https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(msg)}`, "_blank", "noopener");
+  const openEmail = (subject, body) => {
+    window.location.href = `mailto:${CONFIG.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+  };
 
   /* ---------- Cave tubing booking form (home) ---------- */
   const form = $("#bookingForm");
@@ -460,14 +465,14 @@
       update();
     }));
 
-    form.addEventListener("submit", (e) => {
-      e.preventDefault();
+    const buildCaveBooking = (forEmail) => {
       const s = S[lang];
       const name = form.name.value.trim();
-      if (!name) { alert(s.errName); form.name.focus(); return; }
-      if (!form.date.value) { alert(s.errDate); form.date.focus(); return; }
-      if (qty.adult + qty.kid < 1) { alert(s.errPax); return; }
+      if (!name) { alert(s.errName); form.name.focus(); return null; }
+      if (!form.date.value) { alert(s.errDate); form.date.focus(); return null; }
+      if (qty.adult + qty.kid < 1) { alert(s.errPax); return null; }
       const { lines, total } = calc();
+      const totalLine = forEmail ? `${s.waTotal}: ${fmt(total)}` : `*${s.waTotal}: ${fmt(total)}*`;
       const msg = [
         s.waIntro, "",
         `• ${s.waName}: ${name}`,
@@ -478,11 +483,28 @@
         "",
         ...lines.filter((l) => l.n > 0).map((l) => `- ${s[l.key]} × ${l.n} = ${fmt(l.sub)}`),
         "",
-        `*${s.waTotal}: ${fmt(total)}*`,
+        totalLine,
         form.message.value.trim() ? `\n${s.waMsg}: ${form.message.value.trim()}` : null,
       ].filter((x) => x !== null).join("\n");
-      openWA(msg);
+      const subject = lang === "id"
+        ? `Booking Cave Tubing — Nukuwera Adventure — ${name} (${form.date.value})`
+        : `Cave Tubing Booking — Nukuwera Adventure — ${name} (${form.date.value})`;
+      return { subject, msg };
+    };
+
+    form.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const res = buildCaveBooking(false);
+      if (res) openWA(res.msg);
     });
+
+    const emailBtn = $("[data-send-email]", form);
+    if (emailBtn) {
+      emailBtn.addEventListener("click", () => {
+        const res = buildCaveBooking(true);
+        if (res) openEmail(res.subject, res.msg);
+      });
+    }
   }
 
   /* ---------- Activity booking form (Swing / Cycling / Trekking) ---------- */
@@ -509,13 +531,13 @@
       update();
     }));
 
-    aForm.addEventListener("submit", (e) => {
-      e.preventDefault();
+    const buildActivityBooking = (forEmail) => {
       const s = S[lang];
       const name = aForm.name.value.trim();
-      if (!name) { alert(s.errName); aForm.name.focus(); return; }
-      if (!aForm.date.value) { alert(s.errDate); aForm.date.focus(); return; }
+      if (!name) { alert(s.errName); aForm.name.focus(); return null; }
+      if (!aForm.date.value) { alert(s.errDate); aForm.date.focus(); return null; }
       const timeSel = aForm.time;
+      const totalLine = forEmail ? `${s.waTotal}: ${fmt(pax * price)}` : `*${s.waTotal}: ${fmt(pax * price)}*`;
       const msg = [
         `${s.waIntroAct} ${actName()}.`, "",
         `• ${s.waName}: ${name}`,
@@ -524,11 +546,28 @@
         aForm.country.value.trim() ? `• ${s.waCountry}: ${aForm.country.value.trim()}` : null,
         `- ${actName()} × ${pax} = ${fmt(pax * price)}`,
         "",
-        `*${s.waTotal}: ${fmt(pax * price)}*`,
+        totalLine,
         aForm.message.value.trim() ? `\n${s.waMsg}: ${aForm.message.value.trim()}` : null,
       ].filter((x) => x !== null).join("\n");
-      openWA(msg);
+      const subject = lang === "id"
+        ? `Booking ${actName()} — Nukuwera Adventure — ${name} (${aForm.date.value})`
+        : `${actName()} Booking — Nukuwera Adventure — ${name} (${aForm.date.value})`;
+      return { subject, msg };
+    };
+
+    aForm.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const res = buildActivityBooking(false);
+      if (res) openWA(res.msg);
     });
+
+    const aEmailBtn = $("[data-send-email]", aForm);
+    if (aEmailBtn) {
+      aEmailBtn.addEventListener("click", () => {
+        const res = buildActivityBooking(true);
+        if (res) openEmail(res.subject, res.msg);
+      });
+    }
   }
 
   /* ---------- Misc ---------- */

@@ -78,6 +78,9 @@ h1, h2, h3, h4 {
 .btn-outline:hover { background: var(--jungle-700); color: var(--white); }
 .btn-wa { background: #25d366; color: var(--white); }
 .btn-wa:hover { background: #1fb457; }
+.btn-mail { background: var(--jungle-800); color: var(--white); }
+.btn-mail:hover { background: var(--jungle-900); }
+.form-actions { display: grid; gap: 10px; }
 .btn-block { width: 100%; }
 .btn svg { width: 1.2em; height: 1.2em; }
 

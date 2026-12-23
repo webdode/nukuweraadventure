@@ -6,6 +6,7 @@ from pathlib import Path
 ROOT = Path("/Users/user/.gemini/antigravity/scratch/nukuwer-tubing")
 DOMAIN = "https://www.nukuwera.com"
 WA_SVG = '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4c-1-1.6-1.5-3.3-1.5-5.2C2.2 6.6 6.6 2.2 12 2.2c2.6 0 5.1 1 7 2.9 1.9 1.9 2.9 4.3 2.9 7 0 5.4-4.4 9.7-9.9 9.7zm8.4-18.1C18.2 1.5 15.2.3 12 .3 5.5.3.2 5.6.2 12.1c0 2.1.5 4.1 1.6 5.9L.1 24l6.1-1.6c1.7.9 3.7 1.4 5.7 1.4 6.5 0 11.8-5.3 11.8-11.8 0-3.1-1.2-6.1-3.4-8.3z"/></svg>'
+MAIL_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>'
 
 ICONS = {
     "view": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20l6-9 4 5 3-4 5 8z"/><circle cx="17" cy="6" r="2"/></svg>',
@@ -311,7 +312,7 @@ def build(pg):
         "pg.eyebrow": idd["eyebrow"], "pg.h1": idd["h1"], "pg.lead": idd["lead"],
         "pg.priceLbl": "Harga publish", "pg.cta1": "Booking via WhatsApp", "pg.cta2": "Lihat Cave Tubing",
         "pg.h2": idd["h2"], "pg.p1": idd["p1"], "pg.p2": idd["p2"],
-        "bc.title": f"Booking {pg['name_id']}", "bc.note": "Harga publish per orang. Kami akan konfirmasi jadwal via WhatsApp.",
+        "bc.title": f"Booking {pg['name_id']}", "bc.note": "Harga publish per orang. Kami akan konfirmasi jadwal via WhatsApp atau Email.",
         "pg.galEyebrow": "Galeri", "pg.galTitle": idd["gal_title"], "pg.galSub": "Klik foto untuk memperbesar.",
         "oa.eyebrow": "Aktivitas Lainnya", "oa.title": "Lengkapi harimu di <span>Nukuwera</span>",
         "oa.sub": "Semua aktivitas berada di lembah hijau yang sama di Sapat, Tegallalang.",
@@ -426,7 +427,7 @@ def build(pg):
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;700;800&display=swap" rel="stylesheet" />
   <link rel="preload" as="image" href="../assets/img/{hm[0]}" type="image/webp" />
-  <link rel="stylesheet" href="../assets/css/style.css?v=2" />
+  <link rel="stylesheet" href="../assets/css/style.css?v=3" />
 
   <script type="application/ld+json">
 {json.dumps(schema, ensure_ascii=False, indent=2)}
@@ -479,7 +480,7 @@ def build(pg):
         <form class="book-card reveal" id="activityForm" data-activity="{pg["name"]}" data-activity-id="{pg["name_id"]}" data-price="{pg["price"]}" novalidate>
           <h3 data-i18n="bc.title">Book {pg["name"]}</h3>
           <div class="rate"><strong>IDR {pg["price_k"]}</strong><small data-i18n="per.person">/ person</small></div>
-          <p class="rate-note" data-i18n="bc.note">Publish rate per person. We'll confirm your schedule on WhatsApp.</p>
+          <p class="rate-note" data-i18n="bc.note">Publish rate per person. We'll confirm your schedule via WhatsApp or Email.</p>
           <div class="field">
             <label for="aName" data-i18n="form.name">Full name</label>
             <input type="text" id="aName" name="name" required autocomplete="name" />
@@ -513,8 +514,11 @@ def build(pg):
             <textarea id="aMsg" name="message" rows="2"></textarea>
           </div>
           <div class="summary" aria-live="polite"></div>
-          <button type="submit" class="btn btn-wa btn-block">{WA_SVG}<span data-i18n="form.submit">Send Booking via WhatsApp</span></button>
-          <p class="form-notes" style="text-align:center;padding:0;margin-top:10px" data-i18n="form.redirect">You'll be redirected to WhatsApp with your booking details pre-filled.</p>
+          <div class="form-actions">
+            <button type="submit" class="btn btn-wa btn-block">{WA_SVG}<span data-i18n="form.submit">Send Booking via WhatsApp</span></button>
+            <button type="button" class="btn btn-mail btn-block" data-send-email>{MAIL_SVG}<span data-i18n="form.submitEmail">Send Booking via Email</span></button>
+          </div>
+          <p class="form-notes" style="text-align:center;padding:0;margin-top:10px" data-i18n="form.redirect">Choose WhatsApp or Email — your booking details will be pre-filled automatically.</p>
         </form>
         </div>
       </div>
