@@ -1,7 +1,7 @@
 /**
  * Cloudflare Pages Edge Middleware
- * - Permanently redirects (301) non-www (nukuweradventure.com) -> https://www.nukuweradventure.com
- * - Enforces HTTPS on www.nukuweradventure.com
+ * - Permanently redirects (301) non-www (nukuwera.com) -> https://www.nukuwera.com
+ * - Enforces HTTPS on www.nukuwera.com
  * - Prevents duplicate SEO indexing of *.pages.dev preview URLs
  */
 export async function onRequest(context) {
@@ -10,11 +10,11 @@ export async function onRequest(context) {
 
   // 301 Redirect non-www (apex) or HTTP www -> HTTPS www
   if (
-    host === "nukuweradventure.com" ||
-    (host === "www.nukuweradventure.com" && url.protocol === "http:")
+    host === "nukuwera.com" ||
+    (host === "www.nukuwera.com" && url.protocol === "http:")
   ) {
     url.protocol = "https:";
-    url.hostname = "www.nukuweradventure.com";
+    url.hostname = "www.nukuwera.com";
     return Response.redirect(url.toString(), 301);
   }
 
