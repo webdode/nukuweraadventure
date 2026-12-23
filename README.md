@@ -50,7 +50,7 @@ tools/convert_to_webp.py
 
 ### 1. Push ke GitHub
 ```bash
-cd nukuwer-tubing
+cd nukuwera-tubing
 git init && git add . && git commit -m "Website Nukuwera Cave Tubing Bali"
 git branch -M main
 git remote add origin https://github.com/USERNAME/nukuwera-tubing.git
