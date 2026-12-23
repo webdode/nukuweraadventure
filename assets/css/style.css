@@ -526,9 +526,18 @@ section { padding: 110px 0; }
 .contact-list .ico { flex: none; width: 46px; height: 46px; border-radius: 14px; display: grid; place-items: center; background: var(--sun-500); }
 .contact-list .ico.wa { background: #25d366; }
 .contact-list .ico.ig { background: linear-gradient(45deg, #f09433, #dc2743, #bc1888); }
+.contact-list .ico.mail { background: var(--river-400); }
 .contact-list .ico svg { width: 22px; height: 22px; }
 .contact-list small { display: block; color: rgba(255,255,255,.6); font-size: .8rem; }
 .contact-list strong { font-size: 1rem; }
+
+.email-note {
+  margin-top: 20px; padding: 18px 20px; border-radius: var(--radius);
+  background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.1);
+  border-left: 3px solid var(--river-400);
+}
+.email-note h3 { font-size: .96rem; color: var(--white); margin: 0 0 6px; }
+.email-note p { margin: 0; font-size: .86rem; line-height: 1.6; color: rgba(255,255,255,.76); }
 
 .booking-form {
   background: var(--white); color: var(--ink); border-radius: var(--radius-lg); padding: 34px; box-shadow: var(--shadow-lg);
