@@ -6,7 +6,7 @@
 
   /* ---------- CONFIG (edit here) ---------- */
   const CONFIG = {
-    whatsapp: "6281804455858", // WhatsApp resmi (banner & Linktree @nukuweradventure)
+    whatsapp: "6285156611770", // nomor WhatsApp reservasi (sama dengan RTB Tubing)
     prices: {
       online: { adult: 250000, kid: 250000 },   // Book online
       location: { adult: 600000, kid: 600000 }, // Bayar di tempat (publish rate)

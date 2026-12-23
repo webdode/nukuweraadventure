@@ -18,7 +18,7 @@ Website resmi bertema **Cave Tubing Bali** untuk **Nukuwera Adventure** (`@nukuw
 - Halaman Swing/Cycling/Trekking dibuat oleh `tools/build_activity_pages.py` (edit teks/harga di sana lalu jalankan `python3 tools/build_activity_pages.py`).
 
 - **Kontak resmi** (terverifikasi dari Linktree `@nukuweradventure`):
-  - WhatsApp: `+62 818-0445-5858`
+  - WhatsApp: `+62 851-5661-1770`
   - Google Maps: `https://goo.gl/maps/nNQYxbjagBYTRiNw6`
   - Instagram: `@nukuweradventure` & `@pandawaubudcafe`
 

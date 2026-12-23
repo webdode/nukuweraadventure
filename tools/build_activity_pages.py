@@ -264,7 +264,7 @@ def footer():
         <div>
           <h4 data-i18n="ft.contact">Contact</h4>
           <ul>
-            <li><a href="https://wa.me/6281804455858" target="_blank" rel="noopener" class="js-wa">WhatsApp +62 818-0445-5858</a></li>
+            <li><a href="https://wa.me/6285156611770" target="_blank" rel="noopener" class="js-wa">WhatsApp +62 851-5661-1770</a></li>
             <li><a href="mailto:dodenonton@gmail.com">dodenonton@gmail.com</a></li>
             <li><a href="https://www.instagram.com/nukuweradventure/" target="_blank" rel="noopener">Instagram @nukuweradventure</a></li>
             <li><a href="https://goo.gl/maps/nNQYxbjagBYTRiNw6" target="_blank" rel="noopener">Jl. Raya Sapat, Tegallalang, Gianyar, Bali 80561</a></li>
@@ -278,7 +278,7 @@ def footer():
     </div>
   </footer>
 
-  <a href="https://wa.me/6281804455858" class="wa-float js-wa" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <a href="https://wa.me/6285156611770" class="wa-float js-wa" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
     {WA_SVG}
   </a>'''
 
@@ -365,7 +365,7 @@ def build(pg):
                 "@id": f"{DOMAIN}/#business",
                 "name": "Nukuwera Cave Tubing Adventure & Cafe Ubud",
                 "url": f"{DOMAIN}/",
-                "telephone": "+62-818-0445-5858",
+                "telephone": "+62-851-5661-1770",
                 "email": "dodenonton@gmail.com",
                 "image": f"{DOMAIN}/assets/img/cave-tubing-bali-hero.webp",
                 "priceRange": "IDR 250,000 - IDR 650,000",
