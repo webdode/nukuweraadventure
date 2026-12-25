@@ -266,7 +266,7 @@ def footer():
           <h4 data-i18n="ft.contact">Contact</h4>
           <ul>
             <li><a href="https://wa.me/6285156611770" target="_blank" rel="noopener" class="js-wa">WhatsApp +62 851-5661-1770</a></li>
-            <li><a href="mailto:dodenonton@gmail.com">dodenonton@gmail.com</a></li>
+            <li><a href="mailto:gatotmananta@gmail.com">gatotmananta@gmail.com</a></li>
             <li><a href="https://www.instagram.com/nukuweradventure/" target="_blank" rel="noopener">Instagram @nukuweradventure</a></li>
             <li><a href="https://goo.gl/maps/nNQYxbjagBYTRiNw6" target="_blank" rel="noopener">Jl. Raya Sapat, Tegallalang, Gianyar, Bali 80561</a></li>
           </ul>
@@ -367,7 +367,7 @@ def build(pg):
                 "name": "Nukuwera Cave Tubing Adventure & Cafe Ubud",
                 "url": f"{DOMAIN}/",
                 "telephone": "+62-851-5661-1770",
-                "email": "dodenonton@gmail.com",
+                "email": "gatotmananta@gmail.com",
                 "image": f"{DOMAIN}/assets/img/cave-tubing-bali-hero.webp",
                 "priceRange": "IDR 250,000 - IDR 650,000",
                 "address": {"@type": "PostalAddress", "streetAddress": "Jl. Raya Sapat",

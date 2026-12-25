@@ -7,7 +7,7 @@
   /* ---------- CONFIG (edit here) ---------- */
   const CONFIG = {
     whatsapp: "6285156611770", // nomor WhatsApp reservasi (sama dengan RTB Tubing)
-    email: "dodenonton@gmail.com",
+    email: "gatotmananta@gmail.com",
     prices: {
       online: { adult: 250000, kid: 250000 },   // Book online
       location: { adult: 600000, kid: 600000 }, // Bayar di tempat (publish rate)
@@ -194,8 +194,8 @@
     "bk.title": "Siap coba <span>Cave Tubing Bali?</span>",
     "bk.sub": "Isi formulir dan kirim langsung ke tim kami via WhatsApp atau Email. Kami akan konfirmasi jadwal dan menjawab pertanyaanmu dengan cepat.",
     "bk.call": "Telepon kami",
-    "bk.emailWhyTitle": "Mengapa Kami Menggunakan dodenonton@gmail.com",
-    "bk.emailWhyText": "Kami sengaja menggunakan alamat Gmail pribadi (dodenonton@gmail.com) daripada email bisnis Nukuwera karena kami berlangganan Google AI Pro—yang memerlukan akun Google pribadi dan bukan akun bisnis—serta karena kami mengelola beberapa situs wisata Bali. Menggunakan satu kotak masuk terpusat membantu kami mengelola dan membalas semua email tamu yang masuk jauh lebih cepat dan andal.",
+    "bk.emailWhyTitle": "Mengapa Kami Menggunakan gatotmananta@gmail.com",
+    "bk.emailWhyText": "Kami sengaja menggunakan alamat Gmail pribadi (gatotmananta@gmail.com) daripada email bisnis Nukuwera karena kami berlangganan Google AI Pro—yang memerlukan akun Google pribadi dan bukan akun bisnis—serta karena kami mengelola beberapa situs wisata Bali. Menggunakan satu kotak masuk terpusat membantu kami mengelola dan membalas semua email tamu yang masuk jauh lebih cepat dan andal.",
     "form.title": "Formulir Booking",
     "form.sub": "Booking online IDR 250K / orang, atau bayar di tempat dengan harga publish IDR 600K.",
     "form.payOnline": "Booking Online",
