@@ -207,7 +207,7 @@ def header(active):
     return f'''  <header class="site-header" id="header">
     <nav class="container nav" aria-label="Main navigation">
       <a href="../" class="brand" aria-label="Nukuwera Adventure home">
-        <img src="../assets/img/logo.webp" alt="Nukuwera Tubing Adventure official logo" width="46" height="46" />
+        <img src="../assets/img/logo.webp?v=2" alt="Nukuwera Tubing Adventure official logo" width="46" height="46" />
         <span class="brand-text">
           <strong>Nukuwera Adventure</strong>
           <span>Cave Tubing · Ubud Bali</span>
@@ -239,7 +239,7 @@ def footer():
       <div class="footer-grid">
         <div>
           <a href="../" class="brand">
-            <img src="../assets/img/logo.webp" alt="Nukuwera Adventure logo" width="46" height="46" />
+            <img src="../assets/img/logo.webp?v=2" alt="Nukuwera Adventure logo" width="46" height="46" />
             <span class="brand-text"><strong>Nukuwera Adventure</strong><span>Cave Tubing · Ubud Bali</span></span>
           </a>
           <p data-i18n="ft.about">Cave tubing through 15 historic Japanese caves, jungle swing, village cycling &amp; trekking, plus Pandawa Ubud Cafe in Sapat, Tegallalang near Ubud.</p>
@@ -420,16 +420,16 @@ def build(pg):
   <meta name="twitter:description" content="{pg["desc"]}" />
   <meta name="twitter:image" content="{DOMAIN}/assets/img/{pg["og"]}" />
 
-  <link rel="icon" href="/favicon.ico" sizes="48x48" />
-  <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png" />
-  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png" />
-  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <link rel="icon" href="/favicon.ico?v=2" sizes="48x48" />
+  <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png?v=2" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png?v=2" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=2" />
   <link rel="manifest" href="../site.webmanifest" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;700;800&display=swap" rel="stylesheet" />
   <link rel="preload" as="image" href="../assets/img/{hm[0]}" type="image/webp" />
-  <link rel="stylesheet" href="../assets/css/style.css?v=4" />
+  <link rel="stylesheet" href="../assets/css/style.css?v=5" />
 
   <script type="application/ld+json">
 {json.dumps(schema, ensure_ascii=False, indent=2)}
