@@ -17,7 +17,7 @@ Website resmi bertema **Cave Tubing Ubud Bali**, berlokasi di Sapat, Tegallalang
 | Cycling + Cave Tubing | `/` | IDR 1.200.000 | IDR 750.000 |
 | Trekking + Cave Tubing | `/` | IDR 900.000 | IDR 550.000 |
 
-- Inklusi Cave Tubing: durasi ±40 menit, 1 ban untuk 1 orang, makan siang di akhir trip (Nasi Goreng atau Mie Goreng), perlengkapan keselamatan standar, shower, loker & ruang ganti, pemandu profesional, dan asuransi.
+- Inklusi Cave Tubing: durasi ±40 menit, usia 3 tahun ke atas single tube (1 ban 1 orang) & di bawah 3 tahun tandem bersama orang tua, debit air selalu stabil selutut orang dewasa walau hujan deras (diatur penjaga dam air), makan siang di akhir trip (Nasi Goreng atau Mie Goreng), perlengkapan keselamatan standar, shower, loker & ruang ganti, pemandu profesional, dan asuransi.
 - Khusus harga Domestik / Lokal wajib menunjukkan KTP atau KITAS asli saat check-in.
 - Pembatalan di hari yang sama untuk Village Cycling & Village Trekking dikenakan biaya pembatalan.
 - Halaman Swing/Cycling/Trekking dibuat oleh `tools/build_activity_pages.py` (edit teks/harga di sana lalu jalankan `python3 tools/build_activity_pages.py`).
