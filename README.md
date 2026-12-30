@@ -1,10 +1,10 @@
-# Nukuwera Cave Tubing Bali — www.nukuwera.com
+# Cave Tubing Ubud Bali — www.nukuwera.com
 
-Website resmi bertema **Cave Tubing Bali** untuk **Nukuwera Adventure** (`@nukuweradventure`), berlokasi di Sapat, Tegallalang, dekat Ubud, Bali.
+Website resmi bertema **Cave Tubing Ubud Bali**, berlokasi di Sapat, Tegallalang, dekat Ubud, Bali.
 
 - **Domain utama (Canonical SEO):** `https://www.nukuwera.com/`
-- **Semua foto & logo** diunduh langsung dari Instagram `@nukuweradventure` dan dikonversi ke format **WebP** optimal.
-- **Harga sesuai banner resmi Nukuwera:**
+- **Semua foto & logo** menggunakan format **WebP** optimal dengan emblem orisinal bebas copyright.
+- **Harga resmi:**
 
 | Aktivitas | Halaman | Harga / orang |
 |---|---|---|
@@ -17,10 +17,10 @@ Website resmi bertema **Cave Tubing Bali** untuk **Nukuwera Adventure** (`@nukuw
 - Inklusi Cave Tubing: perlengkapan river tubing, sabun & loker, guide assistant, makan siang di Pandawa Ubud Cafe. Trip setiap hari 10.00 – 17.00 WITA.
 - Halaman Swing/Cycling/Trekking dibuat oleh `tools/build_activity_pages.py` (edit teks/harga di sana lalu jalankan `python3 tools/build_activity_pages.py`).
 
-- **Kontak resmi** (terverifikasi dari Linktree `@nukuweradventure`):
+- **Kontak resmi:**
   - WhatsApp: `+62 851-5661-1770`
+  - Email: `gatotmananta@gmail.com`
   - Google Maps: `https://goo.gl/maps/nNQYxbjagBYTRiNw6`
-  - Instagram: `@nukuweradventure` & `@pandawaubudcafe`
 
 ## Optimasi SEO — Tren Cave Tubing Bali (Terpusat di `www.nukuwera.com`)
 
@@ -42,7 +42,7 @@ _headers
 functions/_middleware.js # Redirect 301 non-www -> www & noindex *.pages.dev
 assets/css/style.css
 assets/js/main.js
-assets/img/*.webp        # 19 foto & logo asli dari IG @nukuweradventure
+assets/img/*.webp        # Foto & logo WebP optimal
 tools/convert_to_webp.py
 ```
 
@@ -51,7 +51,7 @@ tools/convert_to_webp.py
 ### 1. Push ke GitHub
 ```bash
 cd nukuwera-tubing
-git init && git add . && git commit -m "Website Nukuwera Cave Tubing Bali"
+git init && git add . && git commit -m "Website Cave Tubing Ubud Bali"
 git branch -M main
 git remote add origin https://github.com/USERNAME/nukuwera-tubing.git
 git push -u origin main

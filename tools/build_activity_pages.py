@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate /swing/, /cycling/, /trekking/ pages for Nukuwera Adventure."""
+"""Generate /swing/, /cycling/, /trekking/ pages for Cave Tubing Ubud Bali."""
 import json
 from pathlib import Path
 
@@ -23,17 +23,17 @@ ICONS = {
 
 CARDS = {
     "tubing": dict(href="../#experience", img="cave-tubing-river-canyon-rapids.webp", w=480, h=640,
-                   alt="Cave tubing through the jungle canyon river at Nukuwera Tegallalang",
+                   alt="Cave Tubing Ubud Bali through the jungle canyon river in Tegallalang",
                    price="🔒 Online Rate", t_key="act.tubing", t="Cave Tubing (15 Caves)",
                    d_key="act.tubingD", d="Float through 15 historic Japanese caves — lunch included.",
                    m_key="act.moreT", m="Explore Cave Tubing →"),
     "swing": dict(href="../swing/", img="swing-red-dress-ubud.webp", w=701, h=876,
-                  alt="Jungle View Swing over the Tegallalang valley at Nukuwera Bali",
+                  alt="Jungle View Swing over the Tegallalang valley in Ubud Bali",
                   price="IDR 290K", t_key="act.swing", t="Jungle View Swing",
                   d_key="act.swingD", d="Dare your adrenaline on the high swing that overlooks the jungle valley.",
                   m_key="act.more", m="Explore Swing →"),
     "cycling": dict(href="../cycling/", img="cycling-tegallalang-village.webp", w=488, h=884,
-                    alt="Group village cycling through Tegallalang rice fields with Nukuwera guides",
+                    alt="Group village cycling through Tegallalang rice fields with local guides",
                     price="IDR 650K", t_key="act.cycling", t="Village Cycling",
                     d_key="act.cyclingD", d="Ride with your group and our cycling guides through the beauty of Tegallalang village.",
                     m_key="act.more2", m="Explore Cycling →"),
@@ -48,15 +48,15 @@ PAGES = [
     dict(
         slug="swing", nav="swing", price=290000, price_k="290K",
         name="Jungle View Swing", name_id="Jungle View Swing",
-        title="Bali Jungle Swing Ubud — Nukuwera Tegallalang | IDR 290K",
-        title_id="Bali Jungle Swing Ubud — Nukuwera Tegallalang | IDR 290K",
-        desc="Dare your adrenaline on the Nukuwera Jungle View Swing in Tegallalang near Ubud — a high swing overlooking the lush jungle valley. Publish rate IDR 290K/person. Combine with Cave Tubing & lunch at Pandawa Ubud Cafe.",
-        keywords="bali swing, jungle swing ubud, tegallalang swing, bali jungle swing price, nukuwera swing, ubud swing valley view, ayunan bali tegallalang",
+        title="Bali Jungle Swing Ubud — Cave Tubing Ubud Bali | IDR 290K",
+        title_id="Bali Jungle Swing Ubud — Cave Tubing Ubud Bali | IDR 290K",
+        desc="Dare your adrenaline on the Jungle View Swing in Tegallalang near Ubud — a high swing overlooking the lush jungle valley. Publish rate IDR 290K/person. Combine with Cave Tubing Ubud Bali & lunch at Pandawa Ubud Cafe.",
+        keywords="bali swing, jungle swing ubud, tegallalang swing, bali jungle swing price, cave tubing ubud bali swing, ubud swing valley view, ayunan bali tegallalang",
         og="swing-jungle-valley-bali.webp",
-        hero_main=("swing-jungle-valley-bali.webp", 768, 960, "Guest in red flying dress on the Nukuwera Jungle View Swing above the Tegallalang valley"),
-        hero_inset=("swing-mirror-pond-bali.webp", 360, 318, "Bali swing reflected in the infinity pond at Nukuwera"),
+        hero_main=("swing-jungle-valley-bali.webp", 768, 960, "Guest in red flying dress on the Jungle View Swing above the Tegallalang valley"),
+        hero_inset=("swing-mirror-pond-bali.webp", 360, 318, "Bali swing reflected in the infinity pond in Tegallalang Ubud"),
         en=dict(
-            eyebrow="Bali Swing · Nukuwera Adventure",
+            eyebrow="Bali Swing · Cave Tubing Ubud Bali",
             h1="<em>Jungle View Swing</em> — Tegallalang, Ubud",
             lead="Dare your adrenaline on the high swing that overlooks the valley. Fly above the tropical jungle of Tegallalang and capture the most iconic Bali photo of your trip.",
             h2="Fly high above the <span>Tegallalang jungle</span>",
@@ -69,10 +69,10 @@ PAGES = [
             gal_title="Moments on the <span>Jungle Swing</span>",
             faq=[("How much is the Jungle View Swing?", "The publish rate is IDR 290.000 per person. Book via WhatsApp or the booking form on this page."),
                  ("Can I combine the swing with cave tubing?", "Yes! The swing is in the same area as our cave tubing in Sapat, Tegallalang, so you can easily enjoy both on the same day. Message us on WhatsApp to arrange your combo."),
-                 ("Where is the Jungle View Swing?", "At Nukuwera Adventure, Jl. Raya Sapat, Tegallalang, Gianyar, Bali — about 25 minutes north of Ubud center.")],
+                 ("Where is the Jungle View Swing?", "At our Cave Tubing Ubud Bali base on Jl. Raya Sapat, Tegallalang, Gianyar, Bali — about 25 minutes north of Ubud center.")],
         ),
         id=dict(
-            eyebrow="Bali Swing · Nukuwera Adventure",
+            eyebrow="Bali Swing · Cave Tubing Ubud Bali",
             h1="<em>Jungle View Swing</em> — Tegallalang, Ubud",
             lead="Uji adrenalinmu di ayunan tinggi yang menghadap lembah. Terbang di atas hutan tropis Tegallalang dan abadikan foto Bali paling ikonik dalam perjalananmu.",
             h2="Terbang tinggi di atas <span>hutan Tegallalang</span>",
@@ -85,7 +85,7 @@ PAGES = [
             gal_title="Momen di <span>Jungle Swing</span>",
             faq=[("Berapa harga Jungle View Swing?", "Harga publish IDR 290.000 per orang. Booking via WhatsApp atau formulir di halaman ini."),
                  ("Bisakah digabung dengan cave tubing?", "Bisa! Ayunan berada di area yang sama dengan cave tubing kami di Sapat, Tegallalang, jadi kamu bisa menikmati keduanya di hari yang sama. Chat kami via WhatsApp untuk mengatur paket kombinasi."),
-                 ("Di mana lokasi Jungle View Swing?", "Di Nukuwera Adventure, Jl. Raya Sapat, Tegallalang, Gianyar, Bali — sekitar 25 menit ke utara dari pusat Ubud.")],
+                 ("Di mana lokasi Jungle View Swing?", "Di base Cave Tubing Ubud Bali, Jl. Raya Sapat, Tegallalang, Gianyar, Bali — sekitar 25 menit ke utara dari pusat Ubud.")],
         ),
         gallery=[("swing-jungle-valley-bali.webp", 768, 960, "Flying dress moment on the Jungle View Swing"),
                  ("swing-white-dress-tegallalang.webp", 360, 480, "White dress swing over the Tegallalang jungle"),
@@ -96,15 +96,15 @@ PAGES = [
     dict(
         slug="cycling", nav="cycling", price=650000, price_k="650K",
         name="Village Cycling", name_id="Village Cycling (Bersepeda Desa)",
-        title="Tegallalang Village Cycling Tour Ubud — Nukuwera | IDR 650K",
-        title_id="Tur Bersepeda Desa Tegallalang Ubud — Nukuwera | IDR 650K",
+        title="Tegallalang Village Cycling Tour — Cave Tubing Ubud Bali | IDR 650K",
+        title_id="Tur Bersepeda Desa Tegallalang — Cave Tubing Ubud Bali | IDR 650K",
         desc="Do a village cycling tour with your group in Tegallalang, Ubud. Our cycling guides show you the beauty of Tegallalang village, rice fields and Balinese daily life. Publish rate IDR 650K/person.",
-        keywords="tegallalang cycling, ubud village cycling tour, bali cycling rice field, nukuwera cycling, bersepeda tegallalang, ubud bike tour village",
+        keywords="tegallalang cycling, ubud village cycling tour, bali cycling rice field, cave tubing ubud bali cycling, bersepeda tegallalang, ubud bike tour village",
         og="cycling-rice-field-palms.webp",
-        hero_main=("cycling-tegallalang-village.webp", 488, 884, "Group cycling through Tegallalang rice fields with Nukuwera cycling guides"),
+        hero_main=("cycling-tegallalang-village.webp", 488, 884, "Group cycling through Tegallalang rice fields with local cycling guides"),
         hero_inset=("cycling-rice-field-palms.webp", 1000, 1250, "Coconut palms and rice fields in Tegallalang village"),
         en=dict(
-            eyebrow="Village Cycling · Nukuwera Adventure",
+            eyebrow="Village Cycling · Cave Tubing Ubud Bali",
             h1="<em>Village Cycling</em> — Tegallalang, Ubud",
             lead="Do a village cycling with your group — our cycling guides will accompany you to show the beauty of Tegallalang village: rice fields, coconut palms and authentic Balinese daily life.",
             h2="Discover <span>Tegallalang village</span> by bike",
@@ -120,7 +120,7 @@ PAGES = [
                  ("Can I combine cycling with cave tubing?", "Yes. Cycling starts from the same area in Sapat, Tegallalang. Message us on WhatsApp and we'll help you plan a cycling + cave tubing day.")],
         ),
         id=dict(
-            eyebrow="Village Cycling · Nukuwera Adventure",
+            eyebrow="Village Cycling · Cave Tubing Ubud Bali",
             h1="<em>Bersepeda Desa</em> — Tegallalang, Ubud",
             lead="Bersepeda keliling desa bersama rombonganmu — pemandu sepeda kami akan menemani dan menunjukkan keindahan Desa Tegallalang: sawah, pohon kelapa, dan kehidupan sehari-hari khas Bali.",
             h2="Jelajahi <span>Desa Tegallalang</span> dengan sepeda",
@@ -143,15 +143,15 @@ PAGES = [
     dict(
         slug="trekking", nav="trekking", price=400000, price_k="400K",
         name="Village Trekking", name_id="Village Trekking (Jalan Kaki Desa)",
-        title="Tegallalang Village Trekking — Rice Field Walk Ubud | Nukuwera IDR 400K",
-        title_id="Trekking Desa Tegallalang — Jalan Kaki di Sawah Ubud | Nukuwera IDR 400K",
-        desc="Train your feet muscles with Nukuwera village trekking in Tegallalang, Ubud — walk along rice field paths while enjoying the village fresh air & water. Publish rate IDR 400K/person.",
-        keywords="tegallalang trekking, ubud rice field walk, bali village trekking, rice terrace trekking tegallalang, nukuwera trekking, trekking sawah ubud",
+        title="Tegallalang Village Trekking — Cave Tubing Ubud Bali | IDR 400K",
+        title_id="Trekking Desa Tegallalang — Cave Tubing Ubud Bali | IDR 400K",
+        desc="Train your feet muscles with our village trekking in Tegallalang, Ubud — walk along rice field paths while enjoying the village fresh air & water. Publish rate IDR 400K/person.",
+        keywords="tegallalang trekking, ubud rice field walk, bali village trekking, rice terrace trekking tegallalang, cave tubing ubud bali trekking, trekking sawah ubud",
         og="trekking-rice-terrace-walk.webp",
         hero_main=("trekking-rice-terrace-walk.webp", 524, 692, "Travelers trekking along the rice terrace path in Tegallalang village"),
-        hero_inset=("trekking-village-garden-path.webp", 640, 640, "Garden path and bamboo hut at Nukuwera Tegallalang"),
+        hero_inset=("trekking-village-garden-path.webp", 640, 640, "Garden path and bamboo hut in Tegallalang Ubud"),
         en=dict(
-            eyebrow="Village Trekking · Nukuwera Adventure",
+            eyebrow="Village Trekking · Cave Tubing Ubud Bali",
             h1="<em>Village Trekking</em> — Tegallalang Rice Fields",
             lead="Train your feet muscles with our village trekking activity, while enjoying the village's fresh air &amp; water along the green rice field paths of Tegallalang.",
             h2="Walk the <span>rice field trails</span> of Tegallalang",
@@ -167,7 +167,7 @@ PAGES = [
                  ("Can I combine trekking with cave tubing?", "Yes. Trekking starts from the same area in Sapat, Tegallalang. Message us on WhatsApp to plan a trekking + cave tubing day.")],
         ),
         id=dict(
-            eyebrow="Village Trekking · Nukuwera Adventure",
+            eyebrow="Village Trekking · Cave Tubing Ubud Bali",
             h1="<em>Trekking Desa</em> — Sawah Tegallalang",
             lead="Latih otot kakimu dengan aktivitas trekking desa kami, sambil menikmati udara & air desa yang segar di sepanjang pematang sawah hijau Tegallalang.",
             h2="Susuri <span>jalur sawah</span> Tegallalang",
@@ -183,7 +183,7 @@ PAGES = [
                  ("Bisakah digabung dengan cave tubing?", "Bisa. Trekking dimulai dari area yang sama di Sapat, Tegallalang. Chat kami via WhatsApp untuk merencanakan hari trekking + cave tubing.")],
         ),
         gallery=[("trekking-rice-terrace-walk.webp", 524, 692, "Trekking along the rice terraces of Tegallalang"),
-                 ("trekking-village-garden-path.webp", 640, 640, "Village garden path at Nukuwera"),
+                 ("trekking-village-garden-path.webp", 640, 640, "Village garden path in Tegallalang Ubud"),
                  ("cycling-rice-field-palms.webp", 1000, 1250, "Coconut palms and rice fields in Tegallalang")],
         others=["tubing", "swing", "cycling"],
     ),
@@ -206,11 +206,11 @@ def header(active):
     ])
     return f'''  <header class="site-header" id="header">
     <nav class="container nav" aria-label="Main navigation">
-      <a href="../" class="brand" aria-label="Nukuwera Adventure home">
-        <img src="../assets/img/logo.webp?v=2" alt="Nukuwera Tubing Adventure official logo" width="46" height="46" />
+      <a href="../" class="brand" aria-label="Cave Tubing Ubud Bali home">
+        <img src="../assets/img/logo.webp?v=2" alt="Cave Tubing Ubud Bali logo" width="46" height="46" />
         <span class="brand-text">
-          <strong>Nukuwera Adventure</strong>
-          <span>Cave Tubing · Ubud Bali</span>
+          <strong>Cave Tubing Ubud Bali</strong>
+          <span>Sapat · Tegallalang</span>
         </span>
       </a>
 
@@ -239,8 +239,8 @@ def footer():
       <div class="footer-grid">
         <div>
           <a href="../" class="brand">
-            <img src="../assets/img/logo.webp?v=2" alt="Nukuwera Adventure logo" width="46" height="46" />
-            <span class="brand-text"><strong>Nukuwera Adventure</strong><span>Cave Tubing · Ubud Bali</span></span>
+            <img src="../assets/img/logo.webp?v=2" alt="Cave Tubing Ubud Bali logo" width="46" height="46" />
+            <span class="brand-text"><strong>Cave Tubing Ubud Bali</strong><span>Sapat · Tegallalang</span></span>
           </a>
           <p data-i18n="ft.about">Cave tubing through 15 historic Japanese caves, jungle swing, village cycling &amp; trekking, plus Pandawa Ubud Cafe in Sapat, Tegallalang near Ubud.</p>
         </div>
@@ -267,13 +267,12 @@ def footer():
           <ul>
             <li><a href="https://wa.me/6285156611770" target="_blank" rel="noopener" class="js-wa">WhatsApp +62 851-5661-1770</a></li>
             <li><a href="mailto:gatotmananta@gmail.com">gatotmananta@gmail.com</a></li>
-            <li><a href="https://www.instagram.com/nukuweradventure/" target="_blank" rel="noopener">Instagram @nukuweradventure</a></li>
             <li><a href="https://goo.gl/maps/nNQYxbjagBYTRiNw6" target="_blank" rel="noopener">Jl. Raya Sapat, Tegallalang, Gianyar, Bali 80561</a></li>
           </ul>
         </div>
       </div>
       <div class="footer-bottom">
-        <span>© <span id="year">2026</span> Nukuwera Adventure — Cave Tubing Bali. All rights reserved.</span>
+        <span>© <span id="year">2026</span> Cave Tubing Ubud Bali. All rights reserved.</span>
         <span>Sapat · Tegallalang · Ubud · Bali · Web Design by <a href="https://www.dewasite.com/" target="_blank" rel="noopener nofollow">Dewasite</a></span>
       </div>
     </div>
@@ -314,7 +313,7 @@ def build(pg):
         "pg.h2": idd["h2"], "pg.p1": idd["p1"], "pg.p2": idd["p2"],
         "bc.title": f"Booking {pg['name_id']}", "bc.note": "Harga publish per orang. Kami akan konfirmasi jadwal via WhatsApp atau Email.",
         "pg.galEyebrow": "Galeri", "pg.galTitle": idd["gal_title"], "pg.galSub": "Klik foto untuk memperbesar.",
-        "oa.eyebrow": "Aktivitas Lainnya", "oa.title": "Lengkapi harimu di <span>Nukuwera</span>",
+        "oa.eyebrow": "Aktivitas Lainnya", "oa.title": "Lengkapi harimu di <span>Tegallalang Ubud</span>",
         "oa.sub": "Semua aktivitas berada di lembah hijau yang sama di Sapat, Tegallalang.",
         "faq.titleP": "Perlu <span>diketahui</span>",
         "crumb.home": "Beranda",
@@ -349,7 +348,7 @@ def build(pg):
             {
                 "@type": "TouristTrip",
                 "@id": f"{url}#trip",
-                "name": f"{pg['name']} — Nukuwera Adventure Tegallalang",
+                "name": f"{pg['name']} — Cave Tubing Ubud Bali",
                 "description": pg["desc"],
                 "url": url,
                 "image": [f"{DOMAIN}/assets/img/{hm[0]}", f"{DOMAIN}/assets/img/{hi[0]}"],
@@ -364,7 +363,7 @@ def build(pg):
             {
                 "@type": ["TouristAttraction", "LocalBusiness"],
                 "@id": f"{DOMAIN}/#business",
-                "name": "Nukuwera Cave Tubing Adventure & Cafe Ubud",
+                "name": "Cave Tubing Ubud Bali",
                 "url": f"{DOMAIN}/",
                 "telephone": "+62-851-5661-1770",
                 "email": "gatotmananta@gmail.com",
@@ -373,7 +372,7 @@ def build(pg):
                 "address": {"@type": "PostalAddress", "streetAddress": "Jl. Raya Sapat",
                             "addressLocality": "Tegallalang, Gianyar", "addressRegion": "Bali",
                             "postalCode": "80561", "addressCountry": "ID"},
-                "sameAs": ["https://www.instagram.com/nukuweradventure/", "https://goo.gl/maps/nNQYxbjagBYTRiNw6"],
+                "sameAs": ["https://goo.gl/maps/nNQYxbjagBYTRiNw6"],
             },
             {
                 "@type": "FAQPage",
@@ -384,7 +383,7 @@ def build(pg):
             {
                 "@type": "BreadcrumbList",
                 "itemListElement": [
-                    {"@type": "ListItem", "position": 1, "name": "Nukuwera Adventure", "item": f"{DOMAIN}/"},
+                    {"@type": "ListItem", "position": 1, "name": "Cave Tubing Ubud Bali", "item": f"{DOMAIN}/"},
                     {"@type": "ListItem", "position": 2, "name": pg["name"], "item": url},
                 ],
             },
@@ -410,7 +409,7 @@ def build(pg):
   <link rel="alternate" hreflang="x-default" href="{url}" />
 
   <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="Nukuwera Adventure Bali" />
+  <meta property="og:site_name" content="Cave Tubing Ubud Bali" />
   <meta property="og:url" content="{url}" />
   <meta property="og:title" content="{pg["title"]}" />
   <meta property="og:description" content="{pg["desc"]}" />
@@ -554,7 +553,7 @@ def build(pg):
       <div class="container">
         <div class="section-head reveal">
           <span class="eyebrow" data-i18n="oa.eyebrow">More Activities</span>
-          <h2 data-i18n-html="oa.title">Make a full day at <span>Nukuwera</span></h2>
+          <h2 data-i18n-html="oa.title">Make a full day in <span>Tegallalang Ubud</span></h2>
           <p data-i18n="oa.sub">All activities are in the same green valley in Sapat, Tegallalang.</p>
         </div>
         <div class="act-grid">

@@ -1,5 +1,5 @@
 /* ==========================================================
-   Nukuwer Adventure — River Tubing Bali
+   Cave Tubing Ubud Bali — River Tubing Bali
    ========================================================== */
 :root {
   --jungle-900: #062a22;
@@ -782,7 +782,7 @@ section { padding: 110px 0; }
   .nav { gap: 10px; }
   .brand { gap: 8px; min-width: 0; }
   .brand img { width: 38px; height: 38px; flex-shrink: 0; }
-  .brand-text strong { font-size: .96rem; }
+  .brand-text strong { font-size: .88rem; }
   .brand-text span { display: none; }
   .nav-actions { gap: 8px; }
   .lang-switch button { padding: 5px 9px; font-size: .76rem; }

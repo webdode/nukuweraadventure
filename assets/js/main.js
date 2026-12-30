@@ -1,5 +1,5 @@
 /* ==========================================================
-   Nukuwera Adventure — main script (all pages)
+   Cave Tubing Ubud Bali — main script (all pages)
    ========================================================== */
 (function () {
   "use strict";
@@ -57,7 +57,7 @@
     "per.person": "/ orang",
 
     "hero.badge": "Wisata Cave Tubing Viral di Ubud · Tegallalang Bali",
-    "hero.h1": "<em>Cave Tubing Bali</em> — Nukuwera Ubud",
+    "hero.h1": "<em>Cave Tubing</em> Ubud Bali",
     "hero.tagline": "Petualangan Tubing Menyusuri Goa Bersejarah Era Kolonial Jepang",
     "hero.lead": "Mengapung melewati 15 goa tersembunyi, ngarai hutan tropis, dan sungai jernih di Sapat, Tegallalang — hanya 25 menit dari Ubud. Wisata cave tubing paling tren di Bali untuk teman, pasangan, dan keluarga.",
     "hero.cta1": "Booking Cave Tubing",
@@ -71,7 +71,7 @@
     "exp.tag": "Ubud · Bali",
     "exp.eyebrow": "Pengalaman Viral",
     "exp.title": "Rasakan serunya <span>Cave Tubing Ubud</span> yang lagi tren di Bali",
-    "exp.p1": "Naik ke ban oranye Nukuwera dan biarkan arus sungai alami membawamu melewati 15 goa bersejarah peninggalan kolonial Jepang yang terpahat di tebing Sapat, Tegallalang.",
+    "exp.p1": "Naik ke ban oranye dan biarkan arus sungai alami membawamu melewati 15 goa bersejarah peninggalan kolonial Jepang yang terpahat di tebing Sapat, Tegallalang.",
     "exp.p2": "Memadukan percikan arus ringan, terowongan bawah tanah yang eksotis, dan pemandangan hutan tropis alami, Lazy Cave River Tubing Ubud jadi aktivitas wajib di Bali — didampingi pemandu lokal berpengalaman sepanjang perjalanan.",
     "f1.t": "15 Goa Bersejarah",
     "f1.d": "Melewati terowongan tebing gelap & terang yang eksotis.",
@@ -87,7 +87,7 @@
     "how.title": "Petualangan Cave Tubing, <span>langkah demi langkah</span>",
     "how.sub": "Mudah, aman, dan terorganisir — cukup bawa semangat petualanganmu.",
     "s1.t": "Pesan & Datang",
-    "s1.d": "Reservasi via WhatsApp, lalu check-in di base Nukuwera di Sapat, Tegallalang (25 menit dari Ubud).",
+    "s1.d": "Reservasi via WhatsApp, lalu check-in di base kami di Sapat, Tegallalang (25 menit dari Ubud).",
     "s2.t": "Perlengkapan & Shuttle",
     "s2.d": "Pakai helm & pelampung, dengarkan briefing keselamatan, lalu naik shuttle menuju titik start sungai.",
     "s3.t": "Susuri 15 Goa",
@@ -119,7 +119,7 @@
     "why.t": "Kenapa harga online dikunci?",
     "why.d": "Harga diskon spesial ini khusus untuk tamu yang melakukan booking online lebih dulu lewat website atau WhatsApp — dibanding harga publish IDR 600.000 jika bayar di tempat.",
 
-    "act.eyebrow": "Petualangan Lain di Nukuwera",
+    "act.eyebrow": "Petualangan Lain di Tegallalang",
     "act.title": "Swing, Bersepeda & <span>Trekking</span> di Tegallalang",
     "act.sub": "Lengkapi harimu — gabungkan cave tubing dengan pengalaman lain di lembah hijau yang sama.",
     "act.tubing": "Cave Tubing (15 Goa)",
@@ -148,15 +148,15 @@
     "doc.i4": "File digital langsung kirim",
     "doc.quote": "Jangan biarkan petualanganmu hanya jadi kenangan — bawa pulang foto-foto kerennya!",
     "gal.eyebrow": "Galeri",
-    "gal.title": "Momen asli di <span>Nukuwera Cave Tubing</span>",
-    "gal.sub": "Foto asli dari @nukuweradventure di Tegallalang, Ubud. Klik foto untuk memperbesar.",
-    "gal.ig": "Lihat lebih banyak di Instagram @nukuweradventure",
+    "gal.title": "Momen asli di <span>Cave Tubing Ubud Bali</span>",
+    "gal.sub": "Foto asli dari sungai cave tubing kami di Tegallalang, Ubud. Klik foto untuk memperbesar.",
+    "gal.ig": "Booking Petualangan Cave Tubing",
 
     "gd.eyebrow": "Panduan Cave Tubing Ubud",
     "gd.title": "Kenapa <span>Cave Tubing Bali</span> jadi wisata Ubud paling tren",
     "gd.sub": "Semua yang perlu kamu tahu tentang Lazy Cave River Tubing di Sapat, Tegallalang sebelum berangkat.",
     "gd.h1": "Menyusuri 15 Goa Bersejarah Era Kolonial Jepang",
-    "gd.p1": "Berbeda dari arung jeram biasa, Nukuwera Cave Tubing di Sapat, Tegallalang membawamu menyusuri saluran sungai yang dipahat pada masa kolonial Jepang. Selama sekitar 45 menit di atas air, banmu akan meluncur melewati 15 terowongan — bergantian antara ngarai hutan penuh sulur hijau dan goa gelap yang memacu adrenalin.",
+    "gd.p1": "Berbeda dari arung jeram biasa, Cave Tubing Ubud Bali di Sapat, Tegallalang membawamu menyusuri saluran sungai yang dipahat pada masa kolonial Jepang. Selama sekitar 45 menit di atas air, banmu akan meluncur melewati 15 terowongan — bergantian antara ngarai hutan penuh sulur hijau dan goa gelap yang memacu adrenalin.",
     "gd.h2": "Waktu Terbaik & Lokasi Strategis Dekat Ubud",
     "gd.p2": "Berjarak hanya 25 menit ke utara dari pusat Ubud dan dekat Terasering Sawah Tegallalang, air sungai tetap sejuk sepanjang tahun. Trip pagi (10.00–11.00) menghadirkan cahaya matahari menembus kanopi hutan yang estetik, sementara trip siang (13.00–16.00) pas setelah jalan-jalan di sekitar Ubud.",
     "cmp.title": "Cave Tubing vs. Rafting di Bali",
@@ -180,7 +180,7 @@
     "cmp.r5a": "🔒 Harga Spesial Online",
     "cmp.r5b": "IDR 350K–600K+",
 
-    "wu.eyebrow": "Kenapa Nukuwera",
+    "wu.eyebrow": "Kenapa Memilih Kami",
     "wu.title": "Favorit para <span>petualang Bali</span>",
     "wu.sub": "Semua yang kamu butuhkan untuk hari cave tubing yang seru, aman, dan nyaman di Ubud.",
     "wu.1": "Rute goa yang unik — mengapung melewati 15 terowongan kolonial Jepang di tebing, pengalaman langka yang tak ada di tempat lain di Bali.",
@@ -197,7 +197,7 @@
     "bk.sub": "Isi formulir dan kirim langsung ke tim kami via WhatsApp atau Email. Kami akan konfirmasi jadwal dan menjawab pertanyaanmu dengan cepat.",
     "bk.call": "Telepon kami",
     "bk.emailWhyTitle": "Mengapa Kami Menggunakan gatotmananta@gmail.com",
-    "bk.emailWhyText": "Kami sengaja menggunakan alamat Gmail pribadi (gatotmananta@gmail.com) daripada email bisnis Nukuwera karena kami berlangganan Google AI Pro—yang memerlukan akun Google pribadi dan bukan akun bisnis—serta karena kami mengelola beberapa situs wisata Bali. Menggunakan satu kotak masuk terpusat membantu kami mengelola dan membalas semua email tamu yang masuk jauh lebih cepat dan andal.",
+    "bk.emailWhyText": "Kami sengaja menggunakan alamat Gmail pribadi (gatotmananta@gmail.com) daripada email bisnis khusus karena kami berlangganan Google AI Pro—yang memerlukan akun Google pribadi dan bukan akun bisnis—serta karena kami mengelola beberapa situs wisata Bali. Menggunakan satu kotak masuk terpusat membantu kami mengelola dan membalas semua email tamu yang masuk jauh lebih cepat dan andal.",
     "form.title": "Formulir Booking",
     "form.sub": "Pilih Booking Online untuk membuka harga spesial eksklusif, atau Bayar di Tempat dengan harga publish IDR 600K.",
     "form.payOnline": "Booking Online",
@@ -284,8 +284,8 @@
       lockedRate: "🔒 Special Online Rate", lockedHint: "Unlocked & confirmed via WhatsApp / Email",
       save: "Exclusive discount for online booking", total: "Estimated total", best: "ONLINE ONLY",
       errName: "Please enter your name.", errDate: "Please choose a date.", errPax: "Please add at least 1 guest.",
-      waIntro: "Hello Nukuwera Adventure! I'd like to book Cave Tubing (15 Caves) and unlock the special online rate.",
-      waIntroAct: "Hello Nukuwera Adventure! I'd like to book",
+      waIntro: "Hello Cave Tubing Ubud Bali! I'd like to book Cave Tubing (15 Caves) and unlock the special online rate.",
+      waIntroAct: "Hello Cave Tubing Ubud Bali! I'd like to book",
       waName: "Name", waDate: "Date", waTime: "Time", waCountry: "Country", waPay: "Booking Option",
       waPayOnline: "Book Online (Special Online Rate)", waPayLoc: "Pay at Venue (IDR 600K/person)",
       waMsg: "Message", waTotal: "Estimated total",
@@ -295,8 +295,8 @@
       lockedRate: "🔒 Harga Spesial Online", lockedHint: "Dibuka & dikonfirmasi via WhatsApp / Email",
       save: "Diskon eksklusif khusus booking online", total: "Estimasi total", best: "KHUSUS ONLINE",
       errName: "Mohon isi nama Anda.", errDate: "Mohon pilih tanggal.", errPax: "Minimal 1 peserta.",
-      waIntro: "Halo Nukuwera Adventure! Saya ingin booking Cave Tubing (15 Goa) dan meminta harga spesial booking online.",
-      waIntroAct: "Halo Nukuwera Adventure! Saya ingin booking",
+      waIntro: "Halo Cave Tubing Ubud Bali! Saya ingin booking Cave Tubing (15 Goa) dan meminta harga spesial booking online.",
+      waIntroAct: "Halo Cave Tubing Ubud Bali! Saya ingin booking",
       waName: "Nama", waDate: "Tanggal", waTime: "Waktu", waCountry: "Negara/Kota", waPay: "Pilihan Booking",
       waPayOnline: "Booking Online (Harga Spesial Online)", waPayLoc: "Bayar di Tempat (IDR 600K/orang)",
       waMsg: "Pesan", waTotal: "Estimasi total",
@@ -501,8 +501,8 @@
         form.message.value.trim() ? `\n${s.waMsg}: ${form.message.value.trim()}` : null,
       ].filter((x) => x !== null).join("\n");
       const subject = lang === "id"
-        ? `Booking Cave Tubing — Nukuwera Adventure — ${name} (${form.date.value})`
-        : `Cave Tubing Booking — Nukuwera Adventure — ${name} (${form.date.value})`;
+        ? `Booking Cave Tubing Ubud Bali — ${name} (${form.date.value})`
+        : `Cave Tubing Ubud Bali Booking — ${name} (${form.date.value})`;
       return { subject, msg };
     };
 
@@ -564,8 +564,8 @@
         aForm.message.value.trim() ? `\n${s.waMsg}: ${aForm.message.value.trim()}` : null,
       ].filter((x) => x !== null).join("\n");
       const subject = lang === "id"
-        ? `Booking ${actName()} — Nukuwera Adventure — ${name} (${aForm.date.value})`
-        : `${actName()} Booking — Nukuwera Adventure — ${name} (${aForm.date.value})`;
+        ? `Booking ${actName()} — Cave Tubing Ubud Bali — ${name} (${aForm.date.value})`
+        : `${actName()} Booking — Cave Tubing Ubud Bali — ${name} (${aForm.date.value})`;
       return { subject, msg };
     };
 
