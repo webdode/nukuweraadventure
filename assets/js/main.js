@@ -9,7 +9,7 @@
     whatsapp: "6285156611770", // nomor WhatsApp reservasi (sama dengan RTB Tubing)
     email: "gatotmananta@gmail.com",
     prices: {
-      online: { adult: 250000, kid: 250000 },   // Book online
+      online: { adult: null, kid: null },       // Terkunci — harga spesial khusus booking online
       location: { adult: 600000, kid: 600000 }, // Bayar di tempat (publish rate)
       photoSingle: 150000,
       photoTandem: 250000,
@@ -62,11 +62,11 @@
     "hero.lead": "Mengapung melewati 15 goa tersembunyi, ngarai hutan tropis, dan sungai jernih di Sapat, Tegallalang — hanya 25 menit dari Ubud. Wisata cave tubing paling tren di Bali untuk teman, pasangan, dan keluarga.",
     "hero.cta1": "Booking Cave Tubing",
     "hero.cta2": "Lihat Harga",
-    "hero.price": "🔥 Harga Spesial Online: IDR 250K / orang (Termasuk Makan Siang)",
+    "hero.price": "🔒 Harga Spesial Terkunci — Booking Online untuk Membuka (Termasuk Makan Siang)",
     "stat.caves": "Goa bersejarah",
     "stat.duration": "Susur sungai goa",
     "stat.sessions": "Trip setiap hari (WITA)",
-    "stat.price": "Online / orang",
+    "stat.price": "Harga Spesial Online",
 
     "exp.tag": "Ubud · Bali",
     "exp.eyebrow": "Pengalaman Viral",
@@ -101,11 +101,12 @@
 
     "pkg.eyebrow": "Paket & Harga",
     "pkg.title": "Harga simpel, <span>cave tubing</span> tak terlupakan",
-    "pkg.sub": "Hanya dua harga — booking online IDR 250.000 / orang, atau bayar di tempat dengan harga publish IDR 600.000 / orang.",
-    "pkg.save": "Hemat 58% dengan booking online",
+    "pkg.sub": "Harga publish di lokasi IDR 600.000 / orang — booking online untuk membuka harga spesial eksklusif kami.",
+    "pkg.save": "🔒 Harga spesial khusus booking online",
     "pkg.cardTitle": "Cave Tubing · 15 Goa",
     "opt.online": "Booking Online",
-    "opt.onlineD": "Pesan lebih dulu via website atau WhatsApp",
+    "opt.onlineD": "Harga spesial eksklusif — dibuka lewat booking online",
+    "price.locked": "Harga Spesial Online",
     "opt.venue": "Bayar di Tempat",
     "opt.venueD": "Harga publish, tanpa booking",
     "pkg.desc": "Satu harga untuk dewasa dan anak. Trip dimulai setiap hari pukul 10.00 – 17.00.",
@@ -114,9 +115,9 @@
     "inc.3": "Pemandu (guide assistant)",
     "inc.4": "Makan siang di Pandawa Ubud Cafe",
     "pkg.transport": "Butuh antar-jemput hotel dari Ubud atau area Bali? Kirim pesan ke kami untuk tarifnya.",
-    "pkg.book": "Booking Online — IDR 250K",
-    "why.t": "Kenapa booking online?",
-    "why.d": "Booking online lebih dulu mengamankan slotmu dan memberi harga spesial IDR 250.000 / orang — dibanding harga publish IDR 600.000 jika bayar di tempat.",
+    "pkg.book": "🔒 Buka Harga Spesial Online",
+    "why.t": "Kenapa harga online dikunci?",
+    "why.d": "Harga diskon spesial ini khusus untuk tamu yang melakukan booking online lebih dulu lewat website atau WhatsApp — dibanding harga publish IDR 600.000 jika bayar di tempat.",
 
     "act.eyebrow": "Petualangan Lain di Nukuwera",
     "act.title": "Swing, Bersepeda & <span>Trekking</span> di Tegallalang",
@@ -176,6 +177,7 @@
     "cmp.r4a": "±45 menit",
     "cmp.r4b": "±2 jam",
     "cmp.r5": "Harga Online",
+    "cmp.r5a": "🔒 Harga Spesial Online",
     "cmp.r5b": "IDR 350K–600K+",
 
     "wu.eyebrow": "Kenapa Nukuwera",
@@ -197,10 +199,10 @@
     "bk.emailWhyTitle": "Mengapa Kami Menggunakan gatotmananta@gmail.com",
     "bk.emailWhyText": "Kami sengaja menggunakan alamat Gmail pribadi (gatotmananta@gmail.com) daripada email bisnis Nukuwera karena kami berlangganan Google AI Pro—yang memerlukan akun Google pribadi dan bukan akun bisnis—serta karena kami mengelola beberapa situs wisata Bali. Menggunakan satu kotak masuk terpusat membantu kami mengelola dan membalas semua email tamu yang masuk jauh lebih cepat dan andal.",
     "form.title": "Formulir Booking",
-    "form.sub": "Booking online IDR 250K / orang, atau bayar di tempat dengan harga publish IDR 600K.",
+    "form.sub": "Pilih Booking Online untuk membuka harga spesial eksklusif, atau Bayar di Tempat dengan harga publish IDR 600K.",
     "form.payOnline": "Booking Online",
-    "form.best": "Termurah",
-    "form.payOnlineD": "IDR 250K / orang",
+    "form.best": "Harga Spesial",
+    "form.payOnlineD": "🔒 Terkunci — Harga Spesial Online",
     "form.payLoc": "Bayar di Tempat",
     "form.payLocD": "IDR 600K / orang (harga publish)",
     "form.name": "Nama lengkap",
@@ -244,9 +246,9 @@
     q3: "Apakah Cave Tubing Bali aman untuk anak dan yang tidak bisa berenang?",
     a3: "Ya! Setiap tamu mendapat helm dan pelampung, briefing keselamatan, dan didampingi guide assistant sepanjang perjalanan. Tidak perlu bisa berenang.",
     q4: "Berapa harga Cave Tubing Bali?",
-    a4: "Hanya ada dua harga: booking online IDR 250.000 / orang, atau bayar di tempat dengan harga publish IDR 600.000 / orang. Keduanya sudah termasuk perlengkapan river tubing, sabun & loker, guide assistant, dan makan siang di Pandawa Ubud Cafe.",
-    q5: "Kenapa booking online jauh lebih murah?",
-    a5: "Booking online lebih dulu mengamankan slotmu dan memberi harga spesial IDR 250.000 / orang, dibanding harga publish IDR 600.000 jika bayar di tempat.",
+    a4: "Harga publish di lokasi adalah IDR 600.000 / orang. Kami juga menyediakan harga diskon spesial terkunci khusus untuk tamu yang booking online lewat website atau WhatsApp. Keduanya sudah termasuk perlengkapan river tubing, sabun & loker, guide assistant, dan makan siang di Pandawa Ubud Cafe.",
+    q5: "Kenapa harga booking online dikunci?",
+    a5: "Harga diskon spesial ini khusus diberikan bagi tamu yang melakukan booking online lebih dulu lewat website atau WhatsApp — dibanding harga publish IDR 600.000 jika bayar di tempat. Kirim permintaan booking untuk membuka harga spesial online Anda.",
     q6: "Jam berapa cave tubing beroperasi?",
     a6: "Trip dimulai setiap hari pukul 10.00 – 17.00 WITA. Mohon datang minimal 15 menit sebelum jam yang dipilih.",
     q7: "Aktivitas apa lagi yang tersedia?",
@@ -279,22 +281,24 @@
   const S = {
     en: {
       summaryAdult: "Adult", summaryKid: "Kid", photoS: "Photo Single", photoT: "Photo Tandem", pax: "Person",
-      save: "You save by booking online", total: "Estimated total", best: "BEST VALUE",
+      lockedRate: "🔒 Special Online Rate", lockedHint: "Unlocked & confirmed via WhatsApp / Email",
+      save: "Exclusive discount for online booking", total: "Estimated total", best: "ONLINE ONLY",
       errName: "Please enter your name.", errDate: "Please choose a date.", errPax: "Please add at least 1 guest.",
-      waIntro: "Hello Nukuwera Adventure! I'd like to book Cave Tubing (15 Caves).",
+      waIntro: "Hello Nukuwera Adventure! I'd like to book Cave Tubing (15 Caves) and unlock the special online rate.",
       waIntroAct: "Hello Nukuwera Adventure! I'd like to book",
-      waName: "Name", waDate: "Date", waTime: "Time", waCountry: "Country", waPay: "Payment",
-      waPayOnline: "Book Online (IDR 250K/person)", waPayLoc: "Pay at Venue (IDR 600K/person)",
+      waName: "Name", waDate: "Date", waTime: "Time", waCountry: "Country", waPay: "Booking Option",
+      waPayOnline: "Book Online (Special Online Rate)", waPayLoc: "Pay at Venue (IDR 600K/person)",
       waMsg: "Message", waTotal: "Estimated total",
     },
     id: {
       summaryAdult: "Dewasa", summaryKid: "Anak", photoS: "Foto Single", photoT: "Foto Tandem", pax: "Orang",
-      save: "Hemat dengan booking online", total: "Estimasi total", best: "TERMURAH",
+      lockedRate: "🔒 Harga Spesial Online", lockedHint: "Dibuka & dikonfirmasi via WhatsApp / Email",
+      save: "Diskon eksklusif khusus booking online", total: "Estimasi total", best: "KHUSUS ONLINE",
       errName: "Mohon isi nama Anda.", errDate: "Mohon pilih tanggal.", errPax: "Minimal 1 peserta.",
-      waIntro: "Halo Nukuwera Adventure! Saya ingin booking Cave Tubing (15 Goa).",
+      waIntro: "Halo Nukuwera Adventure! Saya ingin booking Cave Tubing (15 Goa) dan meminta harga spesial booking online.",
       waIntroAct: "Halo Nukuwera Adventure! Saya ingin booking",
-      waName: "Nama", waDate: "Tanggal", waTime: "Waktu", waCountry: "Negara/Kota", waPay: "Pembayaran",
-      waPayOnline: "Booking Online (IDR 250K/orang)", waPayLoc: "Bayar di Tempat (IDR 600K/orang)",
+      waName: "Nama", waDate: "Tanggal", waTime: "Waktu", waCountry: "Negara/Kota", waPay: "Pilihan Booking",
+      waPayOnline: "Booking Online (Harga Spesial Online)", waPayLoc: "Bayar di Tempat (IDR 600K/orang)",
       waMsg: "Pesan", waTotal: "Estimasi total",
     },
   };
@@ -416,33 +420,39 @@
     const payment = () => (form.payment.value === "location" ? "location" : "online");
 
     const calc = () => {
+      const isOnline = payment() === "online";
       const p = CONFIG.prices[payment()];
-      const v = CONFIG.prices.location;
       const lines = [
-        { key: "summaryAdult", n: qty.adult, sub: qty.adult * p.adult },
-        { key: "summaryKid", n: qty.kid, sub: qty.kid * p.kid },
-        { key: "photoS", n: qty.photoSingle, sub: qty.photoSingle * CONFIG.prices.photoSingle },
-        { key: "photoT", n: qty.photoTandem, sub: qty.photoTandem * CONFIG.prices.photoTandem },
+        { key: "summaryAdult", n: qty.adult, sub: isOnline ? null : qty.adult * p.adult, locked: isOnline },
+        { key: "summaryKid", n: qty.kid, sub: isOnline ? null : qty.kid * p.kid, locked: isOnline },
+        { key: "photoS", n: qty.photoSingle, sub: qty.photoSingle * CONFIG.prices.photoSingle, locked: false },
+        { key: "photoT", n: qty.photoTandem, sub: qty.photoTandem * CONFIG.prices.photoTandem, locked: false },
       ];
-      const total = lines.reduce((s, l) => s + l.sub, 0);
-      const save = (qty.adult * v.adult + qty.kid * v.kid) - (qty.adult * p.adult + qty.kid * p.kid);
-      return { lines, total, save };
+      const photoTotal = qty.photoSingle * CONFIG.prices.photoSingle + qty.photoTandem * CONFIG.prices.photoTandem;
+      const total = isOnline ? null : lines.reduce((sum, l) => sum + (l.sub || 0), 0);
+      return { lines, total, photoTotal, isOnline };
     };
 
     const update = () => {
       const s = S[lang];
-      const { lines, total, save } = calc();
+      const { lines, total, photoTotal, isOnline } = calc();
       const p = CONFIG.prices[payment()];
       $$(".qty", form).forEach((row) => {
         const item = row.dataset.item;
         $("output", row).textContent = qty[item];
         const unit = $(".js-unit-price", row);
-        if (unit) unit.textContent = "· IDR " + p[item] / 1000 + "K";
+        if (unit) {
+          unit.textContent = isOnline ? `· ${s.lockedRate}` : "· IDR " + p[item] / 1000 + "K";
+        }
       });
+      const rowVal = (l) => (l.locked ? (l.n > 0 ? s.lockedRate : "—") : fmt(l.sub));
+      const totalDisplay = isOnline
+        ? (photoTotal > 0 ? `${s.lockedRate} + ${fmt(photoTotal)}` : s.lockedRate)
+        : fmt(total);
       summary.innerHTML =
-        lines.map((l) => `<div class="row"><span>${s[l.key]} × ${l.n}</span><span>${fmt(l.sub)}</span></div>`).join("") +
-        (save > 0 ? `<div class="row save-row"><span>${s.save}</span><span>${fmt(save)}</span></div>` : "") +
-        `<div class="row total"><span>${s.total}</span><span>${fmt(total)}</span></div>`;
+        lines.map((l) => `<div class="row"><span>${s[l.key]} × ${l.n}</span><span>${rowVal(l)}</span></div>`).join("") +
+        (isOnline ? `<div class="row save-row"><span>${s.save}</span><span>${s.lockedHint}</span></div>` : "") +
+        `<div class="row total"><span>${s.total}</span><span>${totalDisplay}</span></div>`;
     };
     updaters.push(update);
 
@@ -471,17 +481,21 @@
       if (!name) { alert(s.errName); form.name.focus(); return null; }
       if (!form.date.value) { alert(s.errDate); form.date.focus(); return null; }
       if (qty.adult + qty.kid < 1) { alert(s.errPax); return null; }
-      const { lines, total } = calc();
-      const totalLine = forEmail ? `${s.waTotal}: ${fmt(total)}` : `*${s.waTotal}: ${fmt(total)}*`;
+      const { lines, total, photoTotal, isOnline } = calc();
+      const totalStr = isOnline
+        ? (photoTotal > 0 ? `${s.lockedRate} + ${fmt(photoTotal)}` : s.lockedRate)
+        : fmt(total);
+      const totalLine = forEmail ? `${s.waTotal}: ${totalStr}` : `*${s.waTotal}: ${totalStr}*`;
+      const fmtLine = (l) => (l.locked ? `- ${s[l.key]} × ${l.n} (${s.lockedRate})` : `- ${s[l.key]} × ${l.n} = ${fmt(l.sub)}`);
       const msg = [
         s.waIntro, "",
         `• ${s.waName}: ${name}`,
         `• ${s.waDate}: ${form.date.value}`,
         `• ${s.waTime}: ${$("#fTime").value} WITA`,
         form.country.value.trim() ? `• ${s.waCountry}: ${form.country.value.trim()}` : null,
-        `• ${s.waPay}: ${payment() === "online" ? s.waPayOnline : s.waPayLoc}`,
+        `• ${s.waPay}: ${isOnline ? s.waPayOnline : s.waPayLoc}`,
         "",
-        ...lines.filter((l) => l.n > 0).map((l) => `- ${s[l.key]} × ${l.n} = ${fmt(l.sub)}`),
+        ...lines.filter((l) => l.n > 0).map(fmtLine),
         "",
         totalLine,
         form.message.value.trim() ? `\n${s.waMsg}: ${form.message.value.trim()}` : null,

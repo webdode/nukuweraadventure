@@ -24,7 +24,7 @@ ICONS = {
 CARDS = {
     "tubing": dict(href="../#experience", img="cave-tubing-river-canyon-rapids.webp", w=480, h=640,
                    alt="Cave tubing through the jungle canyon river at Nukuwera Tegallalang",
-                   price="IDR 250K", t_key="act.tubing", t="Cave Tubing (15 Caves)",
+                   price="🔒 Online Rate", t_key="act.tubing", t="Cave Tubing (15 Caves)",
                    d_key="act.tubingD", d="Float through 15 historic Japanese caves — lunch included.",
                    m_key="act.moreT", m="Explore Cave Tubing →"),
     "swing": dict(href="../swing/", img="swing-red-dress-ubud.webp", w=701, h=876,
@@ -369,7 +369,7 @@ def build(pg):
                 "telephone": "+62-851-5661-1770",
                 "email": "gatotmananta@gmail.com",
                 "image": f"{DOMAIN}/assets/img/cave-tubing-bali-hero.webp",
-                "priceRange": "IDR 250,000 - IDR 650,000",
+                "priceRange": "IDR 290,000 - IDR 650,000",
                 "address": {"@type": "PostalAddress", "streetAddress": "Jl. Raya Sapat",
                             "addressLocality": "Tegallalang, Gianyar", "addressRegion": "Bali",
                             "postalCode": "80561", "addressCountry": "ID"},
@@ -429,7 +429,7 @@ def build(pg):
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;700;800&display=swap" rel="stylesheet" />
   <link rel="preload" as="image" href="../assets/img/{hm[0]}" type="image/webp" />
-  <link rel="stylesheet" href="../assets/css/style.css?v=5" />
+  <link rel="stylesheet" href="../assets/css/style.css?v=6" />
 
   <script type="application/ld+json">
 {json.dumps(schema, ensure_ascii=False, indent=2)}

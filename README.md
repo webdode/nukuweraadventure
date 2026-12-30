@@ -8,7 +8,7 @@ Website resmi bertema **Cave Tubing Bali** untuk **Nukuwera Adventure** (`@nukuw
 
 | Aktivitas | Halaman | Harga / orang |
 |---|---|---|
-| Cave Tubing (15 Goa) — Booking Online | `/` | IDR 250.000 |
+| Cave Tubing (15 Goa) — Booking Online | `/` | 🔒 Harga Spesial (Terkunci, khusus booking online) |
 | Cave Tubing (15 Goa) — Bayar di Tempat (publish) | `/` | IDR 600.000 |
 | Jungle View Swing | `/swing/` | IDR 290.000 |
 | Village Cycling | `/cycling/` | IDR 650.000 |
