@@ -4,17 +4,22 @@ Website resmi bertema **Cave Tubing Ubud Bali**, berlokasi di Sapat, Tegallalang
 
 - **Domain utama (Canonical SEO):** `https://www.nukuwera.com/`
 - **Semua foto & logo** menggunakan format **WebP** optimal dengan emblem orisinal bebas copyright.
-- **Harga resmi:**
+- **Harga Publish Rate resmi (per orang):**
 
-| Aktivitas | Halaman | Harga / orang |
-|---|---|---|
-| Cave Tubing (15 Goa) — Booking Online | `/` | 🔒 Harga Spesial (Terkunci, khusus booking online) |
-| Cave Tubing (15 Goa) — Bayar di Tempat (publish) | `/` | IDR 600.000 |
-| Jungle View Swing | `/swing/` | IDR 290.000 |
-| Village Cycling | `/cycling/` | IDR 650.000 |
-| Village Trekking | `/trekking/` | IDR 400.000 |
+| Aktivitas / Paket | Halaman | Foreigner (Publish Rate) | Domestik / Lokal (KTP / KITAS) |
+|---|---|---|---|
+| Cave Tubing (15 Goa) — Booking Online | `/` | 🔒 Harga Spesial Online | 🔒 Harga Spesial Online |
+| Cave Tubing (15 Goa) | `/` | IDR 600.000 | IDR 300.000 |
+| Village Cycling | `/cycling/` | IDR 650.000 | IDR 500.000 |
+| Jungle View Swing | `/swing/` | IDR 290.000 | IDR 300.000 |
+| Village Trekking | `/trekking/` | IDR 400.000 | IDR 300.000 |
+| Swing + Cave Tubing | `/` | IDR 850.000 | IDR 550.000 |
+| Cycling + Cave Tubing | `/` | IDR 1.200.000 | IDR 750.000 |
+| Trekking + Cave Tubing | `/` | IDR 900.000 | IDR 550.000 |
 
-- Inklusi Cave Tubing: perlengkapan river tubing, sabun & loker, guide assistant, makan siang di Pandawa Ubud Cafe. Trip setiap hari 10.00 – 17.00 WITA.
+- Inklusi Cave Tubing: durasi ±40 menit, 1 ban untuk 1 orang, makan siang di akhir trip (Nasi Goreng atau Mie Goreng), perlengkapan keselamatan standar, shower, loker & ruang ganti, pemandu profesional, dan asuransi.
+- Khusus harga Domestik / Lokal wajib menunjukkan KTP atau KITAS asli saat check-in.
+- Pembatalan di hari yang sama untuk Village Cycling & Village Trekking dikenakan biaya pembatalan.
 - Halaman Swing/Cycling/Trekking dibuat oleh `tools/build_activity_pages.py` (edit teks/harga di sana lalu jalankan `python3 tools/build_activity_pages.py`).
 
 - **Kontak resmi:**

@@ -46,11 +46,17 @@ CARDS = {
 
 PAGES = [
     dict(
-        slug="swing", nav="swing", price=290000, price_k="290K",
+        slug="swing", nav="swing",
+        price=290000, price_k="290K",
+        price_dom=300000, price_dom_k="300K",
+        combo_for=850000, combo_for_k="850K",
+        combo_dom=550000, combo_dom_k="550K",
+        combo_name="Swing + Cave Tubing", combo_name_id="Swing + Cave Tubing",
+        cancel_note=False,
         name="Jungle View Swing", name_id="Jungle View Swing",
-        title="Bali Jungle Swing Ubud — Cave Tubing Ubud Bali | IDR 290K",
-        title_id="Bali Jungle Swing Ubud — Cave Tubing Ubud Bali | IDR 290K",
-        desc="Dare your adrenaline on the Jungle View Swing in Tegallalang near Ubud — a high swing overlooking the lush jungle valley. Publish rate IDR 290K/person. Combine with Cave Tubing Ubud Bali & lunch at Pandawa Ubud Cafe.",
+        title="Bali Jungle Swing Ubud — Cave Tubing Ubud Bali | Publish Rate",
+        title_id="Bali Jungle Swing Ubud — Cave Tubing Ubud Bali | Publish Rate",
+        desc="Dare your adrenaline on the Jungle View Swing in Tegallalang near Ubud — a high swing overlooking the lush jungle valley. Publish rate IDR 290K Foreigner / IDR 300K Domestic (KTP or KITAS required). Combo Swing + Cave Tubing available.",
         keywords="bali swing, jungle swing ubud, tegallalang swing, bali jungle swing price, cave tubing ubud bali swing, ubud swing valley view, ayunan bali tegallalang",
         og="swing-jungle-valley-bali.webp",
         hero_main=("swing-jungle-valley-bali.webp", 768, 960, "Guest in red flying dress on the Jungle View Swing above the Tegallalang valley"),
@@ -61,15 +67,15 @@ PAGES = [
             lead="Dare your adrenaline on the high swing that overlooks the valley. Fly above the tropical jungle of Tegallalang and capture the most iconic Bali photo of your trip.",
             h2="Fly high above the <span>Tegallalang jungle</span>",
             p1="Our Jungle View Swing sits on the edge of the green valley in Sapat, Tegallalang — the same peaceful spot as our famous cave tubing. Take a seat, feel the breeze and swing out over the treetops with an endless view of the Bali jungle.",
-            p2="It's the perfect add-on before or after your cave tubing adventure, and a favourite for couples, friends and solo travellers looking for that dreamy Bali swing photo.",
+            p2="It's the perfect add-on before or after your ±40-minute cave tubing adventure, and a favourite for couples, friends and solo travellers looking for that dreamy Bali swing photo.",
             f=[("view", "Valley View", "Swing out over the treetops of the jungle valley."),
                ("crew", "Assisted by Our Crew", "Our staff help you on and off the swing safely."),
                ("camera", "Iconic Photos", "One of the most photogenic spots in Tegallalang."),
-               ("combo", "Easy Combo", "Combine with Cave Tubing &amp; lunch at Pandawa Ubud Cafe.")],
+               ("combo", "Swing + Tubing Combo", "IDR 850K Foreigner / IDR 550K Domestic (KTP/KITAS).")],
             gal_title="Moments on the <span>Jungle Swing</span>",
-            faq=[("How much is the Jungle View Swing?", "The publish rate is IDR 290.000 per person. Book via WhatsApp or the booking form on this page."),
-                 ("Can I combine the swing with cave tubing?", "Yes! The swing is in the same area as our cave tubing in Sapat, Tegallalang, so you can easily enjoy both on the same day. Message us on WhatsApp to arrange your combo."),
-                 ("Where is the Jungle View Swing?", "At our Cave Tubing Ubud Bali base on Jl. Raya Sapat, Tegallalang, Gianyar, Bali — about 25 minutes north of Ubud center.")],
+            faq=[("How much is the Jungle View Swing?", "The official publish rate is IDR 290.000 / person for Foreigner guests and IDR 300.000 / person for Domestic / Local guests (valid original KTP or KITAS required upon check-in). Combo Swing + Cave Tubing is IDR 850.000 Foreigner / IDR 550.000 Domestic."),
+                 ("Can I combine the swing with cave tubing?", "Yes! The swing is in the same area as our cave tubing in Sapat, Tegallalang. Choose the Swing + Cave Tubing combo right in the booking form on this page."),
+                 ("What is required for Domestic / Local rates?", "Guests booking Domestic / Local rates must show a valid original KTP or KITAS upon check-in at the venue.")],
         ),
         id=dict(
             eyebrow="Bali Swing · Cave Tubing Ubud Bali",
@@ -77,15 +83,15 @@ PAGES = [
             lead="Uji adrenalinmu di ayunan tinggi yang menghadap lembah. Terbang di atas hutan tropis Tegallalang dan abadikan foto Bali paling ikonik dalam perjalananmu.",
             h2="Terbang tinggi di atas <span>hutan Tegallalang</span>",
             p1="Jungle View Swing kami berada di tepi lembah hijau di Sapat, Tegallalang — lokasi yang sama dengan cave tubing kami yang terkenal. Duduk, rasakan semilir angin, dan berayun melewati pucuk pepohonan dengan pemandangan hutan Bali tanpa batas.",
-            p2="Cocok sebagai tambahan sebelum atau sesudah cave tubing, dan jadi favorit pasangan, teman, maupun solo traveler yang ingin foto ayunan Bali impian.",
+            p2="Cocok sebagai tambahan sebelum atau sesudah petualangan cave tubing ±40 menit, dan jadi favorit pasangan, teman, maupun solo traveler yang ingin foto ayunan Bali impian.",
             f=[("Pemandangan Lembah", "Berayun di atas pucuk pepohonan lembah hutan."),
                ("Didampingi Kru Kami", "Staf kami membantu naik dan turun ayunan dengan aman."),
                ("Foto Ikonik", "Salah satu spot paling fotogenik di Tegallalang."),
-               ("Mudah Dikombinasikan", "Gabungkan dengan Cave Tubing & makan siang di Pandawa Ubud Cafe.")],
+               ("Combo Swing + Tubing", "IDR 850K Foreigner / IDR 550K Domestik (KTP/KITAS).")],
             gal_title="Momen di <span>Jungle Swing</span>",
-            faq=[("Berapa harga Jungle View Swing?", "Harga publish IDR 290.000 per orang. Booking via WhatsApp atau formulir di halaman ini."),
-                 ("Bisakah digabung dengan cave tubing?", "Bisa! Ayunan berada di area yang sama dengan cave tubing kami di Sapat, Tegallalang, jadi kamu bisa menikmati keduanya di hari yang sama. Chat kami via WhatsApp untuk mengatur paket kombinasi."),
-                 ("Di mana lokasi Jungle View Swing?", "Di base Cave Tubing Ubud Bali, Jl. Raya Sapat, Tegallalang, Gianyar, Bali — sekitar 25 menit ke utara dari pusat Ubud.")],
+            faq=[("Berapa harga Jungle View Swing?", "Harga publish resmi IDR 290.000 / orang untuk Foreigner dan IDR 300.000 / orang untuk Domestik / Lokal (wajib menunjukkan KTP atau KITAS asli saat check-in). Paket combo Swing + Cave Tubing IDR 850.000 Foreigner / IDR 550.000 Domestik."),
+                 ("Bisakah digabung dengan cave tubing?", "Bisa! Ayunan berada di area yang sama dengan cave tubing kami di Sapat, Tegallalang. Pilih paket combo Swing + Cave Tubing langsung di formulir booking halaman ini."),
+                 ("Apa syarat harga Domestik / Lokal?", "Tamu yang memesan harga Domestik / Lokal wajib menunjukkan KTP atau KITAS asli yang masih berlaku saat registrasi di lokasi.")],
         ),
         gallery=[("swing-jungle-valley-bali.webp", 768, 960, "Flying dress moment on the Jungle View Swing"),
                  ("swing-white-dress-tegallalang.webp", 360, 480, "White dress swing over the Tegallalang jungle"),
@@ -94,11 +100,17 @@ PAGES = [
         others=["tubing", "cycling", "trekking"],
     ),
     dict(
-        slug="cycling", nav="cycling", price=650000, price_k="650K",
+        slug="cycling", nav="cycling",
+        price=650000, price_k="650K",
+        price_dom=500000, price_dom_k="500K",
+        combo_for=1200000, combo_for_k="1.200K",
+        combo_dom=750000, combo_dom_k="750K",
+        combo_name="Cycling + Cave Tubing", combo_name_id="Cycling + Cave Tubing",
+        cancel_note=True,
         name="Village Cycling", name_id="Village Cycling (Bersepeda Desa)",
-        title="Tegallalang Village Cycling Tour — Cave Tubing Ubud Bali | IDR 650K",
-        title_id="Tur Bersepeda Desa Tegallalang — Cave Tubing Ubud Bali | IDR 650K",
-        desc="Do a village cycling tour with your group in Tegallalang, Ubud. Our cycling guides show you the beauty of Tegallalang village, rice fields and Balinese daily life. Publish rate IDR 650K/person.",
+        title="Tegallalang Village Cycling Tour — Cave Tubing Ubud Bali | Publish Rate",
+        title_id="Tur Bersepeda Desa Tegallalang — Cave Tubing Ubud Bali | Publish Rate",
+        desc="Do a village cycling tour with your group in Tegallalang, Ubud. Publish rate IDR 650K Foreigner / IDR 500K Domestic (KTP or KITAS required). Combo Cycling + Cave Tubing available.",
         keywords="tegallalang cycling, ubud village cycling tour, bali cycling rice field, cave tubing ubud bali cycling, bersepeda tegallalang, ubud bike tour village",
         og="cycling-rice-field-palms.webp",
         hero_main=("cycling-tegallalang-village.webp", 488, 884, "Group cycling through Tegallalang rice fields with local cycling guides"),
@@ -109,15 +121,15 @@ PAGES = [
             lead="Do a village cycling with your group — our cycling guides will accompany you to show the beauty of Tegallalang village: rice fields, coconut palms and authentic Balinese daily life.",
             h2="Discover <span>Tegallalang village</span> by bike",
             p1="Leave the busy roads behind and pedal through quiet village lanes, rice fields and swaying coconut palms in Tegallalang. Our local cycling guides ride with your group the whole way and share stories about the village and Balinese traditions.",
-            p2="A relaxed and fun way to see the real countryside of Ubud — great for friends, families and groups, and easy to combine with cave tubing on the same day.",
+            p2="A relaxed and fun way to see the real countryside of Ubud — great for friends, families and groups, and easy to combine with our ±40-minute cave tubing on the same day.",
             f=[("guide", "Local Cycling Guides", "Our guides accompany your group all the way."),
                ("leaf", "Rice Fields &amp; Palms", "Scenic paths through Tegallalang's countryside."),
                ("home", "Village Life", "See authentic Balinese village life up close."),
-               ("group", "Great for Groups", "Ride together with your family and friends.")],
+               ("combo", "Cycling + Tubing Combo", "IDR 1.200K Foreigner / IDR 750K Domestic (KTP/KITAS).")],
             gal_title="Moments from <span>Village Cycling</span>",
-            faq=[("How much is the village cycling tour?", "The publish rate is IDR 650.000 per person. Book via WhatsApp or the booking form on this page."),
-                 ("Who is the cycling tour suitable for?", "Friends, families and groups who enjoy a relaxed ride through the countryside. Our cycling guides set a comfortable pace for your group."),
-                 ("Can I combine cycling with cave tubing?", "Yes. Cycling starts from the same area in Sapat, Tegallalang. Message us on WhatsApp and we'll help you plan a cycling + cave tubing day.")],
+            faq=[("How much is the village cycling tour?", "The official publish rate is IDR 650.000 / person for Foreigner guests and IDR 500.000 / person for Domestic / Local guests (valid original KTP or KITAS required upon check-in). Combo Cycling + Cave Tubing is IDR 1.200.000 Foreigner / IDR 750.000 Domestic."),
+                 ("What is the cancellation policy for cycling?", "Please note that a cancellation fee will be charged if a Village Cycling booking is canceled on the day of the activity."),
+                 ("What is required for Domestic / Local rates?", "Guests booking Domestic / Local rates must show a valid original KTP or KITAS upon check-in at the venue.")],
         ),
         id=dict(
             eyebrow="Village Cycling · Cave Tubing Ubud Bali",
@@ -125,15 +137,15 @@ PAGES = [
             lead="Bersepeda keliling desa bersama rombonganmu — pemandu sepeda kami akan menemani dan menunjukkan keindahan Desa Tegallalang: sawah, pohon kelapa, dan kehidupan sehari-hari khas Bali.",
             h2="Jelajahi <span>Desa Tegallalang</span> dengan sepeda",
             p1="Tinggalkan jalan raya yang ramai dan kayuh sepedamu melewati jalan desa yang tenang, hamparan sawah, dan pohon kelapa yang melambai di Tegallalang. Pemandu lokal kami bersepeda bersama rombonganmu sepanjang rute sambil bercerita tentang desa dan tradisi Bali.",
-            p2="Cara santai dan seru menikmati pedesaan asli Ubud — cocok untuk teman, keluarga, dan rombongan, serta mudah digabung dengan cave tubing di hari yang sama.",
+            p2="Cara santai dan seru menikmati pedesaan asli Ubud — cocok untuk teman, keluarga, dan rombongan, serta mudah digabung dengan cave tubing ±40 menit di hari yang sama.",
             f=[("Pemandu Sepeda Lokal", "Pemandu kami menemani rombonganmu sepanjang rute."),
                ("Sawah & Pohon Kelapa", "Jalur indah melewati pedesaan Tegallalang."),
                ("Kehidupan Desa", "Lihat langsung kehidupan desa Bali yang autentik."),
-               ("Cocok untuk Rombongan", "Bersepeda bersama keluarga dan teman.")],
+               ("Combo Cycling + Tubing", "IDR 1.200K Foreigner / IDR 750K Domestik (KTP/KITAS).")],
             gal_title="Momen <span>Bersepeda Desa</span>",
-            faq=[("Berapa harga tur bersepeda desa?", "Harga publish IDR 650.000 per orang. Booking via WhatsApp atau formulir di halaman ini."),
-                 ("Tur bersepeda ini cocok untuk siapa?", "Teman, keluarga, dan rombongan yang ingin bersepeda santai menikmati pedesaan. Pemandu kami menyesuaikan kecepatan dengan rombonganmu."),
-                 ("Bisakah digabung dengan cave tubing?", "Bisa. Bersepeda dimulai dari area yang sama di Sapat, Tegallalang. Chat kami via WhatsApp untuk merencanakan hari bersepeda + cave tubing.")],
+            faq=[("Berapa harga tur bersepeda desa?", "Harga publish resmi IDR 650.000 / orang untuk Foreigner dan IDR 500.000 / orang untuk Domestik / Lokal (wajib menunjukkan KTP atau KITAS asli saat check-in). Paket combo Cycling + Cave Tubing IDR 1.200.000 Foreigner / IDR 750.000 Domestik."),
+                 ("Bagaimana kebijakan pembatalan untuk cycling?", "Mohon diperhatikan bahwa pembatalan di hari yang sama (on the day) untuk booking Village Cycling akan dikenakan biaya pembatalan."),
+                 ("Apa syarat harga Domestik / Lokal?", "Tamu yang memesan harga Domestik / Lokal wajib menunjukkan KTP atau KITAS asli yang masih berlaku saat registrasi di lokasi.")],
         ),
         gallery=[("cycling-tegallalang-village.webp", 488, 884, "Cycling with our guides through Tegallalang village"),
                  ("cycling-rice-field-palms.webp", 1000, 1250, "Rice fields and coconut palms along the cycling route"),
@@ -141,11 +153,17 @@ PAGES = [
         others=["tubing", "swing", "trekking"],
     ),
     dict(
-        slug="trekking", nav="trekking", price=400000, price_k="400K",
+        slug="trekking", nav="trekking",
+        price=400000, price_k="400K",
+        price_dom=300000, price_dom_k="300K",
+        combo_for=900000, combo_for_k="900K",
+        combo_dom=550000, combo_dom_k="550K",
+        combo_name="Trekking + Cave Tubing", combo_name_id="Trekking + Cave Tubing",
+        cancel_note=True,
         name="Village Trekking", name_id="Village Trekking (Jalan Kaki Desa)",
-        title="Tegallalang Village Trekking — Cave Tubing Ubud Bali | IDR 400K",
-        title_id="Trekking Desa Tegallalang — Cave Tubing Ubud Bali | IDR 400K",
-        desc="Train your feet muscles with our village trekking in Tegallalang, Ubud — walk along rice field paths while enjoying the village fresh air & water. Publish rate IDR 400K/person.",
+        title="Tegallalang Village Trekking — Cave Tubing Ubud Bali | Publish Rate",
+        title_id="Trekking Desa Tegallalang — Cave Tubing Ubud Bali | Publish Rate",
+        desc="Train your feet muscles with our village trekking in Tegallalang, Ubud — walk along rice field paths while enjoying fresh village air & water. Publish rate IDR 400K Foreigner / IDR 300K Domestic (KTP or KITAS required). Combo Trekking + Cave Tubing available.",
         keywords="tegallalang trekking, ubud rice field walk, bali village trekking, rice terrace trekking tegallalang, cave tubing ubud bali trekking, trekking sawah ubud",
         og="trekking-rice-terrace-walk.webp",
         hero_main=("trekking-rice-terrace-walk.webp", 524, 692, "Travelers trekking along the rice terrace path in Tegallalang village"),
@@ -156,15 +174,15 @@ PAGES = [
             lead="Train your feet muscles with our village trekking activity, while enjoying the village's fresh air &amp; water along the green rice field paths of Tegallalang.",
             h2="Walk the <span>rice field trails</span> of Tegallalang",
             p1="Follow narrow paths between emerald rice fields, pass small irrigation streams and breathe in the fresh air of Tegallalang. We'll show you the quiet corners of the village that most visitors never see.",
-            p2="A peaceful, active way to explore the countryside near Ubud — perfect before or after your cave tubing adventure.",
+            p2="A peaceful, active way to explore the countryside near Ubud — perfect before or after your ±40-minute cave tubing adventure.",
             f=[("walk", "Rice Field Paths", "Walk between green rice fields and village gardens."),
                ("water", "Fresh Air &amp; Water", "Enjoy the village's clean air and natural water."),
                ("guide", "Local Insight", "Discover hidden corners of Tegallalang with us."),
-               ("combo", "Easy Combo", "Pair it with Cave Tubing &amp; lunch at Pandawa Ubud Cafe.")],
+               ("combo", "Trekking + Tubing Combo", "IDR 900K Foreigner / IDR 550K Domestic (KTP/KITAS).")],
             gal_title="Moments from <span>Village Trekking</span>",
-            faq=[("How much is the village trekking?", "The publish rate is IDR 400.000 per person. Book via WhatsApp or the booking form on this page."),
-                 ("What should I wear for trekking?", "Comfortable clothes, good walking shoes or sandals, a hat and sunscreen. Bring a water bottle — paths can be muddy after rain."),
-                 ("Can I combine trekking with cave tubing?", "Yes. Trekking starts from the same area in Sapat, Tegallalang. Message us on WhatsApp to plan a trekking + cave tubing day.")],
+            faq=[("How much is the village trekking?", "The official publish rate is IDR 400.000 / person for Foreigner guests and IDR 300.000 / person for Domestic / Local guests (valid original KTP or KITAS required upon check-in). Combo Trekking + Cave Tubing is IDR 900.000 Foreigner / IDR 550.000 Domestic."),
+                 ("What is the cancellation policy for trekking?", "Please note that a cancellation fee will be charged if a Village Trekking booking is canceled on the day of the activity."),
+                 ("What is required for Domestic / Local rates?", "Guests booking Domestic / Local rates must show a valid original KTP or KITAS upon check-in at the venue.")],
         ),
         id=dict(
             eyebrow="Village Trekking · Cave Tubing Ubud Bali",
@@ -172,15 +190,15 @@ PAGES = [
             lead="Latih otot kakimu dengan aktivitas trekking desa kami, sambil menikmati udara & air desa yang segar di sepanjang pematang sawah hijau Tegallalang.",
             h2="Susuri <span>jalur sawah</span> Tegallalang",
             p1="Ikuti jalan setapak di antara hamparan sawah hijau, lewati aliran irigasi kecil, dan hirup udara segar Tegallalang. Kami akan menunjukkan sudut-sudut desa yang tenang yang jarang dikunjungi wisatawan.",
-            p2="Cara yang damai dan aktif untuk menjelajahi pedesaan dekat Ubud — pas sebelum atau sesudah cave tubing.",
+            p2="Cara yang damai dan aktif untuk menjelajahi pedesaan dekat Ubud — pas sebelum atau sesudah petualangan cave tubing ±40 menit.",
             f=[("Jalur Sawah", "Berjalan di antara sawah hijau dan kebun desa."),
                ("Udara & Air Segar", "Nikmati udara bersih dan air alami desa."),
                ("Wawasan Lokal", "Temukan sudut tersembunyi Tegallalang bersama kami."),
-               ("Mudah Dikombinasikan", "Gabungkan dengan Cave Tubing & makan siang di Pandawa Ubud Cafe.")],
+               ("Combo Trekking + Tubing", "IDR 900K Foreigner / IDR 550K Domestik (KTP/KITAS).")],
             gal_title="Momen <span>Trekking Desa</span>",
-            faq=[("Berapa harga trekking desa?", "Harga publish IDR 400.000 per orang. Booking via WhatsApp atau formulir di halaman ini."),
-                 ("Pakaian apa yang cocok untuk trekking?", "Pakaian nyaman, sepatu atau sandal jalan yang baik, topi, dan sunscreen. Bawa botol minum — jalur bisa licin setelah hujan."),
-                 ("Bisakah digabung dengan cave tubing?", "Bisa. Trekking dimulai dari area yang sama di Sapat, Tegallalang. Chat kami via WhatsApp untuk merencanakan hari trekking + cave tubing.")],
+            faq=[("Berapa harga trekking desa?", "Harga publish resmi IDR 400.000 / orang untuk Foreigner dan IDR 300.000 / orang untuk Domestik / Lokal (wajib menunjukkan KTP atau KITAS asli saat check-in). Paket combo Trekking + Cave Tubing IDR 900.000 Foreigner / IDR 550.000 Domestik."),
+                 ("Bagaimana kebijakan pembatalan untuk trekking?", "Mohon diperhatikan bahwa pembatalan di hari yang sama (on the day) untuk booking Village Trekking akan dikenakan biaya pembatalan."),
+                 ("Apa syarat harga Domestik / Lokal?", "Tamu yang memesan harga Domestik / Lokal wajib menunjukkan KTP atau KITAS asli yang masih berlaku saat registrasi di lokasi.")],
         ),
         gallery=[("trekking-rice-terrace-walk.webp", 524, 692, "Trekking along the rice terraces of Tegallalang"),
                  ("trekking-village-garden-path.webp", 640, 640, "Village garden path in Tegallalang Ubud"),
@@ -309,9 +327,14 @@ def build(pg):
     # i18n dictionary for this page
     page_id = {
         "pg.eyebrow": idd["eyebrow"], "pg.h1": idd["h1"], "pg.lead": idd["lead"],
-        "pg.priceLbl": "Harga publish", "pg.cta1": "Booking via WhatsApp", "pg.cta2": "Lihat Cave Tubing",
+        "pg.priceFor": "Foreigner (Publish Rate)", "pg.priceDom": "Domestik / Lokal (KTP / KITAS)",
+        "pg.ktpNote": "⚠️ Khusus harga Domestik / Lokal, wajib menunjukkan KTP atau KITAS asli saat registrasi di lokasi.",
+        "pg.cta1": "Booking via WhatsApp", "pg.cta2": "Lihat Cave Tubing",
         "pg.h2": idd["h2"], "pg.p1": idd["p1"], "pg.p2": idd["p2"],
-        "bc.title": f"Booking {pg['name_id']}", "bc.note": "Harga publish per orang. Kami akan konfirmasi jadwal via WhatsApp atau Email.",
+        "bc.title": f"Booking {pg['name_id']}",
+        "bc.note": "Harga publish per orang. Pilih Foreigner atau Domestik (wajib KTP / KITAS).",
+        "bc.optSingle": pg["name_id"],
+        "bc.optCombo": f"Combo: {pg['combo_name_id']}",
         "pg.galEyebrow": "Galeri", "pg.galTitle": idd["gal_title"], "pg.galSub": "Klik foto untuk memperbesar.",
         "oa.eyebrow": "Aktivitas Lainnya", "oa.title": "Lengkapi harimu di <span>Tegallalang Ubud</span>",
         "oa.sub": "Semua aktivitas berada di lembah hijau yang sama di Sapat, Tegallalang.",
@@ -354,11 +377,28 @@ def build(pg):
                 "image": [f"{DOMAIN}/assets/img/{hm[0]}", f"{DOMAIN}/assets/img/{hi[0]}"],
                 "touristType": ["Couples", "Families", "Friends", "Groups"],
                 "provider": {"@id": f"{DOMAIN}/#business"},
-                "offers": {
-                    "@type": "Offer", "name": f"{pg['name']} — Publish Rate",
-                    "price": str(pg["price"]), "priceCurrency": "IDR",
-                    "availability": "https://schema.org/InStock", "url": f"{url}#booking",
-                },
+                "offers": [
+                    {
+                        "@type": "Offer", "name": f"{pg['name']} — Foreigner Publish Rate",
+                        "price": str(pg["price"]), "priceCurrency": "IDR",
+                        "availability": "https://schema.org/InStock", "url": f"{url}#booking",
+                    },
+                    {
+                        "@type": "Offer", "name": f"{pg['name']} — Domestic / Local Publish Rate (KTP / KITAS Required)",
+                        "price": str(pg["price_dom"]), "priceCurrency": "IDR",
+                        "availability": "https://schema.org/InStock", "url": f"{url}#booking",
+                    },
+                    {
+                        "@type": "Offer", "name": f"{pg['combo_name']} — Foreigner Publish Rate",
+                        "price": str(pg["combo_for"]), "priceCurrency": "IDR",
+                        "availability": "https://schema.org/InStock", "url": f"{url}#booking",
+                    },
+                    {
+                        "@type": "Offer", "name": f"{pg['combo_name']} — Domestic / Local Publish Rate (KTP / KITAS Required)",
+                        "price": str(pg["combo_dom"]), "priceCurrency": "IDR",
+                        "availability": "https://schema.org/InStock", "url": f"{url}#booking",
+                    },
+                ],
             },
             {
                 "@type": ["TouristAttraction", "LocalBusiness"],
@@ -368,7 +408,7 @@ def build(pg):
                 "telephone": "+62-851-5661-1770",
                 "email": "gatotmananta@gmail.com",
                 "image": f"{DOMAIN}/assets/img/cave-tubing-bali-hero.webp",
-                "priceRange": "IDR 290,000 - IDR 650,000",
+                "priceRange": "IDR 290,000 - IDR 1,200,000",
                 "address": {"@type": "PostalAddress", "streetAddress": "Jl. Raya Sapat",
                             "addressLocality": "Tegallalang, Gianyar", "addressRegion": "Bali",
                             "postalCode": "80561", "addressCountry": "ID"},
@@ -428,7 +468,7 @@ def build(pg):
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;700;800&display=swap" rel="stylesheet" />
   <link rel="preload" as="image" href="../assets/img/{hm[0]}" type="image/webp" />
-  <link rel="stylesheet" href="../assets/css/style.css?v=6" />
+  <link rel="stylesheet" href="../assets/css/style.css?v=7" />
 
   <script type="application/ld+json">
 {json.dumps(schema, ensure_ascii=False, indent=2)}
@@ -452,7 +492,17 @@ def build(pg):
           <span class="eyebrow" style="color:var(--river-400)" data-i18n="pg.eyebrow">{en["eyebrow"]}</span>
           <h1 data-i18n-html="pg.h1">{en["h1"]}</h1>
           <p class="lead" data-i18n="pg.lead">{en["lead"]}</p>
-          <div class="page-price"><span data-i18n="pg.priceLbl">Publish rate</span><strong>IDR {pg["price_k"]}</strong><small data-i18n="per.person">/ person</small></div>
+          <div class="page-price-group">
+            <div class="page-price">
+              <span data-i18n="pg.priceFor">Foreigner (Publish Rate)</span>
+              <div class="val"><strong>IDR {pg["price_k"]}</strong><small data-i18n="per.person">/ person</small></div>
+            </div>
+            <div class="page-price domestic">
+              <span data-i18n="pg.priceDom">Domestic / Local (KTP / KITAS)</span>
+              <div class="val"><strong>IDR {pg["price_dom_k"]}</strong><small data-i18n="per.person">/ person</small></div>
+            </div>
+          </div>
+          <p class="page-ktp-note" data-i18n="pg.ktpNote">⚠️ Domestic / Local rates require showing a valid original KTP or KITAS upon check-in.</p>
           <div class="hero-cta">
             <a href="#booking" class="btn btn-primary" data-i18n="pg.cta1">Book via WhatsApp</a>
             <a href="../#experience" class="btn btn-ghost" data-i18n="pg.cta2">See Cave Tubing</a>
@@ -478,10 +528,34 @@ def build(pg):
         </div>
 
         <div id="booking">
-        <form class="book-card reveal" id="activityForm" data-activity="{pg["name"]}" data-activity-id="{pg["name_id"]}" data-price="{pg["price"]}" novalidate>
+        <form class="book-card reveal" id="activityForm"
+          data-activity="{pg["name"]}" data-activity-id="{pg["name_id"]}"
+          data-price-foreigner="{pg["price"]}" data-price-domestic="{pg["price_dom"]}"
+          data-combo-foreigner="{pg["combo_for"]}" data-combo-domestic="{pg["combo_dom"]}" novalidate>
           <h3 data-i18n="bc.title">Book {pg["name"]}</h3>
-          <div class="rate"><strong>IDR {pg["price_k"]}</strong><small data-i18n="per.person">/ person</small></div>
-          <p class="rate-note" data-i18n="bc.note">Publish rate per person. We'll confirm your schedule via WhatsApp or Email.</p>
+          <div class="rate"><strong class="js-act-rate">IDR {pg["price_k"]}</strong><small data-i18n="per.person">/ person</small></div>
+          <p class="rate-note" data-i18n="bc.note">Publish rate per person. Choose Foreigner or Domestic (KTP / KITAS required).</p>
+
+          <div class="pay-methods" role="radiogroup" aria-label="Guest category">
+            <div class="pay-method">
+              <input type="radio" name="guestType" id="aGuestFor" value="foreigner" checked />
+              <label for="aGuestFor"><strong data-i18n="form.guestFor">Foreigner</strong><span data-i18n="form.guestForD">International rate</span></label>
+            </div>
+            <div class="pay-method">
+              <input type="radio" name="guestType" id="aGuestDom" value="domestic" />
+              <label for="aGuestDom"><strong><span data-i18n="form.guestDom">Domestic</span> <span class="badge">KTP/KITAS</span></strong><span data-i18n="form.guestDomD">Show KTP or KITAS</span></label>
+            </div>
+          </div>
+          <div class="ktp-inline js-ktp-inline" hidden data-i18n="form.ktpWarn">⚠️ Domestic / Local rates require showing a valid original KTP or KITAS upon check-in at the venue.</div>
+
+          <div class="field">
+            <label for="aPkg" data-i18n="form.package">Activity / Package</label>
+            <select id="aPkg" name="pkg">
+              <option value="single" data-i18n="bc.optSingle">{pg["name"]}</option>
+              <option value="combo" data-i18n="bc.optCombo">Combo: {pg["combo_name"]}</option>
+            </select>
+          </div>
+
           <div class="field">
             <label for="aName" data-i18n="form.name">Full name</label>
             <input type="text" id="aName" name="name" required autocomplete="name" />
@@ -515,6 +589,7 @@ def build(pg):
             <textarea id="aMsg" name="message" rows="2"></textarea>
           </div>
           <div class="summary" aria-live="polite"></div>
+          {'<p class="form-notes" style="padding:0;margin:0 0 12px" data-i18n="form.n3">A cancellation fee applies for same-day cancellations of Village Cycling or Village Trekking.</p>' if pg["cancel_note"] else ""}
           <div class="form-actions">
             <button type="submit" class="btn btn-wa btn-block">{WA_SVG}<span data-i18n="form.submit">Send Booking via WhatsApp</span></button>
             <button type="button" class="btn btn-mail btn-block" data-send-email>{MAIL_SVG}<span data-i18n="form.submitEmail">Send Booking via Email</span></button>

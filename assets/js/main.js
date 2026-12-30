@@ -4,15 +4,23 @@
 (function () {
   "use strict";
 
-  /* ---------- CONFIG (edit here) ---------- */
+  /* ---------- CONFIG (edit here — Publish Rates only) ---------- */
   const CONFIG = {
-    whatsapp: "6285156611770", // nomor WhatsApp reservasi (sama dengan RTB Tubing)
+    whatsapp: "6285156611770", // nomor WhatsApp reservasi
     email: "gatotmananta@gmail.com",
-    prices: {
-      online: { adult: null, kid: null },       // Terkunci — harga spesial khusus booking online
-      location: { adult: 600000, kid: 600000 }, // Bayar di tempat (publish rate)
-      photoSingle: 150000,
-      photoTandem: 250000,
+    publishRates: {
+      foreigner: {
+        tubing: 600000,
+        swing_tubing: 850000,
+        cycling_tubing: 1200000,
+        trekking_tubing: 900000,
+      },
+      domestic: {
+        tubing: 300000,
+        swing_tubing: 550000,
+        cycling_tubing: 750000,
+        trekking_tubing: 550000,
+      },
     },
   };
 
@@ -64,7 +72,7 @@
     "hero.cta2": "Lihat Harga",
     "hero.price": "🔒 Harga Spesial Terkunci — Booking Online untuk Membuka (Termasuk Makan Siang)",
     "stat.caves": "Goa bersejarah",
-    "stat.duration": "Susur sungai goa",
+    "stat.duration": "Durasi tubing",
     "stat.sessions": "Trip setiap hari (WITA)",
     "stat.price": "Harga Spesial Online",
 
@@ -92,32 +100,57 @@
     "s2.d": "Pakai helm & pelampung, dengarkan briefing keselamatan, lalu naik shuttle menuju titik start sungai.",
     "s3.t": "Susuri 15 Goa",
     "s3.d": "Mengapung melewati goa bersejarah, ngarai hutan, dan arus tenang didampingi pemandu.",
-    "s4.t": "Makan Siang di Pandawa Cafe",
-    "s4.d": "Bilas badan, nikmati makan siang dengan pemandangan lembah, dan bawa pulang foto aksimu.",
+    "s4.t": "Bilas & Makan Siang",
+    "s4.d": "Bilas di kamar mandi dan ruang ganti kami, lalu nikmati makan siang (Nasi Goreng atau Mie Goreng) di akhir trip.",
     "sch.title": "Trip Setiap Hari · 10.00 – 17.00",
     "sch.sub": "Pilih jam mulai favoritmu — klik jam untuk memesan.",
     "sch.n1": "Mohon datang minimal <strong>15 menit sebelum</strong> jam mulai untuk registrasi dan briefing keselamatan.",
     "sch.n2": "Jika kamu <strong>booking online</strong>, pastikan <strong>pembayaran sudah selesai sebelum tiba</strong> di lokasi.",
 
-    "pkg.eyebrow": "Paket & Harga",
-    "pkg.title": "Harga simpel, <span>cave tubing</span> tak terlupakan",
-    "pkg.sub": "Harga publish di lokasi IDR 600.000 / orang — booking online untuk membuka harga spesial eksklusif kami.",
+    "pkg.eyebrow": "Paket & Publish Rate",
+    "pkg.title": "Harga publish jelas, <span>cave tubing</span> tak terlupakan",
+    "pkg.sub": "Harga publish resmi untuk tamu Foreigner dan Domestik / Lokal (wajib KTP / KITAS) — atau booking online untuk membuka harga spesial eksklusif kami.",
     "pkg.save": "🔒 Harga spesial khusus booking online",
     "pkg.cardTitle": "Cave Tubing · 15 Goa",
     "opt.online": "Booking Online",
     "opt.onlineD": "Harga spesial eksklusif — dibuka lewat booking online",
     "price.locked": "Harga Spesial Online",
-    "opt.venue": "Bayar di Tempat",
-    "opt.venueD": "Harga publish, tanpa booking",
-    "pkg.desc": "Satu harga untuk dewasa dan anak. Trip dimulai setiap hari pukul 10.00 – 17.00.",
-    "inc.1": "Perlengkapan river tubing (ban, helm & pelampung)",
-    "inc.2": "Sabun & loker",
-    "inc.3": "Pemandu (guide assistant)",
-    "inc.4": "Makan siang di Pandawa Ubud Cafe",
+    "opt.foreigner": "Foreigner — Publish Rate",
+    "opt.foreignerD": "Harga publish tamu mancanegara",
+    "opt.domestic": "Domestik / Lokal — Publish Rate",
+    "opt.domesticD": "Wajib menunjukkan KTP atau KITAS asli saat check-in",
+    "pkg.desc": "Trip Cave Tubing sudah termasuk semua fasilitas di bawah ini. Trip dimulai setiap hari pukul 10.00 – 17.00.",
+    "inc.1": "Durasi tubing ±40 menit (kurang lebih 40 menit)",
+    "inc.2": "1 ban untuk 1 orang (1 boat 1 person)",
+    "inc.3": "Makan siang di akhir trip (Nasi Goreng atau Mie Goreng)",
+    "inc.4": "Perlengkapan keselamatan & aktivitas standar (ban, helm & pelampung)",
+    "inc.5": "Kamar bilas (shower), loker & ruang ganti",
+    "inc.6": "Pemandu profesional",
+    "inc.7": "Termasuk asuransi",
     "pkg.transport": "Butuh antar-jemput hotel dari Ubud atau area Bali? Kirim pesan ke kami untuk tarifnya.",
     "pkg.book": "🔒 Buka Harga Spesial Online",
+    "rates.title": "Daftar Harga <span>Publish Rate</span> Resmi",
+    "rates.sub": "Aktivitas tunggal dan paket combo — semua tarif di bawah adalah harga publish resmi per orang.",
+    "rates.forTitle": "Foreigner / Mancanegara",
+    "rates.forSub": "Harga publish per orang",
+    "rates.domTitle": "Domestik / Lokal",
+    "rates.domSub": "Harga publish per orang · Wajib KTP / KITAS",
+    "rates.pubPill": "Publish Rate",
+    "rates.ktpPill": "Wajib KTP / KITAS",
+    "rates.singleLbl": "Aktivitas Tunggal",
+    "rates.comboLbl": "Paket Combo",
+    "rates.tubing": "Cave Tubing (15 Goa)",
+    "rates.cycling": "Village Cycling",
+    "rates.swing": "Jungle View Swing",
+    "rates.trekking": "Village Trekking",
+    "rates.cSwing": "Swing + Cave Tubing",
+    "rates.cCycling": "Cycling + Cave Tubing",
+    "rates.cTrekking": "Trekking + Cave Tubing",
+    "ktp.title": "Penting untuk Harga Domestik / Lokal: Wajib Menunjukkan KTP atau KITAS",
+    "ktp.desc": "Karena harga Domestik / Lokal berbeda dengan harga Foreigner, tamu yang memilih harga Domestik wajib menunjukkan KTP atau KITAS asli yang masih berlaku saat registrasi di lokasi. Jika tidak menunjukkan KTP atau KITAS, maka berlaku harga publish Foreigner.",
+    "cancel.note": "<strong>Kebijakan Pembatalan:</strong> Pembatalan di hari yang sama (on the day) untuk booking Village Cycling atau Village Trekking dikenakan biaya pembatalan.",
     "why.t": "Kenapa harga online dikunci?",
-    "why.d": "Harga diskon spesial ini khusus untuk tamu yang melakukan booking online lebih dulu lewat website atau WhatsApp — dibanding harga publish IDR 600.000 jika bayar di tempat.",
+    "why.d": "Harga diskon spesial ini khusus untuk tamu yang melakukan booking online lebih dulu lewat website atau WhatsApp — dibanding membayar harga publish di tempat.",
 
     "act.eyebrow": "Petualangan Lain di Tegallalang",
     "act.title": "Swing, Bersepeda & <span>Trekking</span> di Tegallalang",
@@ -135,18 +168,6 @@
     "act.tubingD": "Mengapung melewati 15 goa bersejarah era Jepang, termasuk makan siang.",
     "act.moreT": "Lihat Cave Tubing →",
 
-    "doc.eyebrow": "Dokumentasi Foto & Video",
-    "doc.title": "Abadikan setiap <span>momen cave tubing</span>",
-    "doc.sub": "Bawa pulang foto dan video keren siap unggah dengan layanan dokumentasi kami — tanpa khawatir HP basah di dalam goa.",
-    "doc.single": "Paket Single",
-    "doc.tandem": "Paket Tandem",
-    "doc.perP": "/ orang",
-    "doc.per2": "/ 2 orang",
-    "doc.i1": "Foto aksi resolusi tinggi",
-    "doc.i2": "Momen seru di dalam goa",
-    "doc.i3": "Pemandangan ngarai tropis",
-    "doc.i4": "File digital langsung kirim",
-    "doc.quote": "Jangan biarkan petualanganmu hanya jadi kenangan — bawa pulang foto-foto kerennya!",
     "gal.eyebrow": "Galeri",
     "gal.title": "Momen asli di <span>Cave Tubing Ubud Bali</span>",
     "gal.sub": "Foto asli dari sungai cave tubing kami di Tegallalang, Ubud. Klik foto untuk memperbesar.",
@@ -156,7 +177,7 @@
     "gd.title": "Kenapa <span>Cave Tubing Bali</span> jadi wisata Ubud paling tren",
     "gd.sub": "Semua yang perlu kamu tahu tentang Lazy Cave River Tubing di Sapat, Tegallalang sebelum berangkat.",
     "gd.h1": "Menyusuri 15 Goa Bersejarah Era Kolonial Jepang",
-    "gd.p1": "Berbeda dari arung jeram biasa, Cave Tubing Ubud Bali di Sapat, Tegallalang membawamu menyusuri saluran sungai yang dipahat pada masa kolonial Jepang. Selama sekitar 45 menit di atas air, banmu akan meluncur melewati 15 terowongan — bergantian antara ngarai hutan penuh sulur hijau dan goa gelap yang memacu adrenalin.",
+    "gd.p1": "Berbeda dari arung jeram biasa, Cave Tubing Ubud Bali di Sapat, Tegallalang membawamu menyusuri saluran sungai yang dipahat pada masa kolonial Jepang. Selama kurang lebih 40 menit di atas air (1 ban untuk 1 orang), banmu akan meluncur melewati 15 terowongan — bergantian antara ngarai hutan penuh sulur hijau dan goa gelap yang memacu adrenalin.",
     "gd.h2": "Waktu Terbaik & Lokasi Strategis Dekat Ubud",
     "gd.p2": "Berjarak hanya 25 menit ke utara dari pusat Ubud dan dekat Terasering Sawah Tegallalang, air sungai tetap sejuk sepanjang tahun. Trip pagi (10.00–11.00) menghadirkan cahaya matahari menembus kanopi hutan yang estetik, sementara trip siang (13.00–16.00) pas setelah jalan-jalan di sekitar Ubud.",
     "cmp.title": "Cave Tubing vs. Rafting di Bali",
@@ -170,27 +191,27 @@
     "cmp.r2": "Tangga / Tenaga",
     "cmp.r2a": "Ringan (Shuttle)",
     "cmp.r2b": "300–500 Anak Tangga",
-    "cmp.r3": "Ramah Anak",
-    "cmp.r3a": "Usia 3+ (Tandem)",
-    "cmp.r3b": "Umumnya 7+",
+    "cmp.r3": "Konfigurasi",
+    "cmp.r3a": "1 Ban / Orang · Dipandu",
+    "cmp.r3b": "Perahu Bersama (4–6)",
     "cmp.r4": "Durasi di Air",
-    "cmp.r4a": "±45 menit",
+    "cmp.r4a": "±40 menit",
     "cmp.r4b": "±2 jam",
     "cmp.r5": "Harga Online",
     "cmp.r5a": "🔒 Harga Spesial Online",
-    "cmp.r5b": "IDR 350K–600K+",
+    "cmp.r5b": "IDR 400K–700K+",
 
     "wu.eyebrow": "Kenapa Memilih Kami",
     "wu.title": "Favorit para <span>petualang Bali</span>",
     "wu.sub": "Semua yang kamu butuhkan untuk hari cave tubing yang seru, aman, dan nyaman di Ubud.",
     "wu.1": "Rute goa yang unik — mengapung melewati 15 terowongan kolonial Jepang di tebing, pengalaman langka yang tak ada di tempat lain di Bali.",
     "wu.1t": "15 Goa Bersejarah",
-    "wu.2": "Pemandu lokal berpengalaman, perlengkapan keselamatan lengkap, dan briefing jelas sebelum setiap trip. Aman untuk keluarga dan anak-anak.",
-    "wu.2t": "Utamakan Keselamatan",
-    "wu.2s": "Perlengkapan & pemandu terlatih",
-    "wu.3": "Kamar bilas, sabun, loker, dan makan siang di Pandawa Ubud Cafe dengan pemandangan lembah — cukup bawa baju renang dan senyuman.",
+    "wu.2": "Pemandu profesional, perlengkapan keselamatan standar, 1 ban untuk 1 orang, termasuk asuransi, dan briefing jelas sebelum setiap trip.",
+    "wu.2t": "Aman & Berasuransi",
+    "wu.2s": "Perlengkapan standar & pemandu profesional",
+    "wu.3": "Kamar bilas (shower), loker, ruang ganti, dan makan siang di akhir trip (Nasi Goreng atau Mie Goreng) — cukup bawa baju renang dan senyuman.",
     "wu.3t": "Fasilitas Lengkap",
-    "wu.3s": "Termasuk makan siang",
+    "wu.3s": "Makan siang Nasi / Mie Goreng",
 
     "bk.eyebrow": "Pesan Sekarang",
     "bk.title": "Siap coba <span>Cave Tubing Bali?</span>",
@@ -199,23 +220,28 @@
     "bk.emailWhyTitle": "Mengapa Kami Menggunakan gatotmananta@gmail.com",
     "bk.emailWhyText": "Kami sengaja menggunakan alamat Gmail pribadi (gatotmananta@gmail.com) daripada email bisnis khusus karena kami berlangganan Google AI Pro—yang memerlukan akun Google pribadi dan bukan akun bisnis—serta karena kami mengelola beberapa situs wisata Bali. Menggunakan satu kotak masuk terpusat membantu kami mengelola dan membalas semua email tamu yang masuk jauh lebih cepat dan andal.",
     "form.title": "Formulir Booking",
-    "form.sub": "Pilih Booking Online untuk membuka harga spesial eksklusif, atau Bayar di Tempat dengan harga publish IDR 600K.",
+    "form.sub": "Pilih kategori tamu, paket, dan metode booking — booking online untuk membuka harga spesial eksklusif, atau bayar harga publish di lokasi.",
+    "form.guestFor": "Foreigner / Mancanegara",
+    "form.guestForD": "Harga publish mancanegara",
+    "form.guestDom": "Domestik / Lokal",
+    "form.guestDomD": "Wajib tunjukkan KTP atau KITAS",
+    "form.ktpWarn": "⚠️ Khusus harga Domestik / Lokal, wajib menunjukkan KTP atau KITAS asli yang masih berlaku saat registrasi di lokasi.",
+    "form.package": "Aktivitas / Paket",
     "form.payOnline": "Booking Online",
     "form.best": "Harga Spesial",
     "form.payOnlineD": "🔒 Terkunci — Harga Spesial Online",
     "form.payLoc": "Bayar di Tempat",
-    "form.payLocD": "IDR 600K / orang (harga publish)",
+    "form.payLocD": "Harga publish di lokasi",
     "form.name": "Nama lengkap",
     "form.date": "Tanggal",
     "form.country": "Negara / Kota",
     "form.optional": "(opsional)",
     "form.time": "Jam mulai (WITA)",
     "form.pax": "Jumlah orang",
-    "form.photoS": "Foto Single",
-    "form.photoT": "Foto Tandem",
     "form.msg": "Pesan",
     "form.n1": "Mohon datang minimal 15 menit sebelum jam mulai yang dipilih.",
-    "form.n2": "Untuk booking online, mohon selesaikan pembayaran sebelum tiba di lokasi.",
+    "form.n2": "Harga Domestik / Lokal wajib menunjukkan KTP atau KITAS asli saat check-in.",
+    "form.n3": "Pembatalan di hari yang sama (on the day) untuk Village Cycling atau Village Trekking dikenakan biaya pembatalan.",
     "form.submit": "Kirim Booking via WhatsApp",
     "form.submitEmail": "Kirim Booking via Email",
     "form.redirect": "Pilih WhatsApp atau Email — detail booking kamu akan terisi otomatis.",
@@ -238,21 +264,21 @@
 
     "faq.title": "Cave Tubing Bali — <span>Perlu diketahui</span>",
     q0: "Apa itu Cave Tubing Bali dan kenapa lagi viral?",
-    a0: "Cave Tubing Bali adalah petualangan sungai di mana kamu mengapung di atas ban melewati air jernih dan 15 goa peninggalan kolonial Jepang di Sapat, Tegallalang dekat Ubud. Berbeda dari rafting yang ekstrem, lazy cave tubing memadukan goa tersembunyi, hutan hijau, dan arus santai sehingga seru dan fotogenik untuk semua.",
+    a0: "Cave Tubing Bali adalah petualangan sungai di mana kamu mengapung di atas ban (1 ban untuk 1 orang) melewati air jernih dan 15 goa peninggalan kolonial Jepang di Sapat, Tegallalang dekat Ubud. Berbeda dari rafting yang ekstrem, lazy cave tubing memadukan goa tersembunyi, hutan hijau, dan arus santai sehingga seru dan fotogenik untuk semua.",
     q1: "Berapa lama durasi cave tubing di Ubud?",
-    a1: "Menyusuri sungai memakan waktu sekitar 45 menit melewati 15 goa dan aliran hutan yang tenang. Siapkan total sekitar 2–3 jam termasuk briefing, bilas, dan makan siang di Pandawa Ubud Cafe.",
+    a1: "Durasi tubing kurang lebih 40 menit melewati 15 goa dan aliran hutan yang tenang. Siapkan total sekitar 2–3 jam termasuk briefing keselamatan, bilas, ruang ganti, dan makan siang (Nasi Goreng atau Mie Goreng).",
     q2: "Apa yang perlu saya bawa?",
-    a2: "Pakai baju renang atau pakaian cepat kering dan alas kaki yang aman. Bawa baju ganti, handuk, dan sunscreen. Sabun dan loker sudah disediakan.",
+    a2: "Pakai baju renang atau pakaian cepat kering dan alas kaki yang aman. Bawa baju ganti, handuk, dan sunscreen. Kamar bilas (shower), loker, dan ruang ganti sudah disediakan. Khusus harga Domestik / Lokal, wajib membawa KTP atau KITAS asli.",
     q3: "Apakah Cave Tubing Bali aman untuk anak dan yang tidak bisa berenang?",
-    a3: "Ya! Setiap tamu mendapat helm dan pelampung, briefing keselamatan, dan didampingi guide assistant sepanjang perjalanan. Tidak perlu bisa berenang.",
+    a3: "Ya! Setiap tamu menggunakan 1 ban untuk 1 orang dengan perlengkapan keselamatan standar (helm & pelampung), briefing keselamatan, didampingi pemandu profesional, serta sudah termasuk asuransi. Tidak perlu bisa berenang.",
     q4: "Berapa harga Cave Tubing Bali?",
-    a4: "Harga publish di lokasi adalah IDR 600.000 / orang. Kami juga menyediakan harga diskon spesial terkunci khusus untuk tamu yang booking online lewat website atau WhatsApp. Keduanya sudah termasuk perlengkapan river tubing, sabun & loker, guide assistant, dan makan siang di Pandawa Ubud Cafe.",
-    q5: "Kenapa harga booking online dikunci?",
-    a5: "Harga diskon spesial ini khusus diberikan bagi tamu yang melakukan booking online lebih dulu lewat website atau WhatsApp — dibanding harga publish IDR 600.000 jika bayar di tempat. Kirim permintaan booking untuk membuka harga spesial online Anda.",
+    a4: "Harga publish resmi adalah IDR 600.000 / orang untuk tamu Foreigner dan IDR 300.000 / orang untuk tamu Domestik / Lokal (wajib menunjukkan KTP atau KITAS saat check-in). Kami juga menyediakan harga spesial terkunci khusus untuk booking online lewat website atau WhatsApp. Sudah termasuk durasi tubing ±40 menit (1 ban 1 orang), perlengkapan keselamatan, shower, loker, ruang ganti, pemandu profesional, makan siang (Nasi Goreng atau Mie Goreng), dan asuransi.",
+    q5: "Apa syarat untuk mendapatkan harga Domestik / Lokal?",
+    a5: "Karena harga publish Domestik / Lokal berbeda dengan harga Foreigner, tamu yang memilih tarif Domestik wajib menunjukkan KTP atau KITAS asli yang masih berlaku saat registrasi di lokasi. Jika tidak membawa KTP atau KITAS, maka berlaku harga publish Foreigner.",
     q6: "Jam berapa cave tubing beroperasi?",
     a6: "Trip dimulai setiap hari pukul 10.00 – 17.00 WITA. Mohon datang minimal 15 menit sebelum jam yang dipilih.",
-    q7: "Aktivitas apa lagi yang tersedia?",
-    a7: "Selain cave tubing, kamu bisa menikmati <a href=\"swing/\">Jungle View Swing</a> (IDR 290K), <a href=\"cycling/\">Village Cycling</a> (IDR 650K), dan <a href=\"trekking/\">Village Trekking</a> (IDR 400K) — semuanya di Tegallalang.",
+    q7: "Aktivitas lain dan paket combo apa yang tersedia?",
+    a7: "Selain Cave Tubing, tersedia <a href=\"swing/\">Jungle View Swing</a> (IDR 290K Foreigner / IDR 300K Domestik), <a href=\"cycling/\">Village Cycling</a> (IDR 650K Foreigner / IDR 500K Domestik), <a href=\"trekking/\">Village Trekking</a> (IDR 400K Foreigner / IDR 300K Domestik), serta paket combo dengan Cave Tubing. Pembatalan di hari yang sama untuk Cycling atau Trekking dikenakan biaya pembatalan.",
 
     "cta.title": "Goa tersembunyi sudah memanggil. <span>Kamu ikut?</span>",
     "cta.sub": "Bergabunglah dengan ratusan tamu yang bahagia dan rasakan wisata Cave Tubing Bali yang paling tren di Tegallalang, Ubud.",
@@ -280,26 +306,32 @@
 
   const S = {
     en: {
-      summaryAdult: "Adult", summaryKid: "Kid", photoS: "Photo Single", photoT: "Photo Tandem", pax: "Person",
+      summaryAdult: "Adult", summaryKid: "Kid", pax: "Person",
       lockedRate: "🔒 Special Online Rate", lockedHint: "Unlocked & confirmed via WhatsApp / Email",
       save: "Exclusive discount for online booking", total: "Estimated total", best: "ONLINE ONLY",
       errName: "Please enter your name.", errDate: "Please choose a date.", errPax: "Please add at least 1 guest.",
-      waIntro: "Hello Cave Tubing Ubud Bali! I'd like to book Cave Tubing (15 Caves) and unlock the special online rate.",
+      waIntro: "Hello Cave Tubing Ubud Bali! I'd like to make a booking.",
       waIntroAct: "Hello Cave Tubing Ubud Bali! I'd like to book",
-      waName: "Name", waDate: "Date", waTime: "Time", waCountry: "Country", waPay: "Booking Option",
-      waPayOnline: "Book Online (Special Online Rate)", waPayLoc: "Pay at Venue (IDR 600K/person)",
+      waName: "Name", waDate: "Date", waTime: "Time", waCountry: "Country",
+      waGuest: "Guest Category", waGuestFor: "Foreigner / International", waGuestDom: "Domestic / Local (will show KTP / KITAS)",
+      waPkg: "Package", waPay: "Booking Option",
+      waPayOnline: "Book Online (Special Online Rate)", waPayLoc: "Pay at Venue (Publish Rate)",
       waMsg: "Message", waTotal: "Estimated total",
+      perPersonPub: "/ person (publish rate)", ktpShort: "KTP / KITAS required",
     },
     id: {
-      summaryAdult: "Dewasa", summaryKid: "Anak", photoS: "Foto Single", photoT: "Foto Tandem", pax: "Orang",
+      summaryAdult: "Dewasa", summaryKid: "Anak", pax: "Orang",
       lockedRate: "🔒 Harga Spesial Online", lockedHint: "Dibuka & dikonfirmasi via WhatsApp / Email",
       save: "Diskon eksklusif khusus booking online", total: "Estimasi total", best: "KHUSUS ONLINE",
       errName: "Mohon isi nama Anda.", errDate: "Mohon pilih tanggal.", errPax: "Minimal 1 peserta.",
-      waIntro: "Halo Cave Tubing Ubud Bali! Saya ingin booking Cave Tubing (15 Goa) dan meminta harga spesial booking online.",
+      waIntro: "Halo Cave Tubing Ubud Bali! Saya ingin melakukan booking.",
       waIntroAct: "Halo Cave Tubing Ubud Bali! Saya ingin booking",
-      waName: "Nama", waDate: "Tanggal", waTime: "Waktu", waCountry: "Negara/Kota", waPay: "Pilihan Booking",
-      waPayOnline: "Booking Online (Harga Spesial Online)", waPayLoc: "Bayar di Tempat (IDR 600K/orang)",
+      waName: "Nama", waDate: "Tanggal", waTime: "Waktu", waCountry: "Negara/Kota",
+      waGuest: "Kategori Tamu", waGuestFor: "Foreigner / Mancanegara", waGuestDom: "Domestik / Lokal (menunjukkan KTP / KITAS)",
+      waPkg: "Paket", waPay: "Pilihan Booking",
+      waPayOnline: "Booking Online (Harga Spesial Online)", waPayLoc: "Bayar di Tempat (Publish Rate)",
       waMsg: "Pesan", waTotal: "Estimasi total",
+      perPersonPub: "/ orang (publish rate)", ktpShort: "Wajib KTP / KITAS",
     },
   };
 
@@ -414,42 +446,51 @@
   /* ---------- Cave tubing booking form (home) ---------- */
   const form = $("#bookingForm");
   if (form) {
-    const qty = { adult: 2, kid: 0, photoSingle: 0, photoTandem: 0 };
+    const qty = { adult: 2, kid: 0 };
     const summary = $("#summary");
+    const ktpInline = $("#ktpInline");
+    const pkgSel = $("#fPkg");
+    const locRateLbl = $(".js-loc-rate-label", form);
     form.date.min = todayISO();
+
     const payment = () => (form.payment.value === "location" ? "location" : "online");
+    const guestType = () => (form.guestType && form.guestType.value === "domestic" ? "domestic" : "foreigner");
+    const pkgKey = () => (pkgSel ? pkgSel.value : "tubing");
+    const pkgLabel = () => (pkgSel && pkgSel.selectedOptions[0] ? pkgSel.selectedOptions[0].textContent : "Cave Tubing (15 Caves)");
+    const publishPrice = () => CONFIG.publishRates[guestType()][pkgKey()] || CONFIG.publishRates.foreigner.tubing;
 
     const calc = () => {
       const isOnline = payment() === "online";
-      const p = CONFIG.prices[payment()];
+      const unitPub = publishPrice();
       const lines = [
-        { key: "summaryAdult", n: qty.adult, sub: isOnline ? null : qty.adult * p.adult, locked: isOnline },
-        { key: "summaryKid", n: qty.kid, sub: isOnline ? null : qty.kid * p.kid, locked: isOnline },
-        { key: "photoS", n: qty.photoSingle, sub: qty.photoSingle * CONFIG.prices.photoSingle, locked: false },
-        { key: "photoT", n: qty.photoTandem, sub: qty.photoTandem * CONFIG.prices.photoTandem, locked: false },
+        { key: "summaryAdult", n: qty.adult, sub: isOnline ? null : qty.adult * unitPub, locked: isOnline },
+        { key: "summaryKid", n: qty.kid, sub: isOnline ? null : qty.kid * unitPub, locked: isOnline },
       ];
-      const photoTotal = qty.photoSingle * CONFIG.prices.photoSingle + qty.photoTandem * CONFIG.prices.photoTandem;
       const total = isOnline ? null : lines.reduce((sum, l) => sum + (l.sub || 0), 0);
-      return { lines, total, photoTotal, isOnline };
+      return { lines, total, isOnline, unitPub };
     };
 
     const update = () => {
       const s = S[lang];
-      const { lines, total, photoTotal, isOnline } = calc();
-      const p = CONFIG.prices[payment()];
+      const { lines, total, isOnline, unitPub } = calc();
+      const isDom = guestType() === "domestic";
+      if (ktpInline) ktpInline.hidden = !isDom;
+      if (locRateLbl) {
+        locRateLbl.textContent = `${fmt(unitPub)} ${s.perPersonPub}`;
+      }
       $$(".qty", form).forEach((row) => {
         const item = row.dataset.item;
         $("output", row).textContent = qty[item];
         const unit = $(".js-unit-price", row);
         if (unit) {
-          unit.textContent = isOnline ? `· ${s.lockedRate}` : "· IDR " + p[item] / 1000 + "K";
+          unit.textContent = isOnline ? `· ${s.lockedRate}` : `· ${fmt(unitPub)}`;
         }
       });
       const rowVal = (l) => (l.locked ? (l.n > 0 ? s.lockedRate : "—") : fmt(l.sub));
-      const totalDisplay = isOnline
-        ? (photoTotal > 0 ? `${s.lockedRate} + ${fmt(photoTotal)}` : s.lockedRate)
-        : fmt(total);
+      const totalDisplay = isOnline ? s.lockedRate : fmt(total);
       summary.innerHTML =
+        `<div class="row"><span>${s.waPkg}</span><span><strong>${pkgLabel()}</strong></span></div>` +
+        `<div class="row"><span>${s.waGuest}</span><span>${isDom ? s.waGuestDom : s.waGuestFor}</span></div>` +
         lines.map((l) => `<div class="row"><span>${s[l.key]} × ${l.n}</span><span>${rowVal(l)}</span></div>`).join("") +
         (isOnline ? `<div class="row save-row"><span>${s.save}</span><span>${s.lockedHint}</span></div>` : "") +
         `<div class="row total"><span>${s.total}</span><span>${totalDisplay}</span></div>`;
@@ -463,7 +504,8 @@
         update();
       }));
     });
-    $$('input[name="payment"]', form).forEach((r) => r.addEventListener("change", update));
+    $$('input[name="payment"], input[name="guestType"]', form).forEach((r) => r.addEventListener("change", update));
+    if (pkgSel) pkgSel.addEventListener("change", update);
 
     $$(".time-chip").forEach((c) => c.addEventListener("click", () => {
       $("#fTime").value = c.dataset.time;
@@ -481,19 +523,20 @@
       if (!name) { alert(s.errName); form.name.focus(); return null; }
       if (!form.date.value) { alert(s.errDate); form.date.focus(); return null; }
       if (qty.adult + qty.kid < 1) { alert(s.errPax); return null; }
-      const { lines, total, photoTotal, isOnline } = calc();
-      const totalStr = isOnline
-        ? (photoTotal > 0 ? `${s.lockedRate} + ${fmt(photoTotal)}` : s.lockedRate)
-        : fmt(total);
+      const { lines, total, isOnline, unitPub } = calc();
+      const isDom = guestType() === "domestic";
+      const totalStr = isOnline ? s.lockedRate : fmt(total);
       const totalLine = forEmail ? `${s.waTotal}: ${totalStr}` : `*${s.waTotal}: ${totalStr}*`;
       const fmtLine = (l) => (l.locked ? `- ${s[l.key]} × ${l.n} (${s.lockedRate})` : `- ${s[l.key]} × ${l.n} = ${fmt(l.sub)}`);
       const msg = [
         s.waIntro, "",
+        `• ${s.waPkg}: ${pkgLabel()}`,
+        `• ${s.waGuest}: ${isDom ? s.waGuestDom : s.waGuestFor}`,
         `• ${s.waName}: ${name}`,
         `• ${s.waDate}: ${form.date.value}`,
         `• ${s.waTime}: ${$("#fTime").value} WITA`,
         form.country.value.trim() ? `• ${s.waCountry}: ${form.country.value.trim()}` : null,
-        `• ${s.waPay}: ${isOnline ? s.waPayOnline : s.waPayLoc}`,
+        `• ${s.waPay}: ${isOnline ? s.waPayOnline : `${s.waPayLoc} (${fmt(unitPub)} / pax)`}`,
         "",
         ...lines.filter((l) => l.n > 0).map(fmtLine),
         "",
@@ -501,8 +544,8 @@
         form.message.value.trim() ? `\n${s.waMsg}: ${form.message.value.trim()}` : null,
       ].filter((x) => x !== null).join("\n");
       const subject = lang === "id"
-        ? `Booking Cave Tubing Ubud Bali — ${name} (${form.date.value})`
-        : `Cave Tubing Ubud Bali Booking — ${name} (${form.date.value})`;
+        ? `Booking ${pkgLabel()} — Cave Tubing Ubud Bali — ${name} (${form.date.value})`
+        : `${pkgLabel()} Booking — Cave Tubing Ubud Bali — ${name} (${form.date.value})`;
       return { subject, msg };
     };
 
@@ -524,17 +567,35 @@
   /* ---------- Activity booking form (Swing / Cycling / Trekking) ---------- */
   const aForm = $("#activityForm");
   if (aForm) {
-    const price = Number(aForm.dataset.price);
     let pax = 2;
     const out = $(".js-pax", aForm);
     const summary = $(".summary", aForm);
+    const rateEl = $(".js-act-rate", aForm);
+    const ktpInline = $(".js-ktp-inline", aForm);
+    const pkgSel = $('select[name="pkg"]', aForm);
     aForm.date.min = todayISO();
-    const actName = () => (lang === "id" && aForm.dataset.activityId) || aForm.dataset.activity;
+
+    const guestType = () => (aForm.guestType && aForm.guestType.value === "domestic" ? "domestic" : "foreigner");
+    const isCombo = () => (pkgSel ? pkgSel.value === "combo" : false);
+    const currentPrice = () => {
+      const dom = guestType() === "domestic";
+      if (isCombo()) return Number(dom ? aForm.dataset.comboDomestic : aForm.dataset.comboForeigner);
+      return Number(dom ? aForm.dataset.priceDomestic : aForm.dataset.priceForeigner);
+    };
+    const actName = () => {
+      if (pkgSel && pkgSel.selectedOptions[0]) return pkgSel.selectedOptions[0].textContent;
+      return (lang === "id" && aForm.dataset.activityId) || aForm.dataset.activity;
+    };
 
     const update = () => {
       const s = S[lang];
+      const price = currentPrice();
+      const isDom = guestType() === "domestic";
       out.textContent = pax;
+      if (rateEl) rateEl.textContent = fmt(price);
+      if (ktpInline) ktpInline.hidden = !isDom;
       summary.innerHTML =
+        `<div class="row"><span>${s.waGuest}</span><span>${isDom ? s.waGuestDom : s.waGuestFor}</span></div>` +
         `<div class="row"><span>${actName()} × ${pax}</span><span>${fmt(pax * price)}</span></div>` +
         `<div class="row total"><span>${s.total}</span><span>${fmt(pax * price)}</span></div>`;
     };
@@ -544,16 +605,21 @@
       pax = Math.max(1, Math.min(50, pax + Number(btn.dataset.step)));
       update();
     }));
+    $$('input[name="guestType"]', aForm).forEach((r) => r.addEventListener("change", update));
+    if (pkgSel) pkgSel.addEventListener("change", update);
 
     const buildActivityBooking = (forEmail) => {
       const s = S[lang];
       const name = aForm.name.value.trim();
       if (!name) { alert(s.errName); aForm.name.focus(); return null; }
       if (!aForm.date.value) { alert(s.errDate); aForm.date.focus(); return null; }
+      const price = currentPrice();
+      const isDom = guestType() === "domestic";
       const timeSel = aForm.time;
       const totalLine = forEmail ? `${s.waTotal}: ${fmt(pax * price)}` : `*${s.waTotal}: ${fmt(pax * price)}*`;
       const msg = [
         `${s.waIntroAct} ${actName()}.`, "",
+        `• ${s.waGuest}: ${isDom ? s.waGuestDom : s.waGuestFor}`,
         `• ${s.waName}: ${name}`,
         `• ${s.waDate}: ${aForm.date.value}`,
         `• ${s.waTime}: ${timeSel.selectedOptions[0].textContent}`,
