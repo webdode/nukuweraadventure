@@ -1,9 +1,8 @@
 # Cave Tubing Ubud Bali
 
-> Official website for Cave Tubing Ubud Bali (https://www.nukuwera.com/) — Cave Tubing through 15 historic Japanese colonial caves, Jungle View Swing, Village Cycling and Village Trekking in Sapat, Tegallalang, near Ubud, Bali.
+> Independent online booking & tour partner website for Cave Tubing Ubud Bali (https://www.nukuwera.com/) — Cave Tubing through 15 historic Japanese colonial caves, Jungle View Swing, Village Cycling and Village Trekking in Sapat, Tegallalang, near Ubud, Bali.
 
 ## Business Summary
-- **Site Name:** Nukuwera Tubing (Cave Tubing Ubud Bali)
 - **Website:** https://www.nukuwera.com/
 - **Location:** Jl. Raya Sapat, Tegallalang, Kec. Tegallalang, Kabupaten Gianyar, Bali 80561 (about 25 minutes north of Ubud)
 - **Google Maps:** https://goo.gl/maps/nNQYxbjagBYTRiNw6

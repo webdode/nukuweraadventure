@@ -288,6 +288,7 @@
     "cta.sub": "Bergabunglah dengan ratusan tamu yang bahagia dan rasakan wisata Cave Tubing Bali yang paling tren di Tegallalang, Ubud.",
     "cta.wa": "Chat via WhatsApp",
     "ft.about": "Wisata cave tubing di Sapat, Tegallalang — 15 goa kolonial Jepang, jungle swing, village cycling & trekking, serta Pandawa Ubud Cafe dekat Ubud.",
+    "ft.partner": "Layanan booking online & partner wisata independen untuk aktivitas Cave Tubing dan petualangan di Sapat, Tegallalang, Ubud, Bali.",
     "ft.explore": "Aktivitas",
     "ft.info": "Info",
     "ft.contact": "Kontak",

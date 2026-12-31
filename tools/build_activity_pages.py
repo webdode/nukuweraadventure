@@ -54,8 +54,8 @@ PAGES = [
         combo_name="Swing + Cave Tubing", combo_name_id="Swing + Cave Tubing",
         cancel_note=False,
         name="Jungle View Swing", name_id="Jungle View Swing",
-        title="Bali Jungle Swing Ubud — Cave Tubing Ubud Bali | Nukuwera Tubing",
-        title_id="Bali Jungle Swing Ubud — Cave Tubing Ubud Bali | Nukuwera Tubing",
+        title="Bali Jungle Swing Ubud — Cave Tubing Ubud Bali | Publish Rate",
+        title_id="Bali Jungle Swing Ubud — Cave Tubing Ubud Bali | Publish Rate",
         desc="Dare your adrenaline on the Jungle View Swing in Tegallalang near Ubud — a high swing overlooking the lush jungle valley. Publish rate IDR 290K Foreigner / IDR 300K Domestic (KTP or KITAS required). Combo Swing + Cave Tubing available.",
         keywords="bali swing, jungle swing ubud, tegallalang swing, bali jungle swing price, cave tubing ubud bali swing, ubud swing valley view, ayunan bali tegallalang",
         og="swing-jungle-valley-bali.webp",
@@ -108,8 +108,8 @@ PAGES = [
         combo_name="Cycling + Cave Tubing", combo_name_id="Cycling + Cave Tubing",
         cancel_note=True,
         name="Village Cycling", name_id="Village Cycling (Bersepeda Desa)",
-        title="Tegallalang Village Cycling Tour — Cave Tubing Ubud Bali | Nukuwera Tubing",
-        title_id="Tur Bersepeda Desa Tegallalang — Cave Tubing Ubud Bali | Nukuwera Tubing",
+        title="Tegallalang Village Cycling Tour — Cave Tubing Ubud Bali | Publish Rate",
+        title_id="Tur Bersepeda Desa Tegallalang — Cave Tubing Ubud Bali | Publish Rate",
         desc="Do a village cycling tour with your group in Tegallalang, Ubud. Publish rate IDR 650K Foreigner / IDR 500K Domestic (KTP or KITAS required). Combo Cycling + Cave Tubing available.",
         keywords="tegallalang cycling, ubud village cycling tour, bali cycling rice field, cave tubing ubud bali cycling, bersepeda tegallalang, ubud bike tour village",
         og="cycling-rice-field-palms.webp",
@@ -161,8 +161,8 @@ PAGES = [
         combo_name="Trekking + Cave Tubing", combo_name_id="Trekking + Cave Tubing",
         cancel_note=True,
         name="Village Trekking", name_id="Village Trekking (Jalan Kaki Desa)",
-        title="Tegallalang Village Trekking — Cave Tubing Ubud Bali | Nukuwera Tubing",
-        title_id="Trekking Desa Tegallalang — Cave Tubing Ubud Bali | Nukuwera Tubing",
+        title="Tegallalang Village Trekking — Cave Tubing Ubud Bali | Publish Rate",
+        title_id="Trekking Desa Tegallalang — Cave Tubing Ubud Bali | Publish Rate",
         desc="Train your feet muscles with our village trekking in Tegallalang, Ubud — walk along rice field paths while enjoying fresh village air & water. Publish rate IDR 400K Foreigner / IDR 300K Domestic (KTP or KITAS required). Combo Trekking + Cave Tubing available.",
         keywords="tegallalang trekking, ubud rice field walk, bali village trekking, rice terrace trekking tegallalang, cave tubing ubud bali trekking, trekking sawah ubud",
         og="trekking-rice-terrace-walk.webp",
@@ -261,6 +261,7 @@ def footer():
             <span class="brand-text"><strong>Cave Tubing Ubud Bali</strong><span>Sapat · Tegallalang</span></span>
           </a>
           <p data-i18n="ft.about">Cave tubing through 15 historic Japanese caves, jungle swing, village cycling &amp; trekking, plus Pandawa Ubud Cafe in Sapat, Tegallalang near Ubud.</p>
+          <p data-i18n="ft.partner" style="font-size:.82rem;opacity:.8">Independent online booking &amp; tour partner for Cave Tubing and adventure activities in Sapat, Tegallalang, Ubud, Bali.</p>
         </div>
         <div>
           <h4 data-i18n="ft.explore">Activities</h4>
@@ -439,8 +440,8 @@ def build(pg):
   <meta name="description" content="{pg["desc"]}" />
   <meta name="keywords" content="{pg["keywords"]}" />
   <meta name="robots" content="index, follow, max-image-preview:large" />
-  <meta name="application-name" content="Nukuwera Tubing" />
-  <meta name="apple-mobile-web-app-title" content="Nukuwera Tubing" />
+  <meta name="application-name" content="Cave Tubing Ubud Bali" />
+  <meta name="apple-mobile-web-app-title" content="Cave Tubing Ubud Bali" />
   <meta name="theme-color" content="#062a22" />
   <meta name="geo.region" content="ID-BA" />
   <meta name="geo.placename" content="Tegallalang, Ubud, Gianyar, Bali" />
@@ -451,7 +452,7 @@ def build(pg):
   <link rel="alternate" hreflang="x-default" href="{url}" />
 
   <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="Nukuwera Tubing" />
+  <meta property="og:site_name" content="Cave Tubing Ubud Bali" />
   <meta property="og:url" content="{url}" />
   <meta property="og:title" content="{pg["title"]}" />
   <meta property="og:description" content="{pg["desc"]}" />
