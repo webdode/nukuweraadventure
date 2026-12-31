@@ -67,7 +67,7 @@ PAGES = [
             lead="Dare your adrenaline on the high swing that overlooks the valley. Fly above the tropical jungle of Tegallalang and capture the most iconic Bali photo of your trip.",
             h2="Fly high above the <span>Tegallalang jungle</span>",
             p1="Our Jungle View Swing sits on the edge of the green valley in Sapat, Tegallalang — the same peaceful spot as our famous cave tubing. Take a seat, feel the breeze and swing out over the treetops with an endless view of the Bali jungle.",
-            p2="It's the perfect add-on before or after your ±40-minute cave tubing adventure, and a favourite for couples, friends and solo travellers looking for that dreamy Bali swing photo.",
+            p2="It's the perfect add-on before or after your 35-minute cave tubing adventure, and a favourite for couples, friends and solo travellers looking for that dreamy Bali swing photo.",
             f=[("view", "Valley View", "Swing out over the treetops of the jungle valley."),
                ("crew", "Assisted by Our Crew", "Our staff help you on and off the swing safely."),
                ("camera", "Iconic Photos", "One of the most photogenic spots in Tegallalang."),
@@ -83,7 +83,7 @@ PAGES = [
             lead="Uji adrenalinmu di ayunan tinggi yang menghadap lembah. Terbang di atas hutan tropis Tegallalang dan abadikan foto Bali paling ikonik dalam perjalananmu.",
             h2="Terbang tinggi di atas <span>hutan Tegallalang</span>",
             p1="Jungle View Swing kami berada di tepi lembah hijau di Sapat, Tegallalang — lokasi yang sama dengan cave tubing kami yang terkenal. Duduk, rasakan semilir angin, dan berayun melewati pucuk pepohonan dengan pemandangan hutan Bali tanpa batas.",
-            p2="Cocok sebagai tambahan sebelum atau sesudah petualangan cave tubing ±40 menit, dan jadi favorit pasangan, teman, maupun solo traveler yang ingin foto ayunan Bali impian.",
+            p2="Cocok sebagai tambahan sebelum atau sesudah petualangan cave tubing 35 menit, dan jadi favorit pasangan, teman, maupun solo traveler yang ingin foto ayunan Bali impian.",
             f=[("Pemandangan Lembah", "Berayun di atas pucuk pepohonan lembah hutan."),
                ("Didampingi Kru Kami", "Staf kami membantu naik dan turun ayunan dengan aman."),
                ("Foto Ikonik", "Salah satu spot paling fotogenik di Tegallalang."),
@@ -121,7 +121,7 @@ PAGES = [
             lead="Do a village cycling with your group — our cycling guides will accompany you to show the beauty of Tegallalang village: rice fields, coconut palms and authentic Balinese daily life.",
             h2="Discover <span>Tegallalang village</span> by bike",
             p1="Leave the busy roads behind and pedal through quiet village lanes, rice fields and swaying coconut palms in Tegallalang. Our local cycling guides ride with your group the whole way and share stories about the village and Balinese traditions.",
-            p2="A relaxed and fun way to see the real countryside of Ubud — great for friends, families and groups, and easy to combine with our ±40-minute cave tubing on the same day.",
+            p2="A relaxed and fun way to see the real countryside of Ubud — great for friends, families and groups, and easy to combine with our 35-minute cave tubing on the same day.",
             f=[("guide", "Local Cycling Guides", "Our guides accompany your group all the way."),
                ("leaf", "Rice Fields &amp; Palms", "Scenic paths through Tegallalang's countryside."),
                ("home", "Village Life", "See authentic Balinese village life up close."),
@@ -137,7 +137,7 @@ PAGES = [
             lead="Bersepeda keliling desa bersama rombonganmu — pemandu sepeda kami akan menemani dan menunjukkan keindahan Desa Tegallalang: sawah, pohon kelapa, dan kehidupan sehari-hari khas Bali.",
             h2="Jelajahi <span>Desa Tegallalang</span> dengan sepeda",
             p1="Tinggalkan jalan raya yang ramai dan kayuh sepedamu melewati jalan desa yang tenang, hamparan sawah, dan pohon kelapa yang melambai di Tegallalang. Pemandu lokal kami bersepeda bersama rombonganmu sepanjang rute sambil bercerita tentang desa dan tradisi Bali.",
-            p2="Cara santai dan seru menikmati pedesaan asli Ubud — cocok untuk teman, keluarga, dan rombongan, serta mudah digabung dengan cave tubing ±40 menit di hari yang sama.",
+            p2="Cara santai dan seru menikmati pedesaan asli Ubud — cocok untuk teman, keluarga, dan rombongan, serta mudah digabung dengan cave tubing 35 menit di hari yang sama.",
             f=[("Pemandu Sepeda Lokal", "Pemandu kami menemani rombonganmu sepanjang rute."),
                ("Sawah & Pohon Kelapa", "Jalur indah melewati pedesaan Tegallalang."),
                ("Kehidupan Desa", "Lihat langsung kehidupan desa Bali yang autentik."),
@@ -174,7 +174,7 @@ PAGES = [
             lead="Train your feet muscles with our village trekking activity, while enjoying the village's fresh air &amp; water along the green rice field paths of Tegallalang.",
             h2="Walk the <span>rice field trails</span> of Tegallalang",
             p1="Follow narrow paths between emerald rice fields, pass small irrigation streams and breathe in the fresh air of Tegallalang. We'll show you the quiet corners of the village that most visitors never see.",
-            p2="A peaceful, active way to explore the countryside near Ubud — perfect before or after your ±40-minute cave tubing adventure.",
+            p2="A peaceful, active way to explore the countryside near Ubud — perfect before or after your 35-minute cave tubing adventure.",
             f=[("walk", "Rice Field Paths", "Walk between green rice fields and village gardens."),
                ("water", "Fresh Air &amp; Water", "Enjoy the village's clean air and natural water."),
                ("guide", "Local Insight", "Discover hidden corners of Tegallalang with us."),
@@ -190,7 +190,7 @@ PAGES = [
             lead="Latih otot kakimu dengan aktivitas trekking desa kami, sambil menikmati udara & air desa yang segar di sepanjang pematang sawah hijau Tegallalang.",
             h2="Susuri <span>jalur sawah</span> Tegallalang",
             p1="Ikuti jalan setapak di antara hamparan sawah hijau, lewati aliran irigasi kecil, dan hirup udara segar Tegallalang. Kami akan menunjukkan sudut-sudut desa yang tenang yang jarang dikunjungi wisatawan.",
-            p2="Cara yang damai dan aktif untuk menjelajahi pedesaan dekat Ubud — pas sebelum atau sesudah petualangan cave tubing ±40 menit.",
+            p2="Cara yang damai dan aktif untuk menjelajahi pedesaan dekat Ubud — pas sebelum atau sesudah petualangan cave tubing 35 menit.",
             f=[("Jalur Sawah", "Berjalan di antara sawah hijau dan kebun desa."),
                ("Udara & Air Segar", "Nikmati udara bersih dan air alami desa."),
                ("Wawasan Lokal", "Temukan sudut tersembunyi Tegallalang bersama kami."),
@@ -471,7 +471,7 @@ def build(pg):
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;700;800&display=swap" rel="stylesheet" />
   <link rel="preload" as="image" href="../assets/img/{hm[0]}" type="image/webp" />
-  <link rel="stylesheet" href="../assets/css/style.css?v=7" />
+  <link rel="stylesheet" href="../assets/css/style.css?v=8" />
 
   <script type="application/ld+json">
 {json.dumps(schema, ensure_ascii=False, indent=2)}
