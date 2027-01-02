@@ -219,6 +219,7 @@ def header(active):
         li("nav.trekking", "../trekking/", "Trekking", "trekking"),
         li("nav.prices", "#booking", "Prices", "prices"),
         li("nav.gallery", "#gallery", "Gallery", "gallery"),
+        li("nav.blog", "../blog/", "Blog", "blog"),
         '        <li><a href="#faq">FAQ</a></li>',
         '        <li class="nav-mobile-cta"><a href="#booking" class="btn btn-primary btn-block" data-i18n="nav.book">Book Now</a></li>',
     ])
@@ -276,6 +277,7 @@ def footer():
           <h4 data-i18n="ft.info">Info</h4>
           <ul>
             <li><a href="../#packages" data-i18n="nav.prices">Prices</a></li>
+            <li><a href="../blog/" data-i18n="nav.blog">Blog</a></li>
             <li><a href="../#location" data-i18n="nav.location">Location</a></li>
             <li><a href="#faq">FAQ</a></li>
             <li><a href="#booking" data-i18n="nav.book">Book Now</a></li>

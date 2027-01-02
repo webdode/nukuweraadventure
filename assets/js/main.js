@@ -60,6 +60,7 @@
     "nav.trekking": "Trekking",
     "nav.prices": "Harga",
     "nav.gallery": "Galeri",
+    "nav.blog": "Blog",
     "nav.location": "Lokasi",
     "nav.book": "Pesan Sekarang",
     "per.person": "/ orang",

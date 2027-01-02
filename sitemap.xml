@@ -66,4 +66,36 @@
       <image:title>Tegallalang Village Trekking Through Rice Terraces</image:title>
     </image:image>
   </url>
+  <url>
+    <loc>https://www.nukuwera.com/blog/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.nukuwera.com/blog/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.nukuwera.com/blog/?lang=id" />
+  </url>
+  <url>
+    <loc>https://www.nukuwera.com/blog/cave-tubing-ubud-15-japanese-caves-guide/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.nukuwera.com/blog/cave-tubing-ubud-15-japanese-caves-guide/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.nukuwera.com/blog/cave-tubing-ubud-15-japanese-caves-guide/?lang=id" />
+    <image:image>
+      <image:loc>https://www.nukuwera.com/assets/img/ubud-cave-tubing-canyon.webp</image:loc>
+      <image:title>Cave Tubing Ubud Bali — 15 Historic Japanese Caves Visitor Guide</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.nukuwera.com/blog/cave-tubing-rainy-season-kids-family-guide-ubud/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.nukuwera.com/blog/cave-tubing-rainy-season-kids-family-guide-ubud/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://www.nukuwera.com/blog/cave-tubing-rainy-season-kids-family-guide-ubud/?lang=id" />
+    <image:image>
+      <image:loc>https://www.nukuwera.com/assets/img/nukuwera-river-tubing-family.webp</image:loc>
+      <image:title>Family Cave Tubing Ubud Bali — Steady Knee-Deep Water Ages 3+</image:title>
+    </image:image>
+  </url>
 </urlset>
